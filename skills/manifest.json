@@ -1,0 +1,1961 @@
+{
+  "schema_version": 1,
+  "exported": "2026-12-16",
+  "total": 217,
+  "note": "Operator-reported skill inventory, normalized repository-relative directory paths. Renpy source updated to published MiLab commit; remote blob independently read. Other upstream paths and dependencies not independently verified. Not a reproducible lockfile.",
+  "skills": [
+    {
+      "name": "ai-behavior-trees-utility-ai",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/ai-behavior-trees-utility-ai",
+      "skill_md": "yes",
+      "frontmatter_name": "ai-behavior-trees-utility-ai"
+    },
+    {
+      "name": "analog-found-footage-horror",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/analog-found-footage-horror",
+      "skill_md": "yes",
+      "frontmatter_name": "analog-found-footage-horror"
+    },
+    {
+      "name": "animation",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/animation",
+      "skill_md": "yes",
+      "frontmatter_name": "animation"
+    },
+    {
+      "name": "anime-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/anime-style",
+      "skill_md": "yes",
+      "frontmatter_name": "anime-style"
+    },
+    {
+      "name": "apocalypse-worlds",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/apocalypse-worlds",
+      "skill_md": "yes",
+      "frontmatter_name": "apocalypse-worlds"
+    },
+    {
+      "name": "archviz",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/archviz",
+      "skill_md": "yes",
+      "frontmatter_name": "archviz"
+    },
+    {
+      "name": "ask-matt",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/ask-matt",
+      "skill_md": "yes",
+      "frontmatter_name": "ask-matt"
+    },
+    {
+      "name": "asset-optimization",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/asset-optimization",
+      "skill_md": "yes",
+      "frontmatter_name": "asset-optimization"
+    },
+    {
+      "name": "audio-design",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/audio-design",
+      "skill_md": "yes",
+      "frontmatter_name": "audio-design"
+    },
+    {
+      "name": "bevy-ecs",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/bevy-ecs",
+      "skill_md": "yes",
+      "frontmatter_name": "bevy-ecs"
+    },
+    {
+      "name": "biome-worlds",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/biome-worlds",
+      "skill_md": "yes",
+      "frontmatter_name": "biome-worlds"
+    },
+    {
+      "name": "blender-director",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/blender-director",
+      "skill_md": "yes",
+      "frontmatter_name": "blender-director"
+    },
+    {
+      "name": "blender-image-to-3d",
+      "source_repo": "blender-game-skills",
+      "upstream_url": "https://github.com/majidmanzarpour/blender-game-skills",
+      "commit": "f5a1a73aad4a75911185df76dcafd60b1a506c6d",
+      "repo_subpath": "skills/blender-image-to-3d",
+      "skill_md": "yes",
+      "frontmatter_name": "blender-image-to-3d"
+    },
+    {
+      "name": "blender-modeler",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/blender-modeler",
+      "skill_md": "yes",
+      "frontmatter_name": "blender-modeler"
+    },
+    {
+      "name": "body-horror-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/body-horror-style",
+      "skill_md": "yes",
+      "frontmatter_name": "body-horror-style"
+    },
+    {
+      "name": "brutalist-mood",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/brutalist-mood",
+      "skill_md": "yes",
+      "frontmatter_name": "brutalist-mood"
+    },
+    {
+      "name": "camera-cinematography",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/camera-cinematography",
+      "skill_md": "yes",
+      "frontmatter_name": "camera-cinematography"
+    },
+    {
+      "name": "camera-systems",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/camera-systems",
+      "skill_md": "yes",
+      "frontmatter_name": "camera-systems"
+    },
+    {
+      "name": "card-game",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/genres/card-game",
+      "skill_md": "yes",
+      "frontmatter_name": "card-game"
+    },
+    {
+      "name": "cartoon-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/cartoon-style",
+      "skill_md": "yes",
+      "frontmatter_name": "cartoon-style"
+    },
+    {
+      "name": "character-archetypes",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/character-archetypes",
+      "skill_md": "yes",
+      "frontmatter_name": "character-archetypes"
+    },
+    {
+      "name": "character-artist",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/character-artist",
+      "skill_md": "yes",
+      "frontmatter_name": "character-artist"
+    },
+    {
+      "name": "chibi-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/chibi-style",
+      "skill_md": "yes",
+      "frontmatter_name": "chibi-style"
+    },
+    {
+      "name": "cloth-sim",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/cloth-sim",
+      "skill_md": "yes",
+      "frontmatter_name": "cloth-sim"
+    },
+    {
+      "name": "code-review",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/code-review",
+      "skill_md": "yes",
+      "frontmatter_name": "code-review"
+    },
+    {
+      "name": "codebase-design",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/codebase-design",
+      "skill_md": "yes",
+      "frontmatter_name": "codebase-design"
+    },
+    {
+      "name": "collision-proxy",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/collision-proxy",
+      "skill_md": "yes",
+      "frontmatter_name": "collision-proxy"
+    },
+    {
+      "name": "comic-book-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/comic-book-style",
+      "skill_md": "yes",
+      "frontmatter_name": "comic-book-style"
+    },
+    {
+      "name": "compositing",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/compositing",
+      "skill_md": "yes",
+      "frontmatter_name": "compositing"
+    },
+    {
+      "name": "cosmic-eldritch-horror",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/cosmic-eldritch-horror",
+      "skill_md": "yes",
+      "frontmatter_name": "cosmic-eldritch-horror"
+    },
+    {
+      "name": "cozy-wholesome-mood",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/cozy-wholesome-mood",
+      "skill_md": "yes",
+      "frontmatter_name": "cozy-wholesome-mood"
+    },
+    {
+      "name": "create-game-assets",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/create-game-assets",
+      "skill_md": "yes",
+      "frontmatter_name": "create-game-assets"
+    },
+    {
+      "name": "creature-artist",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/creature-artist",
+      "skill_md": "yes",
+      "frontmatter_name": "creature-artist"
+    },
+    {
+      "name": "dark-gritty-mood",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/dark-gritty-mood",
+      "skill_md": "yes",
+      "frontmatter_name": "dark-gritty-mood"
+    },
+    {
+      "name": "data-table-generator",
+      "source_repo": "lpf513-gameSkills",
+      "upstream_url": "https://github.com/lpf513/gameSkills",
+      "commit": "075f2415c66848fca020c58872d4c1c7859ad597",
+      "repo_subpath": "data-table-generator",
+      "skill_md": "yes",
+      "frontmatter_name": "data-table-generator"
+    },
+    {
+      "name": "defold-core",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/defold-core",
+      "skill_md": "yes",
+      "frontmatter_name": "defold-core"
+    },
+    {
+      "name": "diagnosing-bugs",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/diagnosing-bugs",
+      "skill_md": "yes",
+      "frontmatter_name": "diagnosing-bugs"
+    },
+    {
+      "name": "dialogue-systems",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/dialogue-systems",
+      "skill_md": "yes",
+      "frontmatter_name": "dialogue-systems"
+    },
+    {
+      "name": "domain-modeling",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/domain-modeling",
+      "skill_md": "yes",
+      "frontmatter_name": "domain-modeling"
+    },
+    {
+      "name": "dream-surreal-mood",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/dream-surreal-mood",
+      "skill_md": "yes",
+      "frontmatter_name": "dream-surreal-mood"
+    },
+    {
+      "name": "dream-weirdcore-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/dream-weirdcore-style",
+      "skill_md": "yes",
+      "frontmatter_name": "dream-weirdcore-style"
+    },
+    {
+      "name": "ebitengine-game",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/ebitengine/ebitengine-game",
+      "skill_md": "yes",
+      "frontmatter_name": "ebitengine-game"
+    },
+    {
+      "name": "engine-guide",
+      "source_repo": "godogen",
+      "upstream_url": "https://github.com/htdt/godogen",
+      "commit": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+      "repo_subpath": "skills/engine-guide",
+      "skill_md": "yes",
+      "frontmatter_name": "engine-guide"
+    },
+    {
+      "name": "environment-artist",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/environment-artist",
+      "skill_md": "yes",
+      "frontmatter_name": "environment-artist"
+    },
+    {
+      "name": "export-pipeline",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/export-pipeline",
+      "skill_md": "yes",
+      "frontmatter_name": "export-pipeline"
+    },
+    {
+      "name": "fantasy-worlds",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/fantasy-worlds",
+      "skill_md": "yes",
+      "frontmatter_name": "fantasy-worlds"
+    },
+    {
+      "name": "folk-horror-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/folk-horror-style",
+      "skill_md": "yes",
+      "frontmatter_name": "folk-horror-style"
+    },
+    {
+      "name": "fps-shooter",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/genres/fps-shooter",
+      "skill_md": "yes",
+      "frontmatter_name": "fps-shooter"
+    },
+    {
+      "name": "frontend-design",
+      "source_repo": "anthropic-skills",
+      "upstream_url": "https://github.com/anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "repo_subpath": "skills/frontend-design",
+      "skill_md": "yes",
+      "frontmatter_name": "frontend-design"
+    },
+    {
+      "name": "frutiger-aero-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/frutiger-aero-style",
+      "skill_md": "yes",
+      "frontmatter_name": "frutiger-aero-style"
+    },
+    {
+      "name": "game-ai",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/game-ai",
+      "skill_md": "yes",
+      "frontmatter_name": "game-ai"
+    },
+    {
+      "name": "game-balance",
+      "source_repo": "lpf513-gameSkills",
+      "upstream_url": "https://github.com/lpf513/gameSkills",
+      "commit": "075f2415c66848fca020c58872d4c1c7859ad597",
+      "repo_subpath": "game-balance",
+      "skill_md": "yes",
+      "frontmatter_name": "game-balance"
+    },
+    {
+      "name": "game-design-doc",
+      "source_repo": "lpf513-gameSkills",
+      "upstream_url": "https://github.com/lpf513/gameSkills",
+      "commit": "075f2415c66848fca020c58872d4c1c7859ad597",
+      "repo_subpath": "game-design-doc",
+      "skill_md": "yes",
+      "frontmatter_name": "game-design-doc"
+    },
+    {
+      "name": "game-dev-arch",
+      "source_repo": "lpf513-gameSkills",
+      "upstream_url": "https://github.com/lpf513/gameSkills",
+      "commit": "075f2415c66848fca020c58872d4c1c7859ad597",
+      "repo_subpath": "game-dev-arch",
+      "skill_md": "yes",
+      "frontmatter_name": "game-dev-arch"
+    },
+    {
+      "name": "game-docs",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/workflows/game-docs",
+      "skill_md": "yes",
+      "frontmatter_name": "game-docs"
+    },
+    {
+      "name": "game-economy",
+      "source_repo": "lpf513-gameSkills",
+      "upstream_url": "https://github.com/lpf513/gameSkills",
+      "commit": "075f2415c66848fca020c58872d4c1c7859ad597",
+      "repo_subpath": "game-economy",
+      "skill_md": "yes",
+      "frontmatter_name": "game-economy"
+    },
+    {
+      "name": "game-feature-impl",
+      "source_repo": "lpf513-gameSkills",
+      "upstream_url": "https://github.com/lpf513/gameSkills",
+      "commit": "075f2415c66848fca020c58872d4c1c7859ad597",
+      "repo_subpath": "game-feature-impl",
+      "skill_md": "yes",
+      "frontmatter_name": "game-feature-impl"
+    },
+    {
+      "name": "game-feel",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/game-feel",
+      "skill_md": "yes",
+      "frontmatter_name": "game-feel"
+    },
+    {
+      "name": "game-jam",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/workflows/game-jam",
+      "skill_md": "yes",
+      "frontmatter_name": "game-jam"
+    },
+    {
+      "name": "game-loop",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/workflows/game-loop",
+      "skill_md": "yes",
+      "frontmatter_name": "game-loop"
+    },
+    {
+      "name": "game-performance",
+      "source_repo": "lpf513-gameSkills",
+      "upstream_url": "https://github.com/lpf513/gameSkills",
+      "commit": "075f2415c66848fca020c58872d4c1c7859ad597",
+      "repo_subpath": "game-performance",
+      "skill_md": "yes",
+      "frontmatter_name": "game-performance"
+    },
+    {
+      "name": "game-system-design",
+      "source_repo": "lpf513-gameSkills",
+      "upstream_url": "https://github.com/lpf513/gameSkills",
+      "commit": "075f2415c66848fca020c58872d4c1c7859ad597",
+      "repo_subpath": "game-system-design",
+      "skill_md": "yes",
+      "frontmatter_name": "game-system-design"
+    },
+    {
+      "name": "game-ui-ux",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/game-ui-ux",
+      "skill_md": "yes",
+      "frontmatter_name": "game-ui-ux"
+    },
+    {
+      "name": "game-visuals",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/game-visuals",
+      "skill_md": "yes",
+      "frontmatter_name": "game-visuals"
+    },
+    {
+      "name": "genre-action-combat",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-action-combat",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-action-combat"
+    },
+    {
+      "name": "genre-card-party-idle",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-card-party-idle",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-card-party-idle"
+    },
+    {
+      "name": "genre-metroidvania-roguelike",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-metroidvania-roguelike",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-metroidvania-roguelike"
+    },
+    {
+      "name": "genre-narrative-vn",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-narrative-vn",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-narrative-vn"
+    },
+    {
+      "name": "genre-open-world-sandbox",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-open-world-sandbox",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-open-world-sandbox"
+    },
+    {
+      "name": "genre-puzzle-platformer",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-puzzle-platformer",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-puzzle-platformer"
+    },
+    {
+      "name": "genre-racing-sports",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-racing-sports",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-racing-sports"
+    },
+    {
+      "name": "genre-rpg",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-rpg",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-rpg"
+    },
+    {
+      "name": "genre-shooter",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-shooter",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-shooter"
+    },
+    {
+      "name": "genre-soulslike",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-soulslike",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-soulslike"
+    },
+    {
+      "name": "genre-stealth",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-stealth",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-stealth"
+    },
+    {
+      "name": "genre-strategy-sim",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-strategy-sim",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-strategy-sim"
+    },
+    {
+      "name": "genre-survival",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/genre-survival",
+      "skill_md": "yes",
+      "frontmatter_name": "genre-survival"
+    },
+    {
+      "name": "geometry-nodes",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/geometry-nodes",
+      "skill_md": "yes",
+      "frontmatter_name": "geometry-nodes"
+    },
+    {
+      "name": "git-guardrails-claude-code",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/misc/git-guardrails-claude-code",
+      "skill_md": "yes",
+      "frontmatter_name": "git-guardrails-claude-code"
+    },
+    {
+      "name": "godot-2d-movement",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-2d-movement",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-2d-movement"
+    },
+    {
+      "name": "godot-3d-essentials",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-3d-essentials",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-3d-essentials"
+    },
+    {
+      "name": "godot-animation",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-animation",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-animation"
+    },
+    {
+      "name": "godot-audio",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-audio",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-audio"
+    },
+    {
+      "name": "godot-csharp",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-csharp",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-csharp"
+    },
+    {
+      "name": "godot-export",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-export",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-export"
+    },
+    {
+      "name": "godot-gdscript",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-gdscript",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-gdscript"
+    },
+    {
+      "name": "godot-gdscript-headless-testing",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-gdscript-headless-testing",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-gdscript-headless-testing"
+    },
+    {
+      "name": "godot-multiplayer",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-multiplayer",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-multiplayer"
+    },
+    {
+      "name": "godot-nodes-scenes",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-nodes-scenes",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-nodes-scenes"
+    },
+    {
+      "name": "godot-physics",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-physics",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-physics"
+    },
+    {
+      "name": "godot-resources",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-resources",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-resources"
+    },
+    {
+      "name": "godot-shaders",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-shaders",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-shaders"
+    },
+    {
+      "name": "godot-signals-groups",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-signals-groups",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-signals-groups"
+    },
+    {
+      "name": "godot-tilemap",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-tilemap",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-tilemap"
+    },
+    {
+      "name": "godot-ui-control",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/godot/godot-ui-control",
+      "skill_md": "yes",
+      "frontmatter_name": "godot-ui-control"
+    },
+    {
+      "name": "grill-me",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/productivity/grill-me",
+      "skill_md": "yes",
+      "frontmatter_name": "grill-me"
+    },
+    {
+      "name": "grill-with-docs",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/grill-with-docs",
+      "skill_md": "yes",
+      "frontmatter_name": "grill-with-docs"
+    },
+    {
+      "name": "grilling",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/productivity/grilling",
+      "skill_md": "yes",
+      "frontmatter_name": "grilling"
+    },
+    {
+      "name": "hair-groom",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/hair-groom",
+      "skill_md": "yes",
+      "frontmatter_name": "hair-groom"
+    },
+    {
+      "name": "hand-painted-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/hand-painted-style",
+      "skill_md": "yes",
+      "frontmatter_name": "hand-painted-style"
+    },
+    {
+      "name": "handoff",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/productivity/handoff",
+      "skill_md": "yes",
+      "frontmatter_name": "handoff"
+    },
+    {
+      "name": "hard-surface",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/hard-surface",
+      "skill_md": "yes",
+      "frontmatter_name": "hard-surface"
+    },
+    {
+      "name": "hd-2d-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/hd-2d-style",
+      "skill_md": "yes",
+      "frontmatter_name": "hd-2d-style"
+    },
+    {
+      "name": "historical-worlds",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/historical-worlds",
+      "skill_md": "yes",
+      "frontmatter_name": "historical-worlds"
+    },
+    {
+      "name": "horror-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/horror-style",
+      "skill_md": "yes",
+      "frontmatter_name": "horror-style"
+    },
+    {
+      "name": "implement",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/implement",
+      "skill_md": "yes",
+      "frontmatter_name": "implement"
+    },
+    {
+      "name": "implement-spec",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/implement-spec",
+      "skill_md": "yes",
+      "frontmatter_name": "implement-spec"
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/improve-codebase-architecture",
+      "skill_md": "yes",
+      "frontmatter_name": "improve-codebase-architecture"
+    },
+    {
+      "name": "indie-horror-aesthetics",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/indie-horror-aesthetics",
+      "skill_md": "yes",
+      "frontmatter_name": "indie-horror-aesthetics"
+    },
+    {
+      "name": "input-systems",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/input-systems",
+      "skill_md": "yes",
+      "frontmatter_name": "input-systems"
+    },
+    {
+      "name": "isometric-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/isometric-style",
+      "skill_md": "yes",
+      "frontmatter_name": "isometric-style"
+    },
+    {
+      "name": "itch-publish",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/workflows/itch-publish",
+      "skill_md": "yes",
+      "frontmatter_name": "itch-publish"
+    },
+    {
+      "name": "level-design",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/level-design",
+      "skill_md": "yes",
+      "frontmatter_name": "level-design"
+    },
+    {
+      "name": "lighting",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/lighting",
+      "skill_md": "yes",
+      "frontmatter_name": "lighting"
+    },
+    {
+      "name": "liminal-space-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/liminal-space-style",
+      "skill_md": "yes",
+      "frontmatter_name": "liminal-space-style"
+    },
+    {
+      "name": "lod-pipeline",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/lod-pipeline",
+      "skill_md": "yes",
+      "frontmatter_name": "lod-pipeline"
+    },
+    {
+      "name": "lookdev",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/lookdev",
+      "skill_md": "yes",
+      "frontmatter_name": "lookdev"
+    },
+    {
+      "name": "love2d-core",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/love2d-core",
+      "skill_md": "yes",
+      "frontmatter_name": "love2d-core"
+    },
+    {
+      "name": "lowpoly-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/lowpoly-style",
+      "skill_md": "yes",
+      "frontmatter_name": "lowpoly-style"
+    },
+    {
+      "name": "manga-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/manga-style",
+      "skill_md": "yes",
+      "frontmatter_name": "manga-style"
+    },
+    {
+      "name": "mascot-puppet-horror",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/mascot-puppet-horror",
+      "skill_md": "yes",
+      "frontmatter_name": "mascot-puppet-horror"
+    },
+    {
+      "name": "materials",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/materials",
+      "skill_md": "yes",
+      "frontmatter_name": "materials"
+    },
+    {
+      "name": "migrate-to-shoehorn",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/misc/migrate-to-shoehorn",
+      "skill_md": "yes",
+      "frontmatter_name": "migrate-to-shoehorn"
+    },
+    {
+      "name": "minimalist-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/minimalist-style",
+      "skill_md": "yes",
+      "frontmatter_name": "minimalist-style"
+    },
+    {
+      "name": "narrative-design",
+      "source_repo": "lpf513-gameSkills",
+      "upstream_url": "https://github.com/lpf513/gameSkills",
+      "commit": "075f2415c66848fca020c58872d4c1c7859ad597",
+      "repo_subpath": "narrative-design",
+      "skill_md": "yes",
+      "frontmatter_name": "narrative-design"
+    },
+    {
+      "name": "neon-retrofuturism",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/neon-retrofuturism",
+      "skill_md": "yes",
+      "frontmatter_name": "neon-retrofuturism"
+    },
+    {
+      "name": "noir-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/noir-style",
+      "skill_md": "yes",
+      "frontmatter_name": "noir-style"
+    },
+    {
+      "name": "painterly-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/painterly-style",
+      "skill_md": "yes",
+      "frontmatter_name": "painterly-style"
+    },
+    {
+      "name": "performance-optimization",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/performance-optimization",
+      "skill_md": "yes",
+      "frontmatter_name": "performance-optimization"
+    },
+    {
+      "name": "phaser-arcade-physics",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/web-engines/phaser-arcade-physics",
+      "skill_md": "yes",
+      "frontmatter_name": "phaser-arcade-physics"
+    },
+    {
+      "name": "phaser-core",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/web-engines/phaser-core",
+      "skill_md": "yes",
+      "frontmatter_name": "phaser-core"
+    },
+    {
+      "name": "physics-sim",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/physics-sim",
+      "skill_md": "yes",
+      "frontmatter_name": "physics-sim"
+    },
+    {
+      "name": "physics-tuning",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/physics-tuning",
+      "skill_md": "yes",
+      "frontmatter_name": "physics-tuning"
+    },
+    {
+      "name": "pixel-art-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/pixel-art-style",
+      "skill_md": "yes",
+      "frontmatter_name": "pixel-art-style"
+    },
+    {
+      "name": "pixijs-rendering",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/web-engines/pixijs-rendering",
+      "skill_md": "yes",
+      "frontmatter_name": "pixijs-rendering"
+    },
+    {
+      "name": "platformer",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/genres/platformer",
+      "skill_md": "yes",
+      "frontmatter_name": "platformer"
+    },
+    {
+      "name": "pr",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/pr",
+      "skill_md": "yes",
+      "frontmatter_name": "pr"
+    },
+    {
+      "name": "probability-model",
+      "source_repo": "lpf513-gameSkills",
+      "upstream_url": "https://github.com/lpf513/gameSkills",
+      "commit": "075f2415c66848fca020c58872d4c1c7859ad597",
+      "repo_subpath": "probability-model",
+      "skill_md": "yes",
+      "frontmatter_name": "probability-model"
+    },
+    {
+      "name": "procedural-gen",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/procedural-gen",
+      "skill_md": "yes",
+      "frontmatter_name": "procedural-gen"
+    },
+    {
+      "name": "procedural-modeling",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/procedural-modeling",
+      "skill_md": "yes",
+      "frontmatter_name": "procedural-modeling"
+    },
+    {
+      "name": "prop-artist",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/prop-artist",
+      "skill_md": "yes",
+      "frontmatter_name": "prop-artist"
+    },
+    {
+      "name": "prototype",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/prototype",
+      "skill_md": "yes",
+      "frontmatter_name": "prototype"
+    },
+    {
+      "name": "prototype-fast",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/workflows/prototype-fast",
+      "skill_md": "yes",
+      "frontmatter_name": "prototype-fast"
+    },
+    {
+      "name": "psx-horror-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/psx-horror-style",
+      "skill_md": "yes",
+      "frontmatter_name": "psx-horror-style"
+    },
+    {
+      "name": "puzzle",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/genres/puzzle",
+      "skill_md": "yes",
+      "frontmatter_name": "puzzle"
+    },
+    {
+      "name": "pygame-core",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/pygame-core",
+      "skill_md": "yes",
+      "frontmatter_name": "pygame-core"
+    },
+    {
+      "name": "qa-review",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/qa-review",
+      "skill_md": "yes",
+      "frontmatter_name": "qa-review"
+    },
+    {
+      "name": "realistic-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/realistic-style",
+      "skill_md": "yes",
+      "frontmatter_name": "realistic-style"
+    },
+    {
+      "name": "rendering",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/rendering",
+      "skill_md": "yes",
+      "frontmatter_name": "rendering"
+    },
+    {
+      "name": "renpy",
+      "source_repo": "milab-renpy",
+      "upstream_url": "https://github.com/MiLab-Bit/renpy",
+      "commit": "ef2685e3e43bb3530fa3d3692367370141477bd0",
+      "repo_subpath": ".",
+      "skill_md": "yes",
+      "frontmatter_name": "renpy"
+    },
+    {
+      "name": "research",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/research",
+      "skill_md": "yes",
+      "frontmatter_name": "research"
+    },
+    {
+      "name": "retopology",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/retopology",
+      "skill_md": "yes",
+      "frontmatter_name": "retopology"
+    },
+    {
+      "name": "retro",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/retro",
+      "skill_md": "yes",
+      "frontmatter_name": "retro"
+    },
+    {
+      "name": "retro-16bit-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/retro-16bit-style",
+      "skill_md": "yes",
+      "frontmatter_name": "retro-16bit-style"
+    },
+    {
+      "name": "retro-8bit-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/retro-8bit-style",
+      "skill_md": "yes",
+      "frontmatter_name": "retro-8bit-style"
+    },
+    {
+      "name": "rigging",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/rigging",
+      "skill_md": "yes",
+      "frontmatter_name": "rigging"
+    },
+    {
+      "name": "roblox-characters",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/roblox-characters",
+      "skill_md": "yes",
+      "frontmatter_name": "roblox-characters"
+    },
+    {
+      "name": "roblox-datastores",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/roblox-datastores",
+      "skill_md": "yes",
+      "frontmatter_name": "roblox-datastores"
+    },
+    {
+      "name": "roblox-luau",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/roblox-luau",
+      "skill_md": "yes",
+      "frontmatter_name": "roblox-luau"
+    },
+    {
+      "name": "roblox-networking",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/roblox-networking",
+      "skill_md": "yes",
+      "frontmatter_name": "roblox-networking"
+    },
+    {
+      "name": "roblox-physics",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/roblox-physics",
+      "skill_md": "yes",
+      "frontmatter_name": "roblox-physics"
+    },
+    {
+      "name": "roblox-simulator-economy",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/roblox-simulator-economy",
+      "skill_md": "yes",
+      "frontmatter_name": "roblox-simulator-economy"
+    },
+    {
+      "name": "roblox-studio-workflow",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/roblox-studio-workflow",
+      "skill_md": "yes",
+      "frontmatter_name": "roblox-studio-workflow"
+    },
+    {
+      "name": "roblox-ui",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/other-engines/roblox-ui",
+      "skill_md": "yes",
+      "frontmatter_name": "roblox-ui"
+    },
+    {
+      "name": "roguelike",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/genres/roguelike",
+      "skill_md": "yes",
+      "frontmatter_name": "roguelike"
+    },
+    {
+      "name": "router",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "router",
+      "skill_md": "yes",
+      "frontmatter_name": "router"
+    },
+    {
+      "name": "rpg",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/genres/rpg",
+      "skill_md": "yes",
+      "frontmatter_name": "rpg"
+    },
+    {
+      "name": "save-systems",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/save-systems",
+      "skill_md": "yes",
+      "frontmatter_name": "save-systems"
+    },
+    {
+      "name": "scaffold-exercises",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/misc/scaffold-exercises",
+      "skill_md": "yes",
+      "frontmatter_name": "scaffold-exercises"
+    },
+    {
+      "name": "scene-assembly",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/scene-assembly",
+      "skill_md": "yes",
+      "frontmatter_name": "scene-assembly"
+    },
+    {
+      "name": "sci-fi-punk-worlds",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/sci-fi-punk-worlds",
+      "skill_md": "yes",
+      "frontmatter_name": "sci-fi-punk-worlds"
+    },
+    {
+      "name": "sculpting",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/sculpting",
+      "skill_md": "yes",
+      "frontmatter_name": "sculpting"
+    },
+    {
+      "name": "set-dressing",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/set-dressing",
+      "skill_md": "yes",
+      "frontmatter_name": "set-dressing"
+    },
+    {
+      "name": "shader-programming",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/disciplines/shader-programming",
+      "skill_md": "yes",
+      "frontmatter_name": "shader-programming"
+    },
+    {
+      "name": "steam-publish",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/workflows/steam-publish",
+      "skill_md": "yes",
+      "frontmatter_name": "steam-publish"
+    },
+    {
+      "name": "stop-motion-craft-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/stop-motion-craft-style",
+      "skill_md": "yes",
+      "frontmatter_name": "stop-motion-craft-style"
+    },
+    {
+      "name": "stylized-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/stylized-style",
+      "skill_md": "yes",
+      "frontmatter_name": "stylized-style"
+    },
+    {
+      "name": "survival-crafting",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/genres/survival-crafting",
+      "skill_md": "yes",
+      "frontmatter_name": "survival-crafting"
+    },
+    {
+      "name": "tdd",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/tdd",
+      "skill_md": "yes",
+      "frontmatter_name": "tdd"
+    },
+    {
+      "name": "teach",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/productivity/teach",
+      "skill_md": "yes",
+      "frontmatter_name": "teach"
+    },
+    {
+      "name": "texture-workflow",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/texture-workflow",
+      "skill_md": "yes",
+      "frontmatter_name": "texture-workflow"
+    },
+    {
+      "name": "threejs-gltf-loading",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/web-engines/threejs-gltf-loading",
+      "skill_md": "yes",
+      "frontmatter_name": "threejs-gltf-loading"
+    },
+    {
+      "name": "threejs-materials-lighting",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/web-engines/threejs-materials-lighting",
+      "skill_md": "yes",
+      "frontmatter_name": "threejs-materials-lighting"
+    },
+    {
+      "name": "threejs-scene-setup",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/web-engines/threejs-scene-setup",
+      "skill_md": "yes",
+      "frontmatter_name": "threejs-scene-setup"
+    },
+    {
+      "name": "to-questionnaire",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/productivity/to-questionnaire",
+      "skill_md": "yes",
+      "frontmatter_name": "to-questionnaire"
+    },
+    {
+      "name": "to-spec",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/to-spec",
+      "skill_md": "yes",
+      "frontmatter_name": "to-spec"
+    },
+    {
+      "name": "to-tickets",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/to-tickets",
+      "skill_md": "yes",
+      "frontmatter_name": "to-tickets"
+    },
+    {
+      "name": "tower-defense",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/genres/tower-defense",
+      "skill_md": "yes",
+      "frontmatter_name": "tower-defense"
+    },
+    {
+      "name": "triage",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/triage",
+      "skill_md": "yes",
+      "frontmatter_name": "triage"
+    },
+    {
+      "name": "unity-animation",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unity/unity-animation",
+      "skill_md": "yes",
+      "frontmatter_name": "unity-animation"
+    },
+    {
+      "name": "unity-build-pipeline",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unity/unity-build-pipeline",
+      "skill_md": "yes",
+      "frontmatter_name": "unity-build-pipeline"
+    },
+    {
+      "name": "unity-build-size",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unity/unity-build-size",
+      "skill_md": "yes",
+      "frontmatter_name": "unity-build-size"
+    },
+    {
+      "name": "unity-csharp-scripting",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unity/unity-csharp-scripting",
+      "skill_md": "yes",
+      "frontmatter_name": "unity-csharp-scripting"
+    },
+    {
+      "name": "unity-input-system",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unity/unity-input-system",
+      "skill_md": "yes",
+      "frontmatter_name": "unity-input-system"
+    },
+    {
+      "name": "unity-navmesh",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unity/unity-navmesh",
+      "skill_md": "yes",
+      "frontmatter_name": "unity-navmesh"
+    },
+    {
+      "name": "unity-physics",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unity/unity-physics",
+      "skill_md": "yes",
+      "frontmatter_name": "unity-physics"
+    },
+    {
+      "name": "unity-scriptableobjects",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unity/unity-scriptableobjects",
+      "skill_md": "yes",
+      "frontmatter_name": "unity-scriptableobjects"
+    },
+    {
+      "name": "unity-tilemap-2d",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unity/unity-tilemap-2d",
+      "skill_md": "yes",
+      "frontmatter_name": "unity-tilemap-2d"
+    },
+    {
+      "name": "unreal-behavior-trees",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unreal/unreal-behavior-trees",
+      "skill_md": "yes",
+      "frontmatter_name": "unreal-behavior-trees"
+    },
+    {
+      "name": "unreal-blueprints",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unreal/unreal-blueprints",
+      "skill_md": "yes",
+      "frontmatter_name": "unreal-blueprints"
+    },
+    {
+      "name": "unreal-cpp-gameplay",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unreal/unreal-cpp-gameplay",
+      "skill_md": "yes",
+      "frontmatter_name": "unreal-cpp-gameplay"
+    },
+    {
+      "name": "unreal-enhanced-input",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unreal/unreal-enhanced-input",
+      "skill_md": "yes",
+      "frontmatter_name": "unreal-enhanced-input"
+    },
+    {
+      "name": "unreal-niagara",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unreal/unreal-niagara",
+      "skill_md": "yes",
+      "frontmatter_name": "unreal-niagara"
+    },
+    {
+      "name": "unreal-packaging",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/unreal/unreal-packaging",
+      "skill_md": "yes",
+      "frontmatter_name": "unreal-packaging"
+    },
+    {
+      "name": "uv-workflow",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/uv-workflow",
+      "skill_md": "yes",
+      "frontmatter_name": "uv-workflow"
+    },
+    {
+      "name": "vector-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/vector-style",
+      "skill_md": "yes",
+      "frontmatter_name": "vector-style"
+    },
+    {
+      "name": "vegetation-artist",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/vegetation-artist",
+      "skill_md": "yes",
+      "frontmatter_name": "vegetation-artist"
+    },
+    {
+      "name": "vehicle-artist",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/vehicle-artist",
+      "skill_md": "yes",
+      "frontmatter_name": "vehicle-artist"
+    },
+    {
+      "name": "vfx-fx",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/vfx-fx",
+      "skill_md": "yes",
+      "frontmatter_name": "vfx-fx"
+    },
+    {
+      "name": "visual-console-eras",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/visual-console-eras",
+      "skill_md": "yes",
+      "frontmatter_name": "visual-console-eras"
+    },
+    {
+      "name": "visual-novel",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/genres/visual-novel",
+      "skill_md": "yes",
+      "frontmatter_name": "visual-novel"
+    },
+    {
+      "name": "voxel-style",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/voxel-style",
+      "skill_md": "yes",
+      "frontmatter_name": "voxel-style"
+    },
+    {
+      "name": "wait-what",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/productivity/wait-what",
+      "skill_md": "yes",
+      "frontmatter_name": "wait-what"
+    },
+    {
+      "name": "wayfinder",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/wayfinder",
+      "skill_md": "yes",
+      "frontmatter_name": "wayfinder"
+    },
+    {
+      "name": "web-game-playtest",
+      "source_repo": "awesome-gamedev-agent-skills",
+      "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "repo_subpath": "skills/web-engines/web-game-playtest",
+      "skill_md": "yes",
+      "frontmatter_name": "web-game-playtest"
+    },
+    {
+      "name": "wizard",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/engineering/wizard",
+      "skill_md": "yes",
+      "frontmatter_name": "wizard"
+    },
+    {
+      "name": "writing-for-agents",
+      "source_repo": "mattpocock-skills",
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "repo_subpath": "skills/productivity/writing-for-agents",
+      "skill_md": "yes",
+      "frontmatter_name": "writing-for-agents"
+    }
+  ]
+}
