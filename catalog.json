@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "baseline": "2026-12-16",
+  "provenance": "Operator-reported Ubuntu x86_64 inventory; not a lockfile or independently verified upstream compatibility matrix.",
+  "reported_skills": 217,
+  "reported_broken_links": 0,
+  "entries": [
+    {
+      "id": "codex",
+      "category": "agent",
+      "observed_version": "0.178.0",
+      "upstream": "https://github.com/openai/codex",
+      "method": "npm",
+      "package_or_selection": "@openai/codex",
+      "status": "optional",
+      "notes": "Provider/auth required; not a universal prerequisite"
+    },
+    {
+      "id": "context-mode",
+      "category": "context",
+      "observed_version": "2.2.20",
+      "upstream": "https://github.com/mksglu/context-mode",
+      "method": "native-plugin",
+      "package_or_selection": "context-mode",
+      "status": "recommended",
+      "notes": "Client-specific hooks; Codex verified by operator"
+    },
+    {
+      "id": "rtk",
+      "category": "context",
+      "observed_version": "1.3.0",
+      "upstream": "https://github.com/rtk-ai/rtk",
+      "method": "release",
+      "package_or_selection": "rtk",
+      "status": "standby",
+      "notes": "Do not enable overlapping hooks automatically"
+    },
+    {
+      "id": "codebase-memory-mcp",
+      "category": "context",
+      "observed_version": "0.13.0",
+      "upstream": "https://github.com/DeusData/codebase-memory-mcp",
+      "method": "release",
+      "package_or_selection": "codebase-memory-mcp",
+      "status": "recommended",
+      "notes": "stdio; index on demand"
+    },
+    {
+      "id": "ccusage",
+      "category": "context",
+      "observed_version": "20.1.3",
+      "upstream": "https://github.com/ryoppippi/ccusage",
+      "method": "npm",
+      "package_or_selection": "@ccusage",
+      "status": "standby",
+      "notes": "Resolve exact package before install"
+    },
+    {
+      "id": "ripgrep",
+      "category": "engineering",
+      "observed_version": "14.1.0",
+      "upstream": "https://github.com/BurntSushi/ripgrep",
+      "method": "apt",
+      "package_or_selection": "ripgrep",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "fd",
+      "category": "engineering",
+      "observed_version": "9.0.0",
+      "upstream": "https://github.com/sharkdp/fd",
+      "method": "apt",
+      "package_or_selection": "fd-find",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "universal-ctags",
+      "category": "engineering",
+      "observed_version": "5.9.0",
+      "upstream": "https://github.com/universal-ctags/ctags",
+      "method": "apt",
+      "package_or_selection": "universal-ctags",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "aria2",
+      "category": "engineering",
+      "observed_version": "1.37.0",
+      "upstream": "https://github.com/aria2/aria2",
+      "method": "apt",
+      "package_or_selection": "aria2",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "ast-grep",
+      "category": "engineering",
+      "observed_version": "0.51.4",
+      "upstream": "https://github.com/ast-grep/ast-grep",
+      "method": "release",
+      "package_or_selection": "ast-grep",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "difftastic",
+      "category": "engineering",
+      "observed_version": "0.72.0",
+      "upstream": "https://github.com/Wilfred/difftastic",
+      "method": "release",
+      "package_or_selection": "difftastic",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "gitleaks",
+      "category": "engineering",
+      "observed_version": "8.30.1",
+      "upstream": "https://github.com/gitleaks/gitleaks",
+      "method": "release",
+      "package_or_selection": "gitleaks",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "uv",
+      "category": "engineering",
+      "observed_version": "0.13.15",
+      "upstream": "https://github.com/astral-sh/uv",
+      "method": "release",
+      "package_or_selection": "uv",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "jq",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://github.com/jqlang/jq",
+      "method": "apt",
+      "package_or_selection": "jq",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "ruff",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://github.com/astral-sh/ruff",
+      "method": "release",
+      "package_or_selection": "ruff",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "shellcheck",
+      "category": "engineering",
+      "observed_version": "0.9.0",
+      "upstream": "https://github.com/koalaman/shellcheck",
+      "method": "apt",
+      "package_or_selection": "shellcheck",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "shfmt",
+      "category": "engineering",
+      "observed_version": "3.8.0",
+      "upstream": "https://github.com/mvdan/sh",
+      "method": "apt",
+      "package_or_selection": "shfmt",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "just",
+      "category": "engineering",
+      "observed_version": "1.21.0",
+      "upstream": "https://github.com/casey/just",
+      "method": "apt",
+      "package_or_selection": "just",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "lnav",
+      "category": "engineering",
+      "observed_version": "0.11.2",
+      "upstream": "https://github.com/tstack/lnav",
+      "method": "apt",
+      "package_or_selection": "lnav",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "actionlint",
+      "category": "engineering",
+      "observed_version": "1.7.12",
+      "upstream": "https://github.com/rhysd/actionlint",
+      "method": "release",
+      "package_or_selection": "actionlint",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "hadolint",
+      "category": "engineering",
+      "observed_version": "2.16.1",
+      "upstream": "https://github.com/hadolint/hadolint",
+      "method": "release",
+      "package_or_selection": "hadolint",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "hurl",
+      "category": "engineering",
+      "observed_version": "8.1.0",
+      "upstream": "https://github.com/Orange-OpenSource/hurl",
+      "method": "release",
+      "package_or_selection": "hurl / hurlfmt",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "oha",
+      "category": "engineering",
+      "observed_version": "1.17.0",
+      "upstream": "https://github.com/hatoo/oha",
+      "method": "release",
+      "package_or_selection": "oha",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "osv-scanner",
+      "category": "engineering",
+      "observed_version": "2.7.1",
+      "upstream": "https://github.com/google/osv-scanner",
+      "method": "release",
+      "package_or_selection": "osv-scanner",
+      "status": "recommended",
+      "notes": "Check existing executable, platform and release integrity"
+    },
+    {
+      "id": "mattpocock-skills",
+      "category": "skills",
+      "observed_version": null,
+      "upstream": "https://github.com/mattpocock/skills",
+      "method": "git",
+      "package_or_selection": "29 stable skills",
+      "status": "recommended",
+      "notes": "Exclude deprecated, in-progress and installer skills"
+    },
+    {
+      "id": "frontend-design",
+      "category": "skills",
+      "observed_version": null,
+      "upstream": "https://github.com/anthropics/skills",
+      "method": "git",
+      "package_or_selection": "skills/frontend-design",
+      "status": "recommended",
+      "notes": "Do not link webapp-testing until browser dependencies available"
+    },
+    {
+      "id": "gamedev-skills",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "method": "git",
+      "package_or_selection": "82 skills + router",
+      "status": "optional",
+      "notes": "Game profile; inspect names and dependencies"
+    },
+    {
+      "id": "godogen",
+      "category": "game",
+      "observed_version": "07eaa1d",
+      "upstream": "https://github.com/htdt/godogen",
+      "method": "git",
+      "package_or_selection": "skills/engine-guide",
+      "status": "optional",
+      "notes": "Exclude paid asset-gen"
+    },
+    {
+      "id": "gameSkills",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://github.com/lpf513/gameSkills",
+      "method": "git",
+      "package_or_selection": "10 of 11 skills",
+      "status": "optional",
+      "notes": "Skip level-design collision"
+    },
+    {
+      "id": "blender-skills",
+      "category": "art",
+      "observed_version": null,
+      "upstream": "https://github.com/arjun988/blender-skills",
+      "method": "git",
+      "package_or_selection": "91 selected skills",
+      "status": "optional",
+      "notes": "Exclude Unity/Unreal export, paid Meshy, duplicate godot-export"
+    },
+    {
+      "id": "blender-game-skills",
+      "category": "art",
+      "observed_version": null,
+      "upstream": "https://github.com/majidmanzarpour/blender-game-skills",
+      "method": "git",
+      "package_or_selection": "1 skill",
+      "status": "optional",
+      "notes": "Blender profile"
+    },
+    {
+      "id": "blender",
+      "category": "art",
+      "observed_version": "4.5.16",
+      "upstream": "https://www.blender.org/download/",
+      "method": "release",
+      "package_or_selection": "Blender",
+      "status": "optional",
+      "notes": "Headless binary"
+    },
+    {
+      "id": "mcp-for-blender",
+      "category": "art",
+      "observed_version": "2.6.6",
+      "upstream": "https://github.com/ahujasid/mcp-for-blender",
+      "method": "git",
+      "package_or_selection": "mcp-for-blender",
+      "status": "optional",
+      "notes": "Repo ref c1f669a; Xvfb bridge; keep stopped until needed"
+    },
+    {
+      "id": "godot",
+      "category": "game",
+      "observed_version": "4.8-stable",
+      "upstream": "https://github.com/godotengine/godot",
+      "method": "release",
+      "package_or_selection": "Godot",
+      "status": "optional",
+      "notes": "Headless"
+    },
+    {
+      "id": "three",
+      "category": "game",
+      "observed_version": "0.187.0",
+      "upstream": "https://github.com/mrdoob/three.js",
+      "method": "npm",
+      "package_or_selection": "three",
+      "status": "optional",
+      "notes": "Project dependency"
+    },
+    {
+      "id": "rapier",
+      "category": "game",
+      "observed_version": "0.21.0",
+      "upstream": "https://github.com/dimforge/rapier.js",
+      "method": "npm",
+      "package_or_selection": "@dimforge/rapier3d-compat",
+      "status": "optional",
+      "notes": "Project dependency; WASM"
+    },
+    {
+      "id": "renpy",
+      "category": "game",
+      "observed_version": "8.6.2",
+      "upstream": "https://www.renpy.org/",
+      "method": "release",
+      "package_or_selection": "Ren'Py SDK",
+      "status": "optional",
+      "notes": "Headless lint/compile; local custom skill not distributed"
+    },
+    {
+      "id": "ffmpeg",
+      "category": "art",
+      "observed_version": "6.1.1",
+      "upstream": "https://github.com/FFmpeg/FFmpeg",
+      "method": "apt",
+      "package_or_selection": "ffmpeg",
+      "status": "optional",
+      "notes": "Media profile"
+    },
+    {
+      "id": "imagemagick",
+      "category": "art",
+      "observed_version": "6.9.12",
+      "upstream": "https://github.com/ImageMagick/ImageMagick",
+      "method": "apt",
+      "package_or_selection": "imagemagick",
+      "status": "optional",
+      "notes": "Media profile"
+    },
+    {
+      "id": "sox",
+      "category": "art",
+      "observed_version": "14.4.2",
+      "upstream": "https://github.com/chirlu/sox",
+      "method": "apt",
+      "package_or_selection": "sox",
+      "status": "optional",
+      "notes": "Media profile"
+    },
+    {
+      "id": "assimp",
+      "category": "art",
+      "observed_version": "5.3.1",
+      "upstream": "https://github.com/assimp/assimp",
+      "method": "apt",
+      "package_or_selection": "assimp-utils",
+      "status": "optional",
+      "notes": "Asset conversion"
+    },
+    {
+      "id": "gltf-transform",
+      "category": "art",
+      "observed_version": "4.5.1",
+      "upstream": "https://github.com/donmccurdy/glTF-Transform",
+      "method": "npm",
+      "package_or_selection": "@gltf-transform/cli",
+      "status": "optional",
+      "notes": "Asset optimization"
+    },
+    {
+      "id": "dreamuv",
+      "category": "reference",
+      "observed_version": null,
+      "upstream": "https://github.com/leukbaars/DreamUV",
+      "method": "git",
+      "package_or_selection": "21 bpy scripts",
+      "status": "reference",
+      "notes": "Not registered skills"
+    },
+    {
+      "id": "codex-gamedev-harness",
+      "category": "reference",
+      "observed_version": null,
+      "upstream": "https://github.com/ddalkakgames/codex-gamedev-harness",
+      "method": "git",
+      "package_or_selection": "framework/",
+      "status": "reference",
+      "notes": "Neutral templates only; no runtime"
+    }
+  ],
+  "deferred": [
+    "Playwright/Chromium",
+    "Bun",
+    "Ninja",
+    "sccache",
+    "Biome",
+    "Semgrep",
+    "Comby",
+    "Hyperfine",
+    "Watchexec",
+    "mise",
+    "Repomix",
+    "Scrapling",
+    "Crawl4AI",
+    "Jina Reader",
+    "Agent Browser",
+    "Serena",
+    "CodeDB",
+    "Headroom",
+    "Vitest",
+    "k6",
+    "StrykerJS",
+    "Testcontainers",
+    "HTTPie",
+    "Schemathesis",
+    "Spectral",
+    "Buf",
+    "Atlas",
+    "SQLFluff",
+    "SQLGlot",
+    "DuckDB",
+    "Polars",
+    "dbt Core",
+    "Pandera",
+    "pgcli",
+    "Ansible",
+    "OpenTofu",
+    "Dagger",
+    "Trivy",
+    "Syft",
+    "Grype",
+    "Checkov",
+    "Renovate",
+    "Grafana",
+    "Prometheus",
+    "Jaeger",
+    "MCP SDK",
+    "Pydantic AI",
+    "LiteLLM",
+    "Instructor",
+    "Outlines"
+  ],
+  "candidate_upstreams": [
+    {
+      "url": "https://github.com/jammyfu/open-game-skills",
+      "decision": "neutral disciplines only on demand"
+    },
+    {
+      "url": "https://github.com/twglhk/gamedev-agent-skills",
+      "decision": "neutral subset on demand"
+    },
+    {
+      "url": "https://github.com/fagemx/gstack-game",
+      "decision": "excluded scoring harness"
+    },
+    {
+      "url": "https://github.com/rondorkerin/gamestack",
+      "decision": "excluded plugin wrapper"
+    },
+    {
+      "url": "https://github.com/fcsouza/agent-skills",
+      "decision": "not cloned"
+    }
+  ]
+}
