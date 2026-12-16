@@ -9,12 +9,13 @@ Universal Agent Toolchain Catalog by MiLab.
 ## Start here
 
 - [Machine-readable catalog](catalog.json)
+- [Skill inventory (217)](skills/inventory.md) · [JSON manifest](skills/manifest.json) · [CSV](skills/manifest.csv)
 - [Installation guide](docs/installation.md)
 - [Selection policy](docs/selection-policy.md)
 
 Give this repository to your Agent and ask it to inspect the catalog, select a profile, verify upstream releases and existing dependencies, propose an installation plan, and validate approved changes. Never blindly install every entry.
 
-## Catalog
+## Catalog v1.1 (45 entries)
 
 ### agent
 
@@ -73,6 +74,7 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 | [three](https://github.com/mrdoob/three.js) | 0.187.0 | optional |
 | [rapier](https://github.com/dimforge/rapier.js) | 0.21.0 | optional |
 | [renpy](https://www.renpy.org/) | 8.6.2 | optional |
+| [renpy-skill](https://github.com/MiLab-Bit/renpy) | Pinned commit | optional |
 
 ### art
 
@@ -97,7 +99,7 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 
 ## Baseline
 
-Operator-reported: 217 registered skills, zero broken links, 38 healthy checks, zero genuine failures. These are historical installation observations, not a promise of compatibility or a reproducible lockfile. Exact skill paths and upstream commits still need export. Model provider configuration is separate.
+Operator-reported: 217 registered skills, zero broken links, 38 healthy checks, zero genuine failures. These are historical installation observations, not a promise of compatibility or a reproducible lockfile. Catalog v1.1 records 217 unique skills with repository-relative paths and full commit SHAs across eight repositories. The published Ren'Py skill is separate from its SDK. Other upstream paths and dependencies remain subject to verification. Model provider configuration is separate.
 
 ## Boundaries
 
