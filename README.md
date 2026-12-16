@@ -90,7 +90,7 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 | [sox](https://github.com/chirlu/sox) | 14.4.2 | optional |
 | [assimp](https://github.com/assimp/assimp) | 5.3.1 | optional |
 | [gltf-transform](https://github.com/donmccurdy/glTF-Transform) | 4.5.1 | optional |
-| [inkscape](https://github.com/inkscape/inkscape) | Unpinned | optional |
+| [inkscape](https://github.com/inkscape/inkscape) | 1.2.2 | optional |
 | [effekseer](https://github.com/effekseer/Effekseer) | Unpinned | optional |
 | [material-maker](https://github.com/RodZill4/material-maker) | Unpinned | optional |
 | [krita](https://github.com/KDE/krita) | Unpinned | optional |
