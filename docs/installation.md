@@ -8,3 +8,7 @@
 6. Record installed versions, commits, checksums, exact skill paths, PASS/FAIL, deferred items and disk usage in a local STACK.md. Roll back only changes made in this session.
 
 This catalog is a download planning input, not an executable installer. No claim of cross-client end-to-end validation.
+
+## Pinned skill selection
+
+Use [manifest.json](../skills/manifest.json) as the authoritative skill selection list; CSV and Markdown are derived views. Group by upstream URL and commit, fetch each repository once, check out the recorded commit, inspect the listed directory and SKILL.md, then register only approved skills using the client's native mechanism. `.` denotes repository root. Resolve SDK_ROOT locally for Ren'Py; install its SDK separately. Do not assume Unity, Unreal, Roblox, browser or Claude-specific skills are executable on a headless Codex host. Check dependencies and client compatibility before activation. The historical inventory is not a mandatory installation profile.
