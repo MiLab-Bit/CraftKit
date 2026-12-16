@@ -1,6 +1,6 @@
 # Skill inventory
 
-217 unique skills across eight pinned repositories. SKILL.md and frontmatter checks are operator-reported; Renpy remote source independently read. Paths are repository-relative, not host paths. See [manifest.json](manifest.json) for machine-readable source of truth.
+228 unique skills across nine pinned repositories. SKILL.md and frontmatter checks are operator-reported; Renpy remote source independently read. Paths are repository-relative, not host paths. See [manifest.json](manifest.json) for machine-readable source of truth.
 
 ## awesome-gamedev-agent-skills (83)
 
@@ -274,3 +274,21 @@
 | Skill | Repository directory |
 |---|---|
 | renpy | `.` |
+
+## ForgeSkills (11)
+
+[Upstream](https://github.com/sekaikx/ForgeSkills/tree/cefbba0720b58b110a2e8ab36e71e46246ea1e29) · `cefbba0720b58b110a2e8ab36e71e46246ea1e29` · Apache-2.0 · neutral art/workflow subsets; five overlapping subsets skipped against existing skills.
+
+| Skill | Repository directory |
+|---|---|
+| forge-art-direction | `skills/gamedev-art-direction` |
+| forge-blender-headless | `skills/gamedev-blender-headless` |
+| forge-foliage | `skills/gamedev-foliage` |
+| forge-godot-visual-polish | `skills/gamedev-godot-visual-polish` |
+| forge-locomotion | `skills/gamedev-locomotion` |
+| forge-modular-kit | `skills/gamedev-modular-kit` |
+| forge-reference-reconstruction | `skills/gamedev-reference-reconstruction` |
+| forge-vfx-impact | `skills/gamedev-vfx-impact` |
+| forge-visual-artifacts | `skills/gamedev-visual-artifacts` |
+| forge-visual-iteration | `skills/gamedev-visual-iteration` |
+| forge-world-from-data | `skills/gamedev-world-from-data` |

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "baseline": "2026-12-16",
   "provenance": "Operator-reported Ubuntu x86_64 inventory; not a lockfile or independently verified upstream compatibility matrix.",
-  "reported_skills": 217,
+  "reported_skills": 228,
   "reported_broken_links": 0,
   "entries": [
     {
@@ -536,6 +536,46 @@
       "status": "optional",
       "license": "GPL-2.0",
       "notes": "Pixel art / sprite sheet / frame animation GUI. Desktop machine only."
+    },
+    {
+      "id": "gltf-validator",
+      "category": "art",
+      "observed_version": "2.0.0-dev.3.10",
+      "upstream": "https://github.com/KhronosGroup/glTF-Validator",
+      "method": "npm",
+      "package_or_selection": "gltf-validator",
+      "status": "optional",
+      "notes": "Apache-2.0 Node library (validateBytes/validateString); npm package has no CLI bin. Native gltf_validator CLI requires Dart SDK (deferred). Project-level dependency, not a global install. Complements gltf-transform (validation vs optimization)."
+    },
+    {
+      "id": "ozz-animation",
+      "category": "game",
+      "observed_version": "Unpinned",
+      "upstream": "https://github.com/guillaumeblanc/ozz-animation",
+      "method": "source",
+      "package_or_selection": "ozz-animation",
+      "status": "optional",
+      "notes": "MIT C++ skeletal animation runtime and offline tools; compile per project, not globally installed."
+    },
+    {
+      "id": "three-quarks",
+      "category": "game",
+      "observed_version": "Unpinned",
+      "upstream": "https://github.com/Alchemist0823/three.quarks",
+      "method": "npm",
+      "package_or_selection": "three.quarks",
+      "status": "optional",
+      "notes": "Web particle runtime; project-level npm dependency, installed with the Web project."
+    },
+    {
+      "id": "polyhaven-api",
+      "category": "art",
+      "observed_version": "Unpinned",
+      "upstream": "https://github.com/Poly-Haven/Public-API",
+      "method": "remote-api",
+      "package_or_selection": "Poly Haven public REST API",
+      "status": "reference",
+      "notes": "AGPL-3.0 applies to the server code; consume the public API only, do not deploy or redistribute the server. Assets are CC0; follow ToS and attribution requirements."
     }
   ],
   "deferred": [
@@ -589,7 +629,17 @@
     "LiteLLM",
     "Instructor",
     "Outlines",
-    "ComfyUI"
+    "ComfyUI",
+    "resvg (Apache-2.0/MIT; no Linux prebuilt binary, host has no Rust toolchain)",
+    "KTX-Software (Apache-2.0; C++/CMake build chain, Vulkan deps; texture compression on demand)",
+    "Dart SDK (prerequisite for gltf_validator native CLI)",
+    "RIFE ncnn Vulkan (GPU/Vulkan; loop-repair dependency of sprite-gen; CPU path needs Torch/CUDA)",
+    "Paid image/video generation API routes (OpenAI/Gemini/xAI/BytePlus ModelArk/fal.ai) - excluded by policy, no keys stored",
+    "TripoSR (GPU model, deferred)",
+    "mesh-splatting (GPU, deferred)",
+    "freemocap (heavy motion capture, deferred)",
+    "backgroundremover (Torch/GPU, deferred)",
+    "mulosbron/game-dev-skills (excluded wholesale: no top-level LICENSE; 2D generation depends on paid API/GPU; vendored items must trace their upstream directly)"
   ],
   "candidate_upstreams": [
     {
@@ -611,8 +661,36 @@
     {
       "url": "https://github.com/fcsouza/agent-skills",
       "decision": "not cloned"
+    },
+    {
+      "url": "https://github.com/sekaikx/ForgeSkills",
+      "decision": "11 neutral art/workflow subsets linked at cefbba07; Apache-2.0; 5 overlapping subsets (animation/lighting/procedural-modeling/camera/texture-authoring) skipped against existing skills"
+    },
+    {
+      "url": "https://github.com/mulosbron/game-dev-skills",
+      "decision": "excluded wholesale: no top-level LICENSE; 2D generation relies on paid API/GPU; vendored libraries trace their own upstream"
+    },
+    {
+      "url": "https://github.com/KhronosGroup/glTF-Validator",
+      "decision": "cataloged as project-level Node library; native CLI deferred on Dart SDK"
+    },
+    {
+      "url": "https://github.com/linebender/resvg",
+      "decision": "deferred: prebuilt Linux binary and Rust toolchain pending"
+    },
+    {
+      "url": "https://github.com/KhronosGroup/KTX-Software",
+      "decision": "deferred: C++/CMake build chain pending; on-demand texture compression"
+    },
+    {
+      "url": "https://github.com/guillaumeblanc/ozz-animation",
+      "decision": "project-level C++ animation library"
+    },
+    {
+      "url": "https://github.com/Poly-Haven/Public-API",
+      "decision": "remote API consumption only; AGPL server code must not be deployed"
     }
   ],
-  "catalog_version": "1.2",
+  "catalog_version": "1.3",
   "skill_manifest": "skills/manifest.json"
 }

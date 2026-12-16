@@ -216,3 +216,14 @@ wayfinder,mattpocock-skills,https://github.com/mattpocock/skills,4cf254eb8ad1036
 web-game-playtest,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/web-engines/web-game-playtest,yes,web-game-playtest
 wizard,mattpocock-skills,https://github.com/mattpocock/skills,4cf254eb8ad1036500595515332f8b3030c25cce,skills/engineering/wizard,yes,wizard
 writing-for-agents,mattpocock-skills,https://github.com/mattpocock/skills,4cf254eb8ad1036500595515332f8b3030c25cce,skills/productivity/writing-for-agents,yes,writing-for-agents
+forge-art-direction,ForgeSkills,https://github.com/sekaikx/ForgeSkills,cefbba0720b58b110a2e8ab36e71e46246ea1e29,skills/gamedev-art-direction,yes,gamedev-art-direction
+forge-blender-headless,ForgeSkills,https://github.com/sekaikx/ForgeSkills,cefbba0720b58b110a2e8ab36e71e46246ea1e29,skills/gamedev-blender-headless,yes,gamedev-blender-headless
+forge-foliage,ForgeSkills,https://github.com/sekaikx/ForgeSkills,cefbba0720b58b110a2e8ab36e71e46246ea1e29,skills/gamedev-foliage,yes,gamedev-foliage
+forge-godot-visual-polish,ForgeSkills,https://github.com/sekaikx/ForgeSkills,cefbba0720b58b110a2e8ab36e71e46246ea1e29,skills/gamedev-godot-visual-polish,yes,gamedev-godot-visual-polish
+forge-locomotion,ForgeSkills,https://github.com/sekaikx/ForgeSkills,cefbba0720b58b110a2e8ab36e71e46246ea1e29,skills/gamedev-locomotion,yes,gamedev-locomotion
+forge-modular-kit,ForgeSkills,https://github.com/sekaikx/ForgeSkills,cefbba0720b58b110a2e8ab36e71e46246ea1e29,skills/gamedev-modular-kit,yes,gamedev-modular-kit
+forge-reference-reconstruction,ForgeSkills,https://github.com/sekaikx/ForgeSkills,cefbba0720b58b110a2e8ab36e71e46246ea1e29,skills/gamedev-reference-reconstruction,yes,gamedev-reference-reconstruction
+forge-vfx-impact,ForgeSkills,https://github.com/sekaikx/ForgeSkills,cefbba0720b58b110a2e8ab36e71e46246ea1e29,skills/gamedev-vfx-impact,yes,gamedev-vfx-impact
+forge-visual-artifacts,ForgeSkills,https://github.com/sekaikx/ForgeSkills,cefbba0720b58b110a2e8ab36e71e46246ea1e29,skills/gamedev-visual-artifacts,yes,gamedev-visual-artifacts
+forge-visual-iteration,ForgeSkills,https://github.com/sekaikx/ForgeSkills,cefbba0720b58b110a2e8ab36e71e46246ea1e29,skills/gamedev-visual-iteration,yes,gamedev-visual-iteration
+forge-world-from-data,ForgeSkills,https://github.com/sekaikx/ForgeSkills,cefbba0720b58b110a2e8ab36e71e46246ea1e29,skills/gamedev-world-from-data,yes,gamedev-world-from-data

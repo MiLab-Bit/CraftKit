@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "exported": "2026-12-16",
-  "total": 217,
+  "total": 228,
   "note": "Operator-reported skill inventory, normalized repository-relative directory paths. Renpy source updated to published MiLab commit; remote blob independently read. Other upstream paths and dependencies not independently verified. Not a reproducible lockfile.",
   "skills": [
     {
@@ -1956,6 +1956,105 @@
       "repo_subpath": "skills/productivity/writing-for-agents",
       "skill_md": "yes",
       "frontmatter_name": "writing-for-agents"
+    },
+    {
+      "name": "forge-art-direction",
+      "source_repo": "ForgeSkills",
+      "upstream_url": "https://github.com/sekaikx/ForgeSkills",
+      "commit": "cefbba0720b58b110a2e8ab36e71e46246ea1e29",
+      "repo_subpath": "skills/gamedev-art-direction",
+      "skill_md": "yes",
+      "frontmatter_name": "gamedev-art-direction"
+    },
+    {
+      "name": "forge-blender-headless",
+      "source_repo": "ForgeSkills",
+      "upstream_url": "https://github.com/sekaikx/ForgeSkills",
+      "commit": "cefbba0720b58b110a2e8ab36e71e46246ea1e29",
+      "repo_subpath": "skills/gamedev-blender-headless",
+      "skill_md": "yes",
+      "frontmatter_name": "gamedev-blender-headless"
+    },
+    {
+      "name": "forge-foliage",
+      "source_repo": "ForgeSkills",
+      "upstream_url": "https://github.com/sekaikx/ForgeSkills",
+      "commit": "cefbba0720b58b110a2e8ab36e71e46246ea1e29",
+      "repo_subpath": "skills/gamedev-foliage",
+      "skill_md": "yes",
+      "frontmatter_name": "gamedev-foliage"
+    },
+    {
+      "name": "forge-godot-visual-polish",
+      "source_repo": "ForgeSkills",
+      "upstream_url": "https://github.com/sekaikx/ForgeSkills",
+      "commit": "cefbba0720b58b110a2e8ab36e71e46246ea1e29",
+      "repo_subpath": "skills/gamedev-godot-visual-polish",
+      "skill_md": "yes",
+      "frontmatter_name": "gamedev-godot-visual-polish"
+    },
+    {
+      "name": "forge-locomotion",
+      "source_repo": "ForgeSkills",
+      "upstream_url": "https://github.com/sekaikx/ForgeSkills",
+      "commit": "cefbba0720b58b110a2e8ab36e71e46246ea1e29",
+      "repo_subpath": "skills/gamedev-locomotion",
+      "skill_md": "yes",
+      "frontmatter_name": "gamedev-locomotion"
+    },
+    {
+      "name": "forge-modular-kit",
+      "source_repo": "ForgeSkills",
+      "upstream_url": "https://github.com/sekaikx/ForgeSkills",
+      "commit": "cefbba0720b58b110a2e8ab36e71e46246ea1e29",
+      "repo_subpath": "skills/gamedev-modular-kit",
+      "skill_md": "yes",
+      "frontmatter_name": "gamedev-modular-kit"
+    },
+    {
+      "name": "forge-reference-reconstruction",
+      "source_repo": "ForgeSkills",
+      "upstream_url": "https://github.com/sekaikx/ForgeSkills",
+      "commit": "cefbba0720b58b110a2e8ab36e71e46246ea1e29",
+      "repo_subpath": "skills/gamedev-reference-reconstruction",
+      "skill_md": "yes",
+      "frontmatter_name": "gamedev-reference-reconstruction"
+    },
+    {
+      "name": "forge-vfx-impact",
+      "source_repo": "ForgeSkills",
+      "upstream_url": "https://github.com/sekaikx/ForgeSkills",
+      "commit": "cefbba0720b58b110a2e8ab36e71e46246ea1e29",
+      "repo_subpath": "skills/gamedev-vfx-impact",
+      "skill_md": "yes",
+      "frontmatter_name": "gamedev-vfx-impact"
+    },
+    {
+      "name": "forge-visual-artifacts",
+      "source_repo": "ForgeSkills",
+      "upstream_url": "https://github.com/sekaikx/ForgeSkills",
+      "commit": "cefbba0720b58b110a2e8ab36e71e46246ea1e29",
+      "repo_subpath": "skills/gamedev-visual-artifacts",
+      "skill_md": "yes",
+      "frontmatter_name": "gamedev-visual-artifacts"
+    },
+    {
+      "name": "forge-visual-iteration",
+      "source_repo": "ForgeSkills",
+      "upstream_url": "https://github.com/sekaikx/ForgeSkills",
+      "commit": "cefbba0720b58b110a2e8ab36e71e46246ea1e29",
+      "repo_subpath": "skills/gamedev-visual-iteration",
+      "skill_md": "yes",
+      "frontmatter_name": "gamedev-visual-iteration"
+    },
+    {
+      "name": "forge-world-from-data",
+      "source_repo": "ForgeSkills",
+      "upstream_url": "https://github.com/sekaikx/ForgeSkills",
+      "commit": "cefbba0720b58b110a2e8ab36e71e46246ea1e29",
+      "repo_subpath": "skills/gamedev-world-from-data",
+      "skill_md": "yes",
+      "frontmatter_name": "gamedev-world-from-data"
     }
   ]
 }

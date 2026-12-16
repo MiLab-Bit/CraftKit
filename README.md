@@ -9,13 +9,13 @@ Universal Agent Toolchain Catalog by MiLab.
 ## Start here
 
 - [Machine-readable catalog](catalog.json)
-- [Skill inventory (217)](skills/inventory.md) · [JSON manifest](skills/manifest.json) · [CSV](skills/manifest.csv)
+- [Skill inventory (228)](skills/inventory.md) · [JSON manifest](skills/manifest.json) · [CSV](skills/manifest.csv)
 - [Installation guide](docs/installation.md)
 - [Selection policy](docs/selection-policy.md)
 
 Give this repository to your Agent and ask it to inspect the catalog, select a profile, verify upstream releases and existing dependencies, propose an installation plan, and validate approved changes. Never blindly install every entry.
 
-## Catalog v1.2 (51 entries)
+## Catalog v1.3 (55 entries)
 
 ### agent
 
@@ -76,6 +76,8 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 | [renpy](https://www.renpy.org/) | 8.6.2 | optional |
 | [renpy-skill](https://github.com/MiLab-Bit/renpy) | Pinned commit | optional |
 | [terrain3d](https://github.com/TokisanGames/Terrain3D) | Unpinned | optional |
+| [ozz-animation](https://github.com/guillaumeblanc/ozz-animation) | Unpinned | optional |
+| [three.quarks](https://github.com/Alchemist0823/three.quarks) | Unpinned | optional |
 
 ### art
 
@@ -95,6 +97,8 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 | [material-maker](https://github.com/RodZill4/material-maker) | Unpinned | optional |
 | [krita](https://github.com/KDE/krita) | Unpinned | optional |
 | [libresprite](https://github.com/LibreSprite/LibreSprite) | Unpinned | optional |
+| [gltf-validator](https://github.com/KhronosGroup/glTF-Validator) | 2.0.0-dev.3.10 | optional |
+| [polyhaven-api](https://github.com/Poly-Haven/Public-API) | Unpinned | reference |
 
 ### reference
 
@@ -105,7 +109,7 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 
 ## Baseline
 
-Operator-reported: 217 registered skills, zero broken links, 38 healthy checks, zero genuine failures. These are historical installation observations, not a promise of compatibility or a reproducible lockfile. Catalog v1.2 records 217 unique skills with repository-relative paths and full commit SHAs across eight repositories. The published Ren'Py skill is separate from its SDK. Other upstream paths and dependencies remain subject to verification. Model provider configuration is separate.
+Operator-reported: 228 registered skills, zero broken links, 38 healthy checks, zero genuine failures. These are historical installation observations, not a promise of compatibility or a reproducible lockfile. Catalog v1.3 records 228 unique skills with repository-relative paths and full commit SHAs across nine repositories. The published Ren'Py skill is separate from its SDK. Other upstream paths and dependencies remain subject to verification. Model provider configuration is separate.
 
 ## Boundaries
 
