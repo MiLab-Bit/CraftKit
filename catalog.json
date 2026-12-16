@@ -470,6 +470,72 @@
       "notes": "Requires Ren'Py SDK; resolve SDK_ROOT locally",
       "source_commit": "ef2685e3e43bb3530fa3d3692367370141477bd0",
       "skill_count": 1
+    },
+    {
+      "id": "inkscape",
+      "category": "art",
+      "observed_version": null,
+      "upstream": "https://github.com/inkscape/inkscape",
+      "method": "apt",
+      "package_or_selection": "inkscape",
+      "status": "optional",
+      "license": "GPL",
+      "notes": "Headless CLI vector export (icons/HUD/UI assets); --batch-process without X. Upstream source mirrors to GitLab inkscape/inkscape."
+    },
+    {
+      "id": "terrain3d",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://github.com/TokisanGames/Terrain3D",
+      "method": "git",
+      "package_or_selection": "Godot 4 GDExtension addon",
+      "status": "optional",
+      "license": "MIT",
+      "notes": "Per-project Godot addon; not a standalone CLI. Terrain/environment production."
+    },
+    {
+      "id": "effekseer",
+      "category": "art",
+      "observed_version": null,
+      "upstream": "https://github.com/effekseer/Effekseer",
+      "method": "git",
+      "package_or_selection": "runtime; Godot4 binding effekseer/EffekseerForGodot4",
+      "status": "optional",
+      "license": "MIT",
+      "notes": "Runtime embedded per project (WebGL/Godot4); editor is GUI, desktop only. Particle/VFX production."
+    },
+    {
+      "id": "material-maker",
+      "category": "art",
+      "observed_version": null,
+      "upstream": "https://github.com/RodZill4/material-maker",
+      "method": "git",
+      "package_or_selection": "Material Maker",
+      "status": "optional",
+      "license": "MIT",
+      "notes": "Godot GUI procedural PBR material authoring; no mature headless batch. Desktop/on-demand."
+    },
+    {
+      "id": "krita",
+      "category": "art",
+      "observed_version": null,
+      "upstream": "https://github.com/KDE/krita",
+      "method": "apt",
+      "package_or_selection": "krita",
+      "status": "optional",
+      "license": "GPL",
+      "notes": "Concept art/digital painting GUI; CLI export limited and unreliable. Desktop machine only; do not install on headless server."
+    },
+    {
+      "id": "libresprite",
+      "category": "art",
+      "observed_version": null,
+      "upstream": "https://github.com/LibreSprite/LibreSprite",
+      "method": "release",
+      "package_or_selection": "LibreSprite",
+      "status": "optional",
+      "license": "GPL-2.0",
+      "notes": "Pixel art / sprite sheet / frame animation GUI. Desktop machine only."
     }
   ],
   "deferred": [
@@ -522,7 +588,8 @@
     "Pydantic AI",
     "LiteLLM",
     "Instructor",
-    "Outlines"
+    "Outlines",
+    "ComfyUI"
   ],
   "candidate_upstreams": [
     {
@@ -546,6 +613,6 @@
       "decision": "not cloned"
     }
   ],
-  "catalog_version": "1.1",
+  "catalog_version": "1.2",
   "skill_manifest": "skills/manifest.json"
 }
