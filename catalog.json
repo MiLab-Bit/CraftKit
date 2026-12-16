@@ -474,7 +474,7 @@
     {
       "id": "inkscape",
       "category": "art",
-      "observed_version": null,
+      "observed_version": "1.2.2",
       "upstream": "https://github.com/inkscape/inkscape",
       "method": "apt",
       "package_or_selection": "inkscape",
