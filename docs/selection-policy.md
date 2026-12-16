@@ -8,3 +8,5 @@
 - Record source URLs, observed versions, exact commits and integrity evidence when available; never invent missing pins.
 - Never publish host addresses, credentials, usernames or private configuration.
 - Review changes using Git. No automatic updates or downloads.
+
+The JSON skill manifest is authoritative for exact selected skill names, source commits and repository-relative directories. CSV and Markdown are derived views. Preserve SDK and skill as distinct catalog entries. Update all three views together; validate counts, uniqueness and source pins. Do not treat registration as proof of execution compatibility.
