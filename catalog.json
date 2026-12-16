@@ -253,7 +253,9 @@
       "method": "git",
       "package_or_selection": "29 stable skills",
       "status": "recommended",
-      "notes": "Exclude deprecated, in-progress and installer skills"
+      "notes": "Exclude deprecated, in-progress and installer skills",
+      "source_commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "skill_count": 29
     },
     {
       "id": "frontend-design",
@@ -263,7 +265,9 @@
       "method": "git",
       "package_or_selection": "skills/frontend-design",
       "status": "recommended",
-      "notes": "Do not link webapp-testing until browser dependencies available"
+      "notes": "Do not link webapp-testing until browser dependencies available",
+      "source_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_count": 1
     },
     {
       "id": "gamedev-skills",
@@ -273,7 +277,9 @@
       "method": "git",
       "package_or_selection": "82 skills + router",
       "status": "optional",
-      "notes": "Game profile; inspect names and dependencies"
+      "notes": "Game profile; inspect names and dependencies",
+      "source_commit": "5e8c07b9b0298fc565b7336cc5f6e4f2fe655509",
+      "skill_count": 83
     },
     {
       "id": "godogen",
@@ -283,7 +289,9 @@
       "method": "git",
       "package_or_selection": "skills/engine-guide",
       "status": "optional",
-      "notes": "Exclude paid asset-gen"
+      "notes": "Exclude paid asset-gen",
+      "source_commit": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+      "skill_count": 1
     },
     {
       "id": "gameSkills",
@@ -293,7 +301,9 @@
       "method": "git",
       "package_or_selection": "10 of 11 skills",
       "status": "optional",
-      "notes": "Skip level-design collision"
+      "notes": "Skip level-design collision",
+      "source_commit": "075f2415c66848fca020c58872d4c1c7859ad597",
+      "skill_count": 10
     },
     {
       "id": "blender-skills",
@@ -303,7 +313,9 @@
       "method": "git",
       "package_or_selection": "91 selected skills",
       "status": "optional",
-      "notes": "Exclude Unity/Unreal export, paid Meshy, duplicate godot-export"
+      "notes": "Exclude Unity/Unreal export, paid Meshy, duplicate godot-export",
+      "source_commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "skill_count": 91
     },
     {
       "id": "blender-game-skills",
@@ -313,7 +325,9 @@
       "method": "git",
       "package_or_selection": "1 skill",
       "status": "optional",
-      "notes": "Blender profile"
+      "notes": "Blender profile",
+      "source_commit": "f5a1a73aad4a75911185df76dcafd60b1a506c6d",
+      "skill_count": 1
     },
     {
       "id": "blender",
@@ -373,7 +387,7 @@
       "method": "release",
       "package_or_selection": "Ren'Py SDK",
       "status": "optional",
-      "notes": "Headless lint/compile; local custom skill not distributed"
+      "notes": "Headless lint/compile; separate renpy-skill entry"
     },
     {
       "id": "ffmpeg",
@@ -444,6 +458,18 @@
       "package_or_selection": "framework/",
       "status": "reference",
       "notes": "Neutral templates only; no runtime"
+    },
+    {
+      "id": "renpy-skill",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://github.com/MiLab-Bit/renpy",
+      "method": "git",
+      "package_or_selection": "SKILL.md at repository root",
+      "status": "optional",
+      "notes": "Requires Ren'Py SDK; resolve SDK_ROOT locally",
+      "source_commit": "ef2685e3e43bb3530fa3d3692367370141477bd0",
+      "skill_count": 1
     }
   ],
   "deferred": [
@@ -519,5 +545,7 @@
       "url": "https://github.com/fcsouza/agent-skills",
       "decision": "not cloned"
     }
-  ]
+  ],
+  "catalog_version": "1.1",
+  "skill_manifest": "skills/manifest.json"
 }
