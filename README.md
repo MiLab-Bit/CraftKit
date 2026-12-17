@@ -12,6 +12,7 @@ Universal Agent Toolchain Catalog by MiLab.
 - [Skill inventory (228)](skills/inventory.md) · [JSON manifest](skills/manifest.json) · [CSV](skills/manifest.csv)
 - [Installation guide](docs/installation.md)
 - [Selection policy](docs/selection-policy.md)
+- [Advanced 3D Game & Graphics profile](docs/advanced-3d-graphics-profile.md) — research-derived tool candidates and capability checks; not installed inventory.
 
 Give this repository to your Agent and ask it to inspect the catalog, select a profile, verify upstream releases and existing dependencies, propose an installation plan, and validate approved changes. Never blindly install every entry.
 
