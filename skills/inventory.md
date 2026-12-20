@@ -1,6 +1,6 @@
 # Skill inventory
 
-228 unique skills across nine pinned repositories. SKILL.md and frontmatter checks are operator-reported; Renpy remote source independently read. Paths are repository-relative, not host paths. See [manifest.json](manifest.json) for machine-readable source of truth.
+230 selectable skills across nine pinned repositories. The original 228 registrations are supplemented by two optional Blender export skills for the [desktop profile](../docs/editor-mcp.md). SKILL.md and frontmatter checks are operator-reported; Renpy remote source independently read. Paths are repository-relative, not host paths. See [manifest.json](manifest.json) for machine-readable source of truth.
 
 ## awesome-gamedev-agent-skills (83)
 
@@ -92,7 +92,7 @@
 | visual-novel | `skills/genres/visual-novel` |
 | web-game-playtest | `skills/web-engines/web-game-playtest` |
 
-## blender-skills (91)
+## blender-skills (93)
 
 [Upstream](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250) · `7b6c2b12b00c9774d4e504f785db32ce9761f250`
 
@@ -182,6 +182,8 @@
 | stop-motion-craft-style | `.claude/skills/stop-motion-craft-style` |
 | stylized-style | `.claude/skills/stylized-style` |
 | texture-workflow | `.claude/skills/texture-workflow` |
+| unity-export | `.claude/skills/unity-export` |
+| unreal-export | `.claude/skills/unreal-export` |
 | uv-workflow | `.claude/skills/uv-workflow` |
 | vector-style | `.claude/skills/vector-style` |
 | vegetation-artist | `.claude/skills/vegetation-artist` |

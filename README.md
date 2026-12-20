@@ -9,14 +9,23 @@ Universal Agent Toolchain Catalog by MiLab.
 ## Start here
 
 - [Machine-readable catalog](catalog.json)
-- [Skill inventory (228)](skills/inventory.md) · [JSON manifest](skills/manifest.json) · [CSV](skills/manifest.csv)
+- [Skill selection (230)](skills/inventory.md) · [JSON manifest](skills/manifest.json) · [CSV](skills/manifest.csv)
+- [Desktop MCP setup · Unreal Engine, Unity & Blender](docs/editor-mcp.md) · [Agent profile](profiles/editor-mcp.json)
 - [Installation guide](docs/installation.md)
 - [Selection policy](docs/selection-policy.md)
 - [Advanced 3D Game & Graphics profile](docs/advanced-3d-graphics-profile.md) — research-derived tool candidates and capability checks; not installed inventory.
 
 Give this repository to your Agent and ask it to inspect the catalog, select a profile, verify upstream releases and existing dependencies, propose an installation plan, and validate approved changes. Never blindly install every entry.
 
-## Catalog v1.3 (55 entries)
+## 桌面游戏开发
+
+可按项目安装 Unreal Engine、Unity、Blender 及其模型上下文协议（MCP）工具。只做资产时可单独选 Blender。开发游戏时选目标引擎，需要制作资产再加 Blender。原有无头服务器方案保留。
+
+**可直接交给 Agent 的 Unity 项目示例**
+
+> 读取 catalog.json 和 profiles/editor-mcp.json，按 docs/editor-mcp.md 为当前 Unity 项目接入 Unity 和 Blender。复用已有版本，先列出缺失项，检查项目路径与配置冲突。安装后分别验证工具发现、场景读取和 FBX 导入，记录未通过的步骤。
+
+## Catalog v1.4 (61 entries)
 
 ### agent
 
@@ -71,6 +80,12 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 | [gamedev-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Unpinned | optional |
 | [godogen](https://github.com/htdt/godogen) | 07eaa1d | optional |
 | [gameSkills](https://github.com/lpf513/gameSkills) | Unpinned | optional |
+| [unreal-engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/install-unreal-engine) | Unpinned | optional |
+| [unreal-mcp](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor) | Unpinned | optional |
+| [unity-editor](https://unity.com/download) | Unpinned | optional |
+| [unity-cli](https://docs.unity.com/en-us/unity-cli/use-unity-cli) | Unpinned | optional |
+| [unity-pipeline](https://docs.unity.com/en-us/unity-cli/unity-pipeline/unity-pipeline-package) | Unpinned | optional |
+| [unity-mcp](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli) | Unpinned | optional |
 | [godot](https://github.com/godotengine/godot) | 4.8-stable | optional |
 | [three](https://github.com/mrdoob/three.js) | 0.187.0 | optional |
 | [rapier](https://github.com/dimforge/rapier.js) | 0.21.0 | optional |
@@ -110,7 +125,7 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 
 ## Baseline
 
-Operator-reported: 228 registered skills, zero broken links, 38 healthy checks, zero genuine failures. These are historical installation observations, not a promise of compatibility or a reproducible lockfile. Catalog v1.3 records 228 unique skills with repository-relative paths and full commit SHAs across nine repositories. The published Ren'Py skill is separate from its SDK. Other upstream paths and dependencies remain subject to verification. Model provider configuration is separate.
+Operator-reported: 228 registered skills, zero broken links, 38 healthy checks, zero genuine failures. These are historical installation observations, not a promise of compatibility or a reproducible lockfile. Catalog v1.4 lists 230 selectable skills across nine pinned repositories. The two additional Blender export skills are optional. The historical registration count remains 228. The published Ren'Py skill is separate from its SDK. Other upstream paths and dependencies remain subject to verification. Model provider configuration is separate.
 
 ## Boundaries
 

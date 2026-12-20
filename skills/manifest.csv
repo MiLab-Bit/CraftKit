@@ -192,6 +192,7 @@ unity-animation,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/a
 unity-build-pipeline,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/unity/unity-build-pipeline,yes,unity-build-pipeline
 unity-build-size,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/unity/unity-build-size,yes,unity-build-size
 unity-csharp-scripting,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/unity/unity-csharp-scripting,yes,unity-csharp-scripting
+unity-export,blender-skills,https://github.com/arjun988/blender-skills,7b6c2b12b00c9774d4e504f785db32ce9761f250,.claude/skills/unity-export,yes,unity-export
 unity-input-system,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/unity/unity-input-system,yes,unity-input-system
 unity-navmesh,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/unity/unity-navmesh,yes,unity-navmesh
 unity-physics,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/unity/unity-physics,yes,unity-physics
@@ -201,6 +202,7 @@ unreal-behavior-trees,awesome-gamedev-agent-skills,https://github.com/gamedev-sk
 unreal-blueprints,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/unreal/unreal-blueprints,yes,unreal-blueprints
 unreal-cpp-gameplay,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/unreal/unreal-cpp-gameplay,yes,unreal-cpp-gameplay
 unreal-enhanced-input,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/unreal/unreal-enhanced-input,yes,unreal-enhanced-input
+unreal-export,blender-skills,https://github.com/arjun988/blender-skills,7b6c2b12b00c9774d4e504f785db32ce9761f250,.claude/skills/unreal-export,yes,unreal-export
 unreal-niagara,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/unreal/unreal-niagara,yes,unreal-niagara
 unreal-packaging,awesome-gamedev-agent-skills,https://github.com/gamedev-skills/awesome-gamedev-agent-skills,5e8c07b9b0298fc565b7336cc5f6e4f2fe655509,skills/unreal/unreal-packaging,yes,unreal-packaging
 uv-workflow,blender-skills,https://github.com/arjun988/blender-skills,7b6c2b12b00c9774d4e504f785db32ce9761f250,.claude/skills/uv-workflow,yes,uv-workflow

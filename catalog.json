@@ -306,16 +306,76 @@
       "skill_count": 10
     },
     {
+      "id": "unreal-engine",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/install-unreal-engine",
+      "method": "launcher",
+      "package_or_selection": "Unreal Editor (project version)",
+      "status": "optional",
+      "notes": "Epic Games Launcher on Windows/macOS or a supported engine build. Match the project and platform SDKs."
+    },
+    {
+      "id": "unreal-mcp",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor",
+      "method": "editor-plugin",
+      "package_or_selection": "Unreal MCP (ModelContextProtocol) + selected toolsets",
+      "status": "optional",
+      "notes": "Built into supported Unreal Editor builds. Local HTTP. Check plugin availability and settings for this engine version."
+    },
+    {
+      "id": "unity-editor",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://unity.com/download",
+      "method": "launcher",
+      "package_or_selection": "Unity Hub + Unity Editor (project version)",
+      "status": "optional",
+      "notes": "Reuse the project Editor and required build modules. The official MCP route below requires Unity 6 or later."
+    },
+    {
+      "id": "unity-cli",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://docs.unity.com/en-us/unity-cli/use-unity-cli",
+      "method": "release",
+      "package_or_selection": "Unity CLI",
+      "status": "optional",
+      "notes": "Check unity --version first. On Windows distinguish the CLI from Unity.exe in the Editor directory."
+    },
+    {
+      "id": "unity-pipeline",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://docs.unity.com/en-us/unity-cli/unity-pipeline/unity-pipeline-package",
+      "method": "project-package",
+      "package_or_selection": "Unity Pipeline",
+      "status": "optional",
+      "notes": "Install with unity pipeline install in the selected project. Review project and agent skill changes."
+    },
+    {
+      "id": "unity-mcp",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli",
+      "method": "cli-subcommand",
+      "package_or_selection": "unity mcp",
+      "status": "optional",
+      "notes": "Built into Unity CLI. Uses stdio and the project Pipeline package. Avoid duplicate or deprecated editor servers."
+    },
+    {
       "id": "blender-skills",
       "category": "art",
       "observed_version": null,
       "upstream": "https://github.com/arjun988/blender-skills",
       "method": "git",
-      "package_or_selection": "91 selected skills",
+      "package_or_selection": "93 selected skills",
       "status": "optional",
-      "notes": "Exclude Unity/Unreal export, paid Meshy, duplicate godot-export",
+      "notes": "Includes optional unity-export and unreal-export. Exclude paid Meshy and duplicate godot-export.",
       "source_commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
-      "skill_count": 91
+      "skill_count": 93
     },
     {
       "id": "blender-game-skills",
@@ -337,17 +397,18 @@
       "method": "release",
       "package_or_selection": "Blender",
       "status": "optional",
-      "notes": "Headless binary"
+      "notes": "Desktop editor for live MCP. Keep background mode for batch work."
     },
     {
       "id": "mcp-for-blender",
       "category": "art",
       "observed_version": "2.6.6",
       "upstream": "https://github.com/ahujasid/mcp-for-blender",
-      "method": "git",
+      "method": "uvx",
       "package_or_selection": "mcp-for-blender",
       "status": "optional",
-      "notes": "Repo ref c1f669a; Xvfb bridge; keep stopped until needed"
+      "notes": "Third-party stdio bridge and matching Blender add-on. Use a GUI session for live tools. Disable Auto-Start Server for on-demand use.",
+      "source_commit": "c1f669ad7766e6b7625f4a9d42d9b923e0c5ed3f"
     },
     {
       "id": "godot",
@@ -691,6 +752,7 @@
       "decision": "remote API consumption only; AGPL server code must not be deployed"
     }
   ],
-  "catalog_version": "1.3",
-  "skill_manifest": "skills/manifest.json"
+  "catalog_version": "1.4",
+  "skill_manifest": "skills/manifest.json",
+  "editor_mcp_profile": "profiles/editor-mcp.json"
 }

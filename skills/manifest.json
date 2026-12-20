@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "exported": "2026-12-16",
-  "total": 228,
-  "note": "Operator-reported skill inventory, normalized repository-relative directory paths. Renpy source updated to published MiLab commit; remote blob independently read. Other upstream paths and dependencies not independently verified. Not a reproducible lockfile.",
+  "total": 230,
+  "note": "228 skills from the 2026-12-16 operator export plus two optional Blender export skills (unity-export, unreal-export) checked at the pinned source. Renpy uses the published MiLab commit. Other upstream paths and dependencies remain subject to verification. Selection does not imply registration or runtime compatibility.",
   "skills": [
     {
       "name": "ai-behavior-trees-utility-ai",
@@ -1742,6 +1742,15 @@
       "frontmatter_name": "unity-csharp-scripting"
     },
     {
+      "name": "unity-export",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/unity-export",
+      "skill_md": "yes",
+      "frontmatter_name": "unity-export"
+    },
+    {
       "name": "unity-input-system",
       "source_repo": "awesome-gamedev-agent-skills",
       "upstream_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
@@ -1821,6 +1830,15 @@
       "repo_subpath": "skills/unreal/unreal-enhanced-input",
       "skill_md": "yes",
       "frontmatter_name": "unreal-enhanced-input"
+    },
+    {
+      "name": "unreal-export",
+      "source_repo": "blender-skills",
+      "upstream_url": "https://github.com/arjun988/blender-skills",
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "repo_subpath": ".claude/skills/unreal-export",
+      "skill_md": "yes",
+      "frontmatter_name": "unreal-export"
     },
     {
       "name": "unreal-niagara",

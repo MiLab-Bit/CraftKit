@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "guide": "docs/editor-mcp.md",
+  "editors": {
+    "unreal": {
+      "entries": [
+        "unreal-engine",
+        "unreal-mcp"
+      ],
+      "server": {
+        "transport": "streamable-http",
+        "url": "http://127.0.0.1:8000/mcp"
+      },
+      "skill_directory": "skills/unreal",
+      "blender_export_skill": "unreal-export"
+    },
+    "unity": {
+      "entries": [
+        "unity-editor",
+        "unity-cli",
+        "unity-pipeline",
+        "unity-mcp"
+      ],
+      "server": {
+        "transport": "stdio",
+        "command": "unity",
+        "args": [
+          "mcp",
+          "--project-path",
+          "<absolute-project-directory>"
+        ]
+      },
+      "skill_directory": "skills/unity",
+      "blender_export_skill": "unity-export"
+    },
+    "blender": {
+      "entries": [
+        "blender",
+        "uv",
+        "mcp-for-blender"
+      ],
+      "server": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "mcp-for-blender@2.6.6"
+        ],
+        "env": {
+          "DISABLE_TELEMETRY": "true",
+          "BLENDERMCP_NO_UPDATE_CHECK": "1",
+          "BLENDER_MCP_SAFE_MODE": "1"
+        }
+      },
+      "skill_directory": ".claude/skills"
+    }
+  }
+}

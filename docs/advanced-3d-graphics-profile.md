@@ -24,6 +24,7 @@ Research-derived, runtime-neutral selection guide; not an installer or a verifie
 
 ## Capability selection
 
+- Desktop editors: use the [Unreal, Unity and Blender guide](editor-mcp.md) for optional live MCP access and engine-specific asset imports. The browser profile remains independent.
 - Browser runtime: existing three + rapier; project-local TypeScript, Vite. WebGL2 baseline; WebGPU/WGSL only after adapter and feature probe. GLSL/WGSL are languages, not installable tools. Native Web Audio and Gamepad APIs need capability tests.
 - Assets: existing Blender (headless Python, Geometry Nodes, Cycles), gltf-transform, gltf-validator, FFmpeg, Krita and material-maker. Add meshoptimizer and KTX tools when measured benefit justifies them; Basis Universal is an alternative encoder path, not mandatory alongside KTX. gltf-validator is a JS library; use a small Node wrapper, not an assumed CLI.
 - Geometry: Open3D or CGAL only for concrete mesh processing needs; inspect CGAL component licensing. Embree is optional for custom CPU ray tracing; prefer existing Cycles for ordinary baking.
@@ -57,4 +58,4 @@ Research-derived, runtime-neutral selection guide; not an installer or a verifie
 
 ## Boundaries
 
-RGD/RLD, art direction, narrative design and production orchestration belong in LordsHarness; general acceptance contracts belong in Craftbase. This profile supplies tool selection and smoke-test evidence only. Benchmark-specific prompts, hidden tests and scoring answers are excluded. Existing 228-skill inventory is unchanged. No candidate has been installed or independently release-verified by this update.
+RGD/RLD, art direction, narrative design and production orchestration belong in LordsHarness; general acceptance contracts belong in Craftbase. This profile supplies tool selection and smoke-test evidence only. Benchmark-specific prompts, hidden tests and scoring answers are excluded. The candidate list above is separate from the [selected skills](../skills/inventory.md) and makes no host installation claims.
