@@ -11,6 +11,7 @@ Universal Agent Toolchain Catalog by MiLab.
 - [Machine-readable catalog](catalog.json)
 - [Skill selection (230)](skills/inventory.md) · [JSON manifest](skills/manifest.json) · [CSV](skills/manifest.csv)
 - [Desktop MCP setup · Unreal Engine, Unity & Blender](docs/editor-mcp.md) · [Agent profile](profiles/editor-mcp.json)
+- [Game production checklist · 大型游戏生产管理清单](docs/game-production.md) · [Agent profile](profiles/game-production.json)
 - [Installation guide](docs/installation.md)
 - [Selection policy](docs/selection-policy.md)
 - [Advanced 3D Game & Graphics profile](docs/advanced-3d-graphics-profile.md) — research-derived tool candidates and capability checks; not installed inventory.
@@ -25,7 +26,13 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 
 > 读取 catalog.json 和 profiles/editor-mcp.json，按 docs/editor-mcp.md 为当前 Unity 项目接入 Unity 和 Blender。复用已有版本，先列出缺失项，检查项目路径与配置冲突。安装后分别验证工具发现、场景读取和 FBX 导入，记录未通过的步骤。
 
-## Catalog v1.4 (61 entries)
+## 大型游戏生产管理清单
+
+[七项能力与选型依据](docs/game-production.md)覆盖项目规范、自动化测试与构建、版本控制、资产命名与预算、持续集成、平台 SDK 和长期上下文索引。v1.5 新增 44 个选型条目，含引擎内置能力、独立工具、平台服务与参考规范。原有 230 项技能保持不变。
+
+> 读取 catalog.json 和 profiles/game-production.json，按现有引擎、版本库和目标平台做差距分析。逐项列出已验证、待验证、缺失和不适用，给出依据、成本前提与最小验证办法。只输出清单，保留项目已有规范和工具。
+
+## Catalog v1.5 (105 entries)
 
 ### agent
 
@@ -41,6 +48,8 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 | [rtk](https://github.com/rtk-ai/rtk) | 1.3.0 | standby |
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 0.13.0 | recommended |
 | [ccusage](https://github.com/ryoppippi/ccusage) | 20.1.3 | standby |
+| [clangd](https://clangd.llvm.org/installation) | Unpinned | optional |
+| [sqlite-fts5](https://www.sqlite.org/fts5.html) | Unpinned | optional |
 
 ### engineering
 
@@ -65,6 +74,17 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 | [hurl](https://github.com/Orange-OpenSource/hurl) | 8.1.0 | recommended |
 | [oha](https://github.com/hatoo/oha) | 1.17.0 | recommended |
 | [osv-scanner](https://github.com/google/osv-scanner) | 2.7.1 | recommended |
+| [github-projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) | Unpinned | optional |
+| [editorconfig](https://editorconfig.org/) | Unpinned | optional |
+| [git-lfs](https://git-lfs.com/) | Unpinned | optional |
+| [github-rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) | Unpinned | optional |
+| [github-codeowners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) | Unpinned | optional |
+| [perforce-p4](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-perforce-as-source-control-for-unreal-engine) | Unpinned | optional |
+| [github-actions](https://docs.github.com/en/actions/get-started/understand-github-actions) | Unpinned | optional |
+| [msvc-toolchain](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine) | Unpinned | optional |
+| [windows-sdk](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/) | Unpinned | optional |
+| [android-toolchain](https://developer.android.com/studio) | Unpinned | optional |
+| [apple-xcode](https://developer.apple.com/xcode/system-requirements) | Unpinned | optional |
 
 ### skills
 
@@ -94,6 +114,30 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 | [terrain3d](https://github.com/TokisanGames/Terrain3D) | Unpinned | optional |
 | [ozz-animation](https://github.com/guillaumeblanc/ozz-animation) | Unpinned | optional |
 | [three.quarks](https://github.com/Alchemist0823/three.quarks) | Unpinned | optional |
+| [unreal-ubt](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-build-tool-in-unreal-engine) | Unpinned | optional |
+| [unreal-automation](https://dev.epicgames.com/documentation/en-us/unreal-engine/run-automation-tests-in-unreal-engine) | Unpinned | optional |
+| [unreal-functional-testing](https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine) | Unpinned | optional |
+| [unreal-uat](https://dev.epicgames.com/documentation/en-us/unreal-engine/build-operations-cooking-packaging-deploying-and-running-projects-in-unreal-engine) | Unpinned | optional |
+| [unreal-gauntlet](https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine) | Unpinned | optional |
+| [unity-test-framework](https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/reference-command-line.html) | Unpinned | optional |
+| [unity-buildplayer](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/BuildPipeline.BuildPlayer.html) | Unpinned | optional |
+| [unreal-ofpa](https://dev.epicgames.com/documentation/en-us/unreal-engine/one-file-per-actor-in-unreal-engine) | Unpinned | optional |
+| [unreal-game-sync](https://dev.epicgames.com/documentation/unreal-engine/using-precompiled-binaries-in-unreal-game-sync-for-unreal-engine) | Unpinned | optional |
+| [unity-version-control](https://docs.unity.com/en-us/unity-version-control/use-smart-locks) | Unpinned | optional |
+| [unreal-data-validation](https://dev.epicgames.com/documentation/en-us/unreal-engine/data-validation-in-unreal-engine) | Unpinned | optional |
+| [unreal-asset-manager](https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-management-in-unreal-engine) | Unpinned | optional |
+| [unreal-reference-viewer](https://dev.epicgames.com/documentation/unreal-engine/reference-viewer-in-unreal-engine) | Unpinned | optional |
+| [unreal-insights](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine) | Unpinned | optional |
+| [unity-project-auditor](https://docs.unity3d.com/Packages/com.unity.project-auditor@1.0/manual/index.html) | Unpinned | optional |
+| [unreal-buildgraph](https://dev.epicgames.com/documentation/unreal-engine/buildgraph-for-unreal-engine) | Unpinned | optional |
+| [unreal-horde](https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-build-automation-tutorial-for-unreal-engine) | Unpinned | optional |
+| [unreal-ddc](https://dev.epicgames.com/documentation/unreal-engine/using-derived-data-cache-in-unreal-engine) | Unpinned | optional |
+| [unreal-uba](https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-unreal-build-accelerator-and-remote-compilation-tutorial-for-unreal-engine) | Unpinned | optional |
+| [unity-build-automation](https://docs.unity.com/en-us/build-automation) | Unpinned | optional |
+| [unreal-turnkey](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-turnkey-commandline-for-unreal-engine) | Unpinned | optional |
+| [unreal-linux-toolchain](https://dev.epicgames.com/documentation/unreal-engine/linux-development-requirements-for-unreal-engine) | Unpinned | optional |
+| [unity-platform-modules](https://docs.unity.com/en-us/hub/install-editors) | Unpinned | optional |
+| [unreal-asset-registry](https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-registry-in-unreal-engine) | Unpinned | optional |
 
 ### art
 
@@ -115,6 +159,8 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 | [libresprite](https://github.com/LibreSprite/LibreSprite) | Unpinned | optional |
 | [gltf-validator](https://github.com/KhronosGroup/glTF-Validator) | 2.0.0-dev.3.10 | optional |
 | [polyhaven-api](https://github.com/Poly-Haven/Public-API) | Unpinned | reference |
+| [kitsu](https://kitsu.cg-wire.com/) | Unpinned | optional |
+| [ayon](https://help.ayon.app/en/articles/2228078-working-with-unreal-in-ayon) | Unpinned | optional |
 
 ### reference
 
@@ -122,10 +168,15 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 |---|---|---|
 | [dreamuv](https://github.com/leukbaars/DreamUV) | Unpinned | reference |
 | [codex-gamedev-harness](https://github.com/ddalkakgames/codex-gamedev-harness) | Unpinned | reference |
+| [madr](https://github.com/adr/madr) | Unpinned | reference |
+| [unreal-coding-standard](https://dev.epicgames.com/documentation/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine) | Unpinned | reference |
+| [unreal-asset-naming](https://dev.epicgames.com/documentation/en-us/unreal-engine/recommended-asset-naming-conventions-in-unreal-engine-projects) | Unpinned | reference |
+| [console-access](https://dev.epicgames.com/documentation/unreal-engine/xbox-development-in-unreal-engine) | Unpinned | reference |
+| [git-log](https://git-scm.com/docs/git-log) | Unpinned | reference |
 
 ## Baseline
 
-Operator-reported: 228 registered skills, zero broken links, 38 healthy checks, zero genuine failures. These are historical installation observations, not a promise of compatibility or a reproducible lockfile. Catalog v1.4 lists 230 selectable skills across nine pinned repositories. The two additional Blender export skills are optional. The historical registration count remains 228. The published Ren'Py skill is separate from its SDK. Other upstream paths and dependencies remain subject to verification. Model provider configuration is separate.
+Operator-reported: 228 registered skills, zero broken links, 38 healthy checks, zero genuine failures. These are historical installation observations, not a promise of compatibility or a reproducible lockfile. Catalog v1.5 lists 230 selectable skills across nine pinned repositories. The two additional Blender export skills are optional. The historical registration count remains 228. The published Ren'Py skill is separate from its SDK. Other upstream paths and dependencies remain subject to verification. Model provider configuration is separate.
 
 ## Boundaries
 

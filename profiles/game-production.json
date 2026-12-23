@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "guide": "docs/game-production.md",
+  "catalog": "catalog.json",
+  "skill_manifest": "skills/manifest.json",
+  "evidence": "Upstream documentation reviewed 2026-12-23. Selection only. No host, license, integration or build verification implied.",
+  "selection": "Choose one route and the actual targets. Reuse the project stack. Do not provision services, install SDKs or migrate repositories from this profile.",
+  "areas": {
+    "project": {
+      "title": "项目级规范与生产跟踪",
+      "entries": [
+        "github-projects",
+        "editorconfig",
+        "madr",
+        "unreal-coding-standard",
+        "kitsu"
+      ],
+      "reuse": [
+        "difftastic",
+        "gitleaks"
+      ],
+      "skills": [
+        "game-design-doc",
+        "game-dev-arch",
+        "to-tickets",
+        "code-review"
+      ]
+    },
+    "testing_build": {
+      "title": "自动化测试与构建",
+      "entries": [
+        "unreal-ubt",
+        "unreal-automation",
+        "unreal-functional-testing",
+        "unreal-uat",
+        "unreal-gauntlet",
+        "unity-test-framework",
+        "unity-buildplayer"
+      ],
+      "reuse": [
+        "unreal-engine",
+        "unity-editor",
+        "just"
+      ],
+      "skills": [
+        "tdd",
+        "qa-review",
+        "unreal-packaging",
+        "unity-build-pipeline"
+      ]
+    },
+    "version_control": {
+      "title": "版本控制与协作纪律",
+      "entries": [
+        "git-lfs",
+        "github-rulesets",
+        "github-codeowners",
+        "perforce-p4",
+        "unreal-ofpa",
+        "unreal-game-sync",
+        "unity-version-control"
+      ],
+      "reuse": [
+        "gitleaks"
+      ],
+      "skills": [
+        "pr",
+        "code-review"
+      ]
+    },
+    "assets": {
+      "title": "资产命名、依赖与性能预算",
+      "entries": [
+        "unreal-asset-naming",
+        "unreal-data-validation",
+        "unreal-asset-manager",
+        "unreal-reference-viewer",
+        "unreal-insights",
+        "unity-project-auditor",
+        "ayon"
+      ],
+      "reuse": [
+        "blender",
+        "assimp",
+        "gltf-transform",
+        "gltf-validator"
+      ],
+      "skills": [
+        "asset-optimization",
+        "lod-pipeline",
+        "export-pipeline",
+        "game-performance",
+        "unreal-export",
+        "unity-export"
+      ]
+    },
+    "ci": {
+      "title": "持续集成与构建基础设施",
+      "entries": [
+        "github-actions",
+        "unreal-buildgraph",
+        "unreal-horde",
+        "unreal-ddc",
+        "unreal-uba",
+        "unity-build-automation"
+      ],
+      "reuse": [
+        "actionlint",
+        "osv-scanner"
+      ],
+      "skills": [
+        "diagnosing-bugs",
+        "unity-build-size"
+      ]
+    },
+    "platforms": {
+      "title": "平台 SDK 与构建前提",
+      "entries": [
+        "unreal-turnkey",
+        "msvc-toolchain",
+        "windows-sdk",
+        "android-toolchain",
+        "apple-xcode",
+        "unreal-linux-toolchain",
+        "unity-platform-modules",
+        "console-access"
+      ],
+      "reuse": [
+        "unreal-engine",
+        "unity-editor"
+      ],
+      "skills": [
+        "unreal-packaging",
+        "unity-build-pipeline"
+      ]
+    },
+    "continuity": {
+      "title": "长期上下文与跨版本检索",
+      "entries": [
+        "clangd",
+        "unreal-asset-registry",
+        "sqlite-fts5",
+        "git-log"
+      ],
+      "reuse": [
+        "ripgrep",
+        "universal-ctags",
+        "codebase-memory-mcp",
+        "context-mode"
+      ],
+      "skills": [
+        "handoff",
+        "game-docs",
+        "writing-for-agents"
+      ]
+    }
+  },
+  "routes": {
+    "unreal-github": {
+      "when": "Existing Unreal GitHub repository",
+      "entries": [
+        "github-projects",
+        "github-codeowners",
+        "github-rulesets",
+        "git-lfs",
+        "github-actions",
+        "unreal-engine",
+        "unreal-ubt",
+        "unreal-automation",
+        "unreal-uat",
+        "unreal-data-validation",
+        "unreal-asset-registry",
+        "unreal-insights",
+        "unreal-turnkey"
+      ],
+      "expand": [
+        "unreal-functional-testing",
+        "unreal-gauntlet",
+        "unreal-buildgraph",
+        "unreal-ofpa",
+        "unreal-ddc"
+      ]
+    },
+    "unreal-perforce": {
+      "when": "Existing P4 infrastructure or an approved migration",
+      "entries": [
+        "perforce-p4",
+        "unreal-engine",
+        "unreal-ubt",
+        "unreal-automation",
+        "unreal-uat",
+        "unreal-data-validation",
+        "unreal-asset-registry",
+        "unreal-turnkey"
+      ],
+      "expand": [
+        "unreal-ofpa",
+        "unreal-game-sync",
+        "unreal-buildgraph",
+        "unreal-horde",
+        "unreal-ddc",
+        "unreal-uba",
+        "unreal-gauntlet"
+      ]
+    },
+    "unity": {
+      "when": "Unity project, retain existing source control and CI",
+      "entries": [
+        "unity-editor",
+        "unity-test-framework",
+        "unity-buildplayer",
+        "unity-platform-modules"
+      ],
+      "expand": [
+        "unity-project-auditor",
+        "unity-version-control",
+        "unity-build-automation"
+      ]
+    }
+  },
+  "targets": {
+    "win64_cpp": [
+      "msvc-toolchain",
+      "windows-sdk"
+    ],
+    "android": [
+      "android-toolchain"
+    ],
+    "apple": [
+      "apple-xcode"
+    ],
+    "linux_unreal": [
+      "unreal-linux-toolchain"
+    ],
+    "console_reference": [
+      "console-access"
+    ]
+  },
+  "optional_art": [
+    "blender",
+    "gltf-transform",
+    "gltf-validator",
+    "assimp",
+    "kitsu",
+    "ayon"
+  ],
+  "index_policy": {
+    "identity": [
+      "repository",
+      "revision",
+      "engine_version",
+      "target",
+      "index_schema"
+    ],
+    "sources": [
+      "code",
+      "decisions",
+      "assets",
+      "evidence"
+    ],
+    "invalidate_on": [
+      "branch switch",
+      "rename or delete",
+      "engine or schema change",
+      "moved asset or redirector"
+    ],
+    "exclude": [
+      "credentials",
+      "SDK payloads",
+      "generated caches",
+      "unapproved private inputs"
+    ]
+  }
+}

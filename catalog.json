@@ -637,6 +637,446 @@
       "package_or_selection": "Poly Haven public REST API",
       "status": "reference",
       "notes": "AGPL-3.0 applies to the server code; consume the public API only, do not deploy or redistribute the server. Assets are CC0; follow ToS and attribution requirements."
+    },
+    {
+      "id": "github-projects",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects",
+      "method": "hosted-feature",
+      "package_or_selection": "GitHub Projects",
+      "status": "optional",
+      "notes": "用里程碑、负责人、依赖和验收状态管理功能、关卡与缺陷。抽一项需求，能从任务找到变更、构建和验收结论。"
+    },
+    {
+      "id": "editorconfig",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://editorconfig.org/",
+      "method": "project-config",
+      "package_or_selection": "EditorConfig",
+      "status": "optional",
+      "notes": "把编码、缩进与换行规则放进版本库。在两种编辑器保存同一源文件，排除纯格式差异。"
+    },
+    {
+      "id": "madr",
+      "category": "reference",
+      "observed_version": null,
+      "upstream": "https://github.com/adr/madr",
+      "method": "reference",
+      "package_or_selection": "MADR",
+      "status": "reference",
+      "notes": "用 Markdown 记录架构决策、备选、理由和替代关系。新决策能回溯被替代的旧决定及相关提交。"
+    },
+    {
+      "id": "unreal-coding-standard",
+      "category": "reference",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine",
+      "method": "reference",
+      "package_or_selection": "Epic C++ Coding Standard",
+      "status": "reference",
+      "notes": "建立项目 C++、反射类型、模块与评审约定。抽查新模块的公开接口和依赖方向。"
+    },
+    {
+      "id": "kitsu",
+      "category": "art",
+      "observed_version": null,
+      "upstream": "https://kitsu.cg-wire.com/",
+      "method": "optional-service",
+      "package_or_selection": "Kitsu",
+      "status": "optional",
+      "notes": "美术返修量大时评估。用两个版本的同一资产验证预览、批注、负责人、批准版本与游戏资产 ID 的对应关系。"
+    },
+    {
+      "id": "unreal-ubt",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-build-tool-in-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "Unreal Build Tool",
+      "status": "optional",
+      "notes": "通过项目 Target 和模块规则构建 Editor 与 Game。用干净工作区验证两种目标，保留编译日志。"
+    },
+    {
+      "id": "unreal-automation",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/run-automation-tests-in-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "Automation Test Framework",
+      "status": "optional",
+      "notes": "执行项目指定套件，检查报告里的用例名、实跑数量、失败和跳过项。空套件不能算通过。"
+    },
+    {
+      "id": "unreal-functional-testing",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "UE Functional Testing",
+      "status": "optional",
+      "notes": "给关卡放置功能测试，覆盖出生、交互、胜负和重开。故意破坏一次触发条件，确认能定位到关卡和断言。"
+    },
+    {
+      "id": "unreal-uat",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/build-operations-cooking-packaging-deploying-and-running-projects-in-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "AutomationTool / BuildCookRun",
+      "status": "optional",
+      "notes": "按目标平台编译、烘焙、暂存和打包。干净目录生成新包，核对启动程序、内容、平台和本次修订。"
+    },
+    {
+      "id": "unreal-gauntlet",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "Gauntlet",
+      "status": "optional",
+      "notes": "对已构建游戏进行设备或多进程会话测试。记录客户端、服务端、超时和崩溃，用实际关卡断言判断结果。"
+    },
+    {
+      "id": "unity-test-framework",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/reference-command-line.html",
+      "method": "project-package",
+      "package_or_selection": "com.unity.test-framework",
+      "status": "optional",
+      "notes": "按项目锁定兼容版本。分别保留 EditMode、PlayMode 的 NUnit XML，检查实际运行数与失败数。"
+    },
+    {
+      "id": "unity-buildplayer",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/BuildPipeline.BuildPlayer.html",
+      "method": "engine-builtin",
+      "package_or_selection": "Unity BuildPipeline.BuildPlayer",
+      "status": "optional",
+      "notes": "用项目场景清单和目标平台生成 Player。核对 BuildReport、输出目录，再在目标机启动。"
+    },
+    {
+      "id": "git-lfs",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://git-lfs.com/",
+      "method": "release",
+      "package_or_selection": "Git Large File Storage",
+      "status": "optional",
+      "notes": "按扩展名评估二进制资产跟踪与锁定。第二个工作区重取并核对内容，再验证并发编辑行为及远端额度。"
+    },
+    {
+      "id": "github-rulesets",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
+      "method": "hosted-feature",
+      "package_or_selection": "GitHub Rulesets",
+      "status": "optional",
+      "notes": "按仓库权限与方案选择保护分支、评审和必需检查。用失败检查验证普通贡献者无法绕过。"
+    },
+    {
+      "id": "github-codeowners",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners",
+      "method": "project-config",
+      "package_or_selection": "GitHub CODEOWNERS",
+      "status": "optional",
+      "notes": "为关卡、资产、引擎插件与构建配置指定评审归属。用样例变更核对匹配人及必需评审设置。"
+    },
+    {
+      "id": "perforce-p4",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-perforce-as-source-control-for-unreal-engine",
+      "method": "optional-service",
+      "package_or_selection": "Perforce P4 / P4V",
+      "status": "optional",
+      "notes": "已有 P4 服务或频繁出现大二进制并发写入时评估。检查 typemap、独占签出、忽略表、变更列表和回退演练。"
+    },
+    {
+      "id": "unreal-ofpa",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/one-file-per-actor-in-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "One File Per Actor",
+      "status": "optional",
+      "notes": "多人编辑大地图时评估。两人在同一关卡改不同 Actor，验证提交包含相应外部文件且重开后改动完整。"
+    },
+    {
+      "id": "unreal-game-sync",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/unreal-engine/using-precompiled-binaries-in-unreal-game-sync-for-unreal-engine",
+      "method": "engine-tool",
+      "package_or_selection": "UnrealGameSync",
+      "status": "optional",
+      "notes": "P4 团队可按变更列表同步预编译编辑器。验证美术工作站能取得与内容同版的二进制并打开目标地图。"
+    },
+    {
+      "id": "unity-version-control",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://docs.unity.com/en-us/unity-version-control/use-smart-locks",
+      "method": "optional-service",
+      "package_or_selection": "Unity Version Control",
+      "status": "optional",
+      "notes": "使用 Unity 版本控制的团队评估 Smart Locks。跨分支检查同一二进制资产的锁和合入后释放行为。"
+    },
+    {
+      "id": "unreal-asset-naming",
+      "category": "reference",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/recommended-asset-naming-conventions-in-unreal-engine-projects",
+      "method": "reference",
+      "package_or_selection": "UE Asset Naming Conventions",
+      "status": "reference",
+      "notes": "按类型前缀、基础名、描述和变体建立项目表。分别给出自研、第三方和生成资产的适用范围与例外。"
+    },
+    {
+      "id": "unreal-data-validation",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/data-validation-in-unreal-engine",
+      "method": "editor-plugin",
+      "package_or_selection": "UE Data Validation",
+      "status": "optional",
+      "notes": "将命名、依赖和预算写成项目验证器。分别用合规和违规资产验证编辑器与命令行规则覆盖一致。"
+    },
+    {
+      "id": "unreal-asset-manager",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-management-in-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "UE Asset Manager",
+      "status": "optional",
+      "notes": "按主资产及分块检查引用和烘焙后体积。核对指定地图载入的资源集合与目标平台包。"
+    },
+    {
+      "id": "unreal-reference-viewer",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/unreal-engine/reference-viewer-in-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "UE Reference Viewer",
+      "status": "optional",
+      "notes": "改名、迁移或删除前查入向和出向依赖。用已知跨关卡引用检验检索结果。"
+    },
+    {
+      "id": "unreal-insights",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine",
+      "method": "engine-tool",
+      "package_or_selection": "Unreal Insights",
+      "status": "optional",
+      "notes": "以固定设备、画质、路线和采样窗口比较帧耗时与内存追踪。保留原始 trace 和基线版本。"
+    },
+    {
+      "id": "unity-project-auditor",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://docs.unity3d.com/Packages/com.unity.project-auditor@1.0/manual/index.html",
+      "method": "project-package",
+      "package_or_selection": "com.unity.project-auditor",
+      "status": "optional",
+      "notes": "确认编辑器和包版本兼容后审计项目。用已知问题验证报告定位，再结合构建报告及设备实测复核。"
+    },
+    {
+      "id": "ayon",
+      "category": "art",
+      "observed_version": null,
+      "upstream": "https://help.ayon.app/en/articles/2228078-working-with-unreal-in-ayon",
+      "method": "optional-service",
+      "package_or_selection": "AYON",
+      "status": "optional",
+      "notes": "跨工具发布量大时评估。验证源文件、发布实例、产品版本和引擎导入路径可追溯，先核对插件版本。"
+    },
+    {
+      "id": "github-actions",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "method": "hosted-feature",
+      "package_or_selection": "GitHub Actions",
+      "status": "optional",
+      "notes": "按代码评审、定期构建和候选包分层。验证失败阻断、构建产物留存及不可信改动与私有构建机隔离。"
+    },
+    {
+      "id": "unreal-buildgraph",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/unreal-engine/buildgraph-for-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "BuildGraph",
+      "status": "optional",
+      "notes": "多目标构建用 XML 表达依赖和产物。故意让上游节点失败，验证依赖节点不能发布旧包。"
+    },
+    {
+      "id": "unreal-horde",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-build-automation-tutorial-for-unreal-engine",
+      "method": "optional-service",
+      "package_or_selection": "Horde Build Automation",
+      "status": "optional",
+      "notes": "已有 P4、BuildGraph 和专用构建机时评估。核对排队、机器池、任务日志、制品及失败恢复。"
+    },
+    {
+      "id": "unreal-ddc",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/unreal-engine/using-derived-data-cache-in-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "Derived Data Cache / Zen",
+      "status": "optional",
+      "notes": "对比冷、热缓存与离线重建。共享缓存限可信网络，原始资产与交付包需独立保存。"
+    },
+    {
+      "id": "unreal-uba",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-unreal-build-accelerator-and-remote-compilation-tutorial-for-unreal-engine",
+      "method": "engine-tool",
+      "package_or_selection": "Unreal Build Accelerator",
+      "status": "optional",
+      "notes": "编译成为瓶颈后再评估本地或远程加速。比较同一提交的构建耗时，核对远端不可用时的恢复路径。"
+    },
+    {
+      "id": "unity-build-automation",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://docs.unity.com/en-us/build-automation",
+      "method": "optional-service",
+      "package_or_selection": "Unity Build Automation",
+      "status": "optional",
+      "notes": "Unity 团队按成本和托管要求选用。核实目标平台、版本、构建凭据、制品下载与失败记录。"
+    },
+    {
+      "id": "unreal-turnkey",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-turnkey-commandline-for-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "Turnkey VerifySdk",
+      "status": "optional",
+      "notes": "先按平台检查 SDK 状态并保存日志。验证模式和安装操作分开，保留项目锁定版本。"
+    },
+    {
+      "id": "msvc-toolchain",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine",
+      "method": "platform-toolchain",
+      "package_or_selection": "MSVC / Visual Studio C++",
+      "status": "optional",
+      "notes": "Win64 项目按引擎矩阵选编译器、工作负载和工具集，实际编译一个项目模块。"
+    },
+    {
+      "id": "windows-sdk",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://learn.microsoft.com/en-us/windows/apps/windows-sdk/",
+      "method": "platform-sdk",
+      "package_or_selection": "Windows SDK",
+      "status": "optional",
+      "notes": "记录实际选中的 SDK 版本。用相同工具链完成链接并在目标 Windows 机器启动。"
+    },
+    {
+      "id": "android-toolchain",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://developer.android.com/studio",
+      "method": "platform-toolchain",
+      "package_or_selection": "Android SDK / NDK / JDK",
+      "status": "optional",
+      "notes": "按引擎要求锁定工具、API 和 ABI。验证设备发现、开发包安装、启动及日志回收。"
+    },
+    {
+      "id": "apple-xcode",
+      "category": "engineering",
+      "observed_version": null,
+      "upstream": "https://developer.apple.com/xcode/system-requirements",
+      "method": "platform-toolchain",
+      "package_or_selection": "Xcode / Apple SDKs",
+      "status": "optional",
+      "notes": "核对 macOS、Xcode、SDK 与部署目标。真机测试另查签名和设备许可，记录安装与启动结果。"
+    },
+    {
+      "id": "unreal-linux-toolchain",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/unreal-engine/linux-development-requirements-for-unreal-engine",
+      "method": "platform-toolchain",
+      "package_or_selection": "UE Linux toolchain",
+      "status": "optional",
+      "notes": "根据目标架构选原生或交叉编译工具链。核对运行库，在目标 Linux 环境执行启动测试。"
+    },
+    {
+      "id": "unity-platform-modules",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://docs.unity.com/en-us/hub/install-editors",
+      "method": "editor-module",
+      "package_or_selection": "Unity Hub platform modules",
+      "status": "optional",
+      "notes": "按编辑器精确版本与目标平台选择模块，验证切换构建目标并生成可启动的 Player。"
+    },
+    {
+      "id": "console-access",
+      "category": "reference",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/unreal-engine/xbox-development-in-unreal-engine",
+      "method": "reference",
+      "package_or_selection": "Console SDK access (Xbox example)",
+      "status": "reference",
+      "notes": "仅收录公开准入入口。逐平台确认开发者授权、保密协议、引擎支持和开发机，受限资料保留在授权环境中。"
+    },
+    {
+      "id": "clangd",
+      "category": "context",
+      "observed_version": null,
+      "upstream": "https://clangd.llvm.org/installation",
+      "method": "release",
+      "package_or_selection": "clangd",
+      "status": "optional",
+      "notes": "大型 C++ 工程使用真实编译数据库构建符号索引。验证跨模块跳转、宏配置和切换分支后的结果。"
+    },
+    {
+      "id": "unreal-asset-registry",
+      "category": "game",
+      "observed_version": null,
+      "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-registry-in-unreal-engine",
+      "method": "engine-builtin",
+      "package_or_selection": "UE Asset Registry",
+      "status": "optional",
+      "notes": "记录包路径、类型、标签与依赖，覆盖未加载资产。执行移动、删除、重扫后检查旧引用和重定向器。"
+    },
+    {
+      "id": "sqlite-fts5",
+      "category": "context",
+      "observed_version": null,
+      "upstream": "https://www.sqlite.org/fts5.html",
+      "method": "library-feature",
+      "package_or_selection": "SQLite FTS5",
+      "status": "optional",
+      "notes": "文档增多后可建本地全文索引。验证中文词组、决策编号、删除与重建，先确认本机构建支持 FTS5。"
+    },
+    {
+      "id": "git-log",
+      "category": "reference",
+      "observed_version": null,
+      "upstream": "https://git-scm.com/docs/git-log",
+      "method": "reference",
+      "package_or_selection": "Git history / git log",
+      "status": "reference",
+      "notes": "按路径、提交和内容变化追溯决策与实现。选一次已知回退交叉核对原因、受影响资产和最后可用版本。"
     }
   ],
   "deferred": [
@@ -752,7 +1192,8 @@
       "decision": "remote API consumption only; AGPL server code must not be deployed"
     }
   ],
-  "catalog_version": "1.4",
+  "catalog_version": "1.5",
   "skill_manifest": "skills/manifest.json",
-  "editor_mcp_profile": "profiles/editor-mcp.json"
+  "editor_mcp_profile": "profiles/editor-mcp.json",
+  "game_production_profile": "profiles/game-production.json"
 }
