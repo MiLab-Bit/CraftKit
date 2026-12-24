@@ -12,6 +12,7 @@ Universal Agent Toolchain Catalog by MiLab.
 - [Skill selection (230)](skills/inventory.md) · [JSON manifest](skills/manifest.json) · [CSV](skills/manifest.csv)
 - [Desktop MCP setup · Unreal Engine, Unity & Blender](docs/editor-mcp.md) · [Agent profile](profiles/editor-mcp.json)
 - [Game production checklist · 大型游戏生产管理清单](docs/game-production.md) · [Agent profile](profiles/game-production.json)
+- [Pi & Codex compatibility · 扩展、上下文、MCP 与多 Agent 验收](docs/pi-codex.md)
 - [Installation guide](docs/installation.md)
 - [Selection policy](docs/selection-policy.md)
 - [Advanced 3D Game & Graphics profile](docs/advanced-3d-graphics-profile.md) — research-derived tool candidates and capability checks; not installed inventory.

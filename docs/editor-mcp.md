@@ -77,4 +77,6 @@ codex mcp add blender --env DISABLE_TELEMETRY=true --env BLENDERMCP_NO_UPDATE_CH
 | 真实读取 | 在临时场景中手动放置一个名称唯一的对象。让 Agent 通过 MCP 列出对象，核对名称和所在场景。Blender 可用 `get_scene_info`，引擎按已发现的工具选择只读操作 |
 | 跨工具导入 | 选用 Blender 和引擎时，导出带方向标记、边长 1 米的 FBX 测试立方体。导入目标引擎并保存重开，核实朝向、材质槽和尺寸。默认约定下 Unity 边长 1 单位、Unreal 边长 100 厘米，示例容差 1% |
 
+若服务与 Codex 协商启用 MCP Tasks，按 [Pi 与 Codex 兼容性与验收](pi-codex.md)检查进度、取消和最终产物。收到任务 ID 后仍须等待最终结果。
+
 在本机 `STACK.md` 分项记录版本、调用、实际结果和 PASS / FAIL / BLOCKED，未选择的组合记为跳过。结束后关闭临时服务。回退时仅移除本次新增的客户端条目，恢复对应插件设置、包清单和锁文件，保留已有工具及其他项目变更。
