@@ -125,6 +125,8 @@ Unity 项目示例：
 | Machine-readable catalog / 机器可读目录 | [catalog.json](catalog.json) |
 | Skills / 技能清单 | [Inventory](skills/inventory.md) · [JSON](skills/manifest.json) · [CSV](skills/manifest.csv) |
 | Desktop editor MCP / 桌面编辑器接入 | [Guide](docs/editor-mcp.md) · [Profile](profiles/editor-mcp.json) |
+| Token efficiency / Token 效率 | [Research guide](docs/token-efficiency-profile.md) |
+| Agent production reliability / Agent 生产可靠性 | [Guide](docs/agent-production-reliability.md) · [Profile](profiles/agent-production-reliability.json) |
 | Product & Engineering / 产品与工程 | [Guide](docs/product-engineering-profile.md) · [Profile](profiles/product-engineering.json) |
 | Game production / 大型游戏生产管理 | [Guide](docs/game-production.md) · [Profile](profiles/game-production.json) |
 | Pi & Codex compatibility / 兼容性 | [Guide](docs/pi-codex.md) |
