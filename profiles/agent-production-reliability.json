@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "status": "research-candidate",
+  "guide": "docs/agent-production-reliability.md",
+  "runtimes": [
+    "pi",
+    "dsh",
+    "codex"
+  ],
+  "candidate_groups": [
+    {
+      "area": "observability",
+      "upstreams": [
+        {
+          "name": "phoenix",
+          "url": "https://github.com/Arize-ai/phoenix",
+          "status": "candidate"
+        },
+        {
+          "name": "openinference",
+          "url": "https://github.com/Arize-ai/openinference",
+          "status": "candidate"
+        },
+        {
+          "name": "opentelemetry-collector",
+          "url": "https://github.com/open-telemetry/opentelemetry-collector",
+          "status": "candidate"
+        },
+        {
+          "name": "langfuse",
+          "url": "https://github.com/langfuse/langfuse",
+          "status": "candidate"
+        },
+        {
+          "name": "jaeger",
+          "url": "https://github.com/jaegertracing/jaeger",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "area": "durability",
+      "upstreams": [
+        {
+          "name": "dbos-transact-py",
+          "url": "https://github.com/DBOS-project/dbos-transact-py",
+          "status": "candidate"
+        },
+        {
+          "name": "restate",
+          "url": "https://github.com/restatedev/restate",
+          "status": "candidate"
+        },
+        {
+          "name": "temporal",
+          "url": "https://github.com/temporalio/temporal",
+          "status": "candidate"
+        },
+        {
+          "name": "dagu",
+          "url": "https://github.com/dagu-org/dagu",
+          "status": "candidate"
+        },
+        {
+          "name": "task",
+          "url": "https://github.com/go-task/task",
+          "status": "candidate"
+        },
+        {
+          "name": "beads",
+          "url": "https://github.com/steveyegge/beads",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "area": "evaluation",
+      "upstreams": [
+        {
+          "name": "inspect_ai",
+          "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+          "status": "candidate"
+        },
+        {
+          "name": "promptfoo",
+          "url": "https://github.com/promptfoo/promptfoo",
+          "status": "candidate"
+        },
+        {
+          "name": "harbor",
+          "url": "https://github.com/laude-institute/harbor",
+          "status": "candidate"
+        },
+        {
+          "name": "deepeval",
+          "url": "https://github.com/confident-ai/deepeval",
+          "status": "candidate"
+        },
+        {
+          "name": "ragas",
+          "url": "https://github.com/explodinggradients/ragas",
+          "status": "candidate"
+        },
+        {
+          "name": "hypothesis",
+          "url": "https://github.com/HypothesisWorks/hypothesis",
+          "status": "candidate"
+        },
+        {
+          "name": "schemathesis",
+          "url": "https://github.com/schemathesis/schemathesis",
+          "status": "candidate"
+        },
+        {
+          "name": "stryker-js",
+          "url": "https://github.com/stryker-mutator/stryker-js",
+          "status": "candidate"
+        },
+        {
+          "name": "pitest",
+          "url": "https://github.com/hcoles/pitest",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "area": "security",
+      "upstreams": [
+        {
+          "name": "sandbox-runtime",
+          "url": "https://github.com/anthropic-experimental/sandbox-runtime",
+          "status": "candidate"
+        },
+        {
+          "name": "mcp-gateway",
+          "url": "https://github.com/docker/mcp-gateway",
+          "status": "candidate"
+        },
+        {
+          "name": "cedar",
+          "url": "https://github.com/cedar-policy/cedar",
+          "status": "candidate"
+        },
+        {
+          "name": "cosign",
+          "url": "https://github.com/sigstore/cosign",
+          "status": "candidate"
+        },
+        {
+          "name": "syft",
+          "url": "https://github.com/anchore/syft",
+          "status": "candidate"
+        },
+        {
+          "name": "grype",
+          "url": "https://github.com/anchore/grype",
+          "status": "candidate"
+        },
+        {
+          "name": "scorecard",
+          "url": "https://github.com/ossf/scorecard",
+          "status": "candidate"
+        },
+        {
+          "name": "in-toto",
+          "url": "https://github.com/in-toto/in-toto",
+          "status": "candidate"
+        },
+        {
+          "name": "sfw-free",
+          "url": "https://github.com/SocketDev/sfw-free",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "area": "knowledge",
+      "upstreams": [
+        {
+          "name": "qmd",
+          "url": "https://github.com/tobi/qmd",
+          "status": "candidate"
+        },
+        {
+          "name": "lancedb",
+          "url": "https://github.com/lancedb/lancedb",
+          "status": "candidate"
+        },
+        {
+          "name": "sqlite-vec",
+          "url": "https://github.com/asg017/sqlite-vec",
+          "status": "candidate"
+        },
+        {
+          "name": "fastembed",
+          "url": "https://github.com/qdrant/fastembed",
+          "status": "candidate"
+        },
+        {
+          "name": "model2vec",
+          "url": "https://github.com/MinishLab/model2vec",
+          "status": "candidate"
+        },
+        {
+          "name": "kuzu",
+          "url": "https://github.com/kuzudb/kuzu",
+          "status": "candidate"
+        },
+        {
+          "name": "zotero",
+          "url": "https://github.com/zotero/zotero",
+          "status": "candidate"
+        },
+        {
+          "name": "grobid",
+          "url": "https://github.com/kermitt2/grobid",
+          "status": "candidate"
+        },
+        {
+          "name": "Crossref",
+          "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+          "status": "candidate"
+        },
+        {
+          "name": "Semantic Scholar",
+          "url": "https://www.semanticscholar.org/product/api",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "area": "data",
+      "upstreams": [
+        {
+          "name": "dlt",
+          "url": "https://github.com/dlt-hub/dlt",
+          "status": "candidate"
+        },
+        {
+          "name": "meltano",
+          "url": "https://github.com/meltano/meltano",
+          "status": "candidate"
+        },
+        {
+          "name": "dbt-core",
+          "url": "https://github.com/dbt-labs/dbt-core",
+          "status": "candidate"
+        },
+        {
+          "name": "sqlmesh",
+          "url": "https://github.com/TobikoData/sqlmesh",
+          "status": "candidate"
+        },
+        {
+          "name": "pandera",
+          "url": "https://github.com/unionai-oss/pandera",
+          "status": "candidate"
+        },
+        {
+          "name": "great_expectations",
+          "url": "https://github.com/great-expectations/great_expectations",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenRefine",
+          "url": "https://github.com/OpenRefine/OpenRefine",
+          "status": "candidate"
+        },
+        {
+          "name": "frictionless-py",
+          "url": "https://github.com/frictionlessdata/frictionless-py",
+          "status": "candidate"
+        },
+        {
+          "name": "miller",
+          "url": "https://github.com/johnkerl/miller",
+          "status": "candidate"
+        },
+        {
+          "name": "qsv",
+          "url": "https://github.com/dathere/qsv",
+          "status": "candidate"
+        },
+        {
+          "name": "visidata",
+          "url": "https://github.com/saulpw/visidata",
+          "status": "candidate"
+        },
+        {
+          "name": "datasette",
+          "url": "https://github.com/simonw/datasette",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "area": "diagnostics",
+      "upstreams": [
+        {
+          "name": "ghidra",
+          "url": "https://github.com/NationalSecurityAgency/ghidra",
+          "status": "candidate"
+        },
+        {
+          "name": "rizin",
+          "url": "https://github.com/rizinorg/rizin",
+          "status": "candidate"
+        },
+        {
+          "name": "frida",
+          "url": "https://github.com/frida/frida",
+          "status": "candidate"
+        },
+        {
+          "name": "mitmproxy",
+          "url": "https://github.com/mitmproxy/mitmproxy",
+          "status": "candidate"
+        },
+        {
+          "name": "bpftrace",
+          "url": "https://github.com/bpftrace/bpftrace",
+          "status": "candidate"
+        },
+        {
+          "name": "rr",
+          "url": "https://github.com/rr-debugger/rr",
+          "status": "candidate"
+        },
+        {
+          "name": "hyperfine",
+          "url": "https://github.com/sharkdp/hyperfine",
+          "status": "candidate"
+        },
+        {
+          "name": "FlameGraph",
+          "url": "https://github.com/brendangregg/FlameGraph",
+          "status": "candidate"
+        },
+        {
+          "name": "Wireshark",
+          "url": "https://www.wireshark.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Valgrind",
+          "url": "https://valgrind.org/",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "area": "workflow",
+      "upstreams": [
+        {
+          "name": "pydantic",
+          "url": "https://github.com/pydantic/pydantic",
+          "status": "candidate"
+        },
+        {
+          "name": "outlines",
+          "url": "https://github.com/dottxt-ai/outlines",
+          "status": "candidate"
+        },
+        {
+          "name": "dspy",
+          "url": "https://github.com/stanfordnlp/dspy",
+          "status": "candidate"
+        },
+        {
+          "name": "baml",
+          "url": "https://github.com/BoundaryML/baml",
+          "status": "candidate"
+        },
+        {
+          "name": "jsonata",
+          "url": "https://github.com/jsonata-js/jsonata",
+          "status": "candidate"
+        },
+        {
+          "name": "cel-go",
+          "url": "https://github.com/google/cel-go",
+          "status": "candidate"
+        }
+      ]
+    }
+  ],
+  "selection": "Free local/community capabilities first; verify license, maintenance, compatibility and actual resource cost; choose one tool per overlapping role.",
+  "acceptance": [
+    "baseline and comparative token measurements",
+    "fault injection and restart recovery",
+    "independent task acceptance",
+    "least privilege and supply chain audit",
+    "source-grounded retrieval",
+    "data quality checks"
+  ]
+}
