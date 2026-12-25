@@ -6,7 +6,7 @@ Status: candidate inventory, not installed or runtime-verified. / 候选目录�
 
 - Pi and DSH (DeepSeek Harness): Product & Engineering.
 - Codex: Game & 3D Production; preserve existing game-production profile.
-- Hermes: personal assistant; FastToken: model provider.
+- Hermes: personal assistant.
 - Exclude consumer shopping accounts (Taobao, JD), game engines and 3D production from this profile.
 - CLI first, lazy MCP discovery, skills on demand. No mandatory paid software subscription. Cloud usage, API quotas and hosting may incur costs.
 
@@ -53,7 +53,7 @@ Coverage: market research, competitor analysis, JTBD, user interviews, PRD, road
 
 1. Audit upstream, license, versions, existing catalog and skills; no bulk installation.
 2. Pi and DSH separately validate CLI, lazy MCP discovery, tool execution and output budget; use sandbox and read-only cloud identities first.
-3. Validate real resource inventory, logs and cost queries without leaking credentials or private payloads to FastToken.
+3. Validate real resource inventory, logs and cost queries without leaking credentials or private payloads to model providers.
 4. Sandbox deployment, health check, rollback, and restore test; production writes require scoped authorization; deletion, payments, IAM changes require explicit confirmation.
 5. Product test: cited competitor research, PRD, prototype, accessibility check and analytics report.
 6. Record observed versions and evidence; only then promote into catalog.json and skills/manifest.json and regenerate tables using existing build/check workflow. No change to generated inventory counts in this research stage.
