@@ -297,3 +297,9 @@ Operator-reported: 228 registered skills, zero broken links, 38 healthy checks, 
 CraftKit supplies tools and skills. Craftbase (internal repository, not yet public) owns production contracts and client adaptation. LordsHarness (internal repository, not yet public) owns game production specialization. Third-party projects retain their own licenses. No third-party code is redistributed here.
 
 CraftKit 提供工具与技能目录；Craftbase（内部仓库，暂未公开）负责生产契约与客户端适配；LordsHarness（内部仓库，暂未公开）负责游戏生产专项能力。第三方项目保留原有许可证，本仓库不重新分发第三方代码。
+
+## License / 许可证
+
+MIT — see [LICENSE](LICENSE). Third-party tools and skills referenced here keep their own licenses; this repository redistributes none of their code.
+
+MIT 许可证，见 [LICENSE](LICENSE)。目录与清单中引用的第三方工具和技能各自保留原有许可证，本仓库不重新分发其代码。
