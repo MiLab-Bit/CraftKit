@@ -1,0 +1,72 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 1 * * 1" # Mondays 09:00 Asia/Shanghai - link health
+    - cron: "0 1 1 * *" # 1st of the month - pin freshness
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  consistency:
+    name: consistency (offline)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check catalog, generated tables, anchors and EN/ZH parity
+        run: python3 scripts/craftkit.py check
+
+  links:
+    name: link health
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probe every upstream URL
+        run: |
+          set -o pipefail
+          python3 scripts/craftkit.py links | tee links.txt
+          {
+            echo "### Link health"
+            echo ""
+            echo '```'
+            cat links.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  pins:
+    name: pin freshness
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compare catalog pins with upstream versions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/craftkit.py pins | tee pins.txt
+          {
+            echo "### Pin freshness (report only - nothing is written)"
+            echo ""
+            echo '```'
+            cat pins.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

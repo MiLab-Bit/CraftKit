@@ -1,98 +1,12 @@
 # Skill inventory
 
-230 selectable skills across nine pinned repositories. The original 228 registrations are supplemented by two optional Blender export skills for the [desktop profile](../docs/editor-mcp.md). SKILL.md and frontmatter checks are operator-reported; Renpy remote source independently read. Paths are repository-relative, not host paths. See [manifest.json](manifest.json) for machine-readable source of truth.
+<!-- skill-inventory:begin -->
+<!-- 由 scripts/craftkit.py build 从 skills/manifest.json 生成，请勿手改 / generated from skills/manifest.json by scripts/craftkit.py build, do not edit by hand -->
 
-## awesome-gamedev-agent-skills (83)
+230 selectable skills across 9 pinned repositories.
+Selection does not imply registration or runtime compatibility.
 
-[Upstream](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/5e8c07b9b0298fc565b7336cc5f6e4f2fe655509) · `5e8c07b9b0298fc565b7336cc5f6e4f2fe655509`
-
-| Skill | Repository directory |
-|---|---|
-| ai-behavior-trees-utility-ai | `skills/disciplines/ai-behavior-trees-utility-ai` |
-| audio-design | `skills/disciplines/audio-design` |
-| bevy-ecs | `skills/other-engines/bevy-ecs` |
-| camera-systems | `skills/disciplines/camera-systems` |
-| card-game | `skills/genres/card-game` |
-| create-game-assets | `skills/disciplines/create-game-assets` |
-| defold-core | `skills/other-engines/defold-core` |
-| dialogue-systems | `skills/disciplines/dialogue-systems` |
-| ebitengine-game | `skills/ebitengine/ebitengine-game` |
-| fps-shooter | `skills/genres/fps-shooter` |
-| game-ai | `skills/disciplines/game-ai` |
-| game-docs | `skills/workflows/game-docs` |
-| game-feel | `skills/disciplines/game-feel` |
-| game-jam | `skills/workflows/game-jam` |
-| game-loop | `skills/workflows/game-loop` |
-| game-ui-ux | `skills/disciplines/game-ui-ux` |
-| game-visuals | `skills/disciplines/game-visuals` |
-| godot-2d-movement | `skills/godot/godot-2d-movement` |
-| godot-3d-essentials | `skills/godot/godot-3d-essentials` |
-| godot-animation | `skills/godot/godot-animation` |
-| godot-audio | `skills/godot/godot-audio` |
-| godot-csharp | `skills/godot/godot-csharp` |
-| godot-export | `skills/godot/godot-export` |
-| godot-gdscript | `skills/godot/godot-gdscript` |
-| godot-gdscript-headless-testing | `skills/godot/godot-gdscript-headless-testing` |
-| godot-multiplayer | `skills/godot/godot-multiplayer` |
-| godot-nodes-scenes | `skills/godot/godot-nodes-scenes` |
-| godot-physics | `skills/godot/godot-physics` |
-| godot-resources | `skills/godot/godot-resources` |
-| godot-shaders | `skills/godot/godot-shaders` |
-| godot-signals-groups | `skills/godot/godot-signals-groups` |
-| godot-tilemap | `skills/godot/godot-tilemap` |
-| godot-ui-control | `skills/godot/godot-ui-control` |
-| input-systems | `skills/disciplines/input-systems` |
-| itch-publish | `skills/workflows/itch-publish` |
-| level-design | `skills/disciplines/level-design` |
-| love2d-core | `skills/other-engines/love2d-core` |
-| performance-optimization | `skills/disciplines/performance-optimization` |
-| phaser-arcade-physics | `skills/web-engines/phaser-arcade-physics` |
-| phaser-core | `skills/web-engines/phaser-core` |
-| physics-tuning | `skills/disciplines/physics-tuning` |
-| pixijs-rendering | `skills/web-engines/pixijs-rendering` |
-| platformer | `skills/genres/platformer` |
-| procedural-gen | `skills/disciplines/procedural-gen` |
-| prototype-fast | `skills/workflows/prototype-fast` |
-| puzzle | `skills/genres/puzzle` |
-| pygame-core | `skills/other-engines/pygame-core` |
-| roblox-characters | `skills/other-engines/roblox-characters` |
-| roblox-datastores | `skills/other-engines/roblox-datastores` |
-| roblox-luau | `skills/other-engines/roblox-luau` |
-| roblox-networking | `skills/other-engines/roblox-networking` |
-| roblox-physics | `skills/other-engines/roblox-physics` |
-| roblox-simulator-economy | `skills/other-engines/roblox-simulator-economy` |
-| roblox-studio-workflow | `skills/other-engines/roblox-studio-workflow` |
-| roblox-ui | `skills/other-engines/roblox-ui` |
-| roguelike | `skills/genres/roguelike` |
-| router | `router` |
-| rpg | `skills/genres/rpg` |
-| save-systems | `skills/disciplines/save-systems` |
-| shader-programming | `skills/disciplines/shader-programming` |
-| steam-publish | `skills/workflows/steam-publish` |
-| survival-crafting | `skills/genres/survival-crafting` |
-| threejs-gltf-loading | `skills/web-engines/threejs-gltf-loading` |
-| threejs-materials-lighting | `skills/web-engines/threejs-materials-lighting` |
-| threejs-scene-setup | `skills/web-engines/threejs-scene-setup` |
-| tower-defense | `skills/genres/tower-defense` |
-| unity-animation | `skills/unity/unity-animation` |
-| unity-build-pipeline | `skills/unity/unity-build-pipeline` |
-| unity-build-size | `skills/unity/unity-build-size` |
-| unity-csharp-scripting | `skills/unity/unity-csharp-scripting` |
-| unity-input-system | `skills/unity/unity-input-system` |
-| unity-navmesh | `skills/unity/unity-navmesh` |
-| unity-physics | `skills/unity/unity-physics` |
-| unity-scriptableobjects | `skills/unity/unity-scriptableobjects` |
-| unity-tilemap-2d | `skills/unity/unity-tilemap-2d` |
-| unreal-behavior-trees | `skills/unreal/unreal-behavior-trees` |
-| unreal-blueprints | `skills/unreal/unreal-blueprints` |
-| unreal-cpp-gameplay | `skills/unreal/unreal-cpp-gameplay` |
-| unreal-enhanced-input | `skills/unreal/unreal-enhanced-input` |
-| unreal-niagara | `skills/unreal/unreal-niagara` |
-| unreal-packaging | `skills/unreal/unreal-packaging` |
-| visual-novel | `skills/genres/visual-novel` |
-| web-game-playtest | `skills/web-engines/web-game-playtest` |
-
-## blender-skills (93)
+## arjun988/blender-skills (93)
 
 [Upstream](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250) · `7b6c2b12b00c9774d4e504f785db32ce9761f250`
 
@@ -192,7 +106,97 @@
 | visual-console-eras | `.claude/skills/visual-console-eras` |
 | voxel-style | `.claude/skills/voxel-style` |
 
-## mattpocock-skills (29)
+## gamedev-skills/awesome-gamedev-agent-skills (83)
+
+[Upstream](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/5e8c07b9b0298fc565b7336cc5f6e4f2fe655509) · `5e8c07b9b0298fc565b7336cc5f6e4f2fe655509`
+
+| Skill | Repository directory |
+|---|---|
+| ai-behavior-trees-utility-ai | `skills/disciplines/ai-behavior-trees-utility-ai` |
+| audio-design | `skills/disciplines/audio-design` |
+| bevy-ecs | `skills/other-engines/bevy-ecs` |
+| camera-systems | `skills/disciplines/camera-systems` |
+| card-game | `skills/genres/card-game` |
+| create-game-assets | `skills/disciplines/create-game-assets` |
+| defold-core | `skills/other-engines/defold-core` |
+| dialogue-systems | `skills/disciplines/dialogue-systems` |
+| ebitengine-game | `skills/ebitengine/ebitengine-game` |
+| fps-shooter | `skills/genres/fps-shooter` |
+| game-ai | `skills/disciplines/game-ai` |
+| game-docs | `skills/workflows/game-docs` |
+| game-feel | `skills/disciplines/game-feel` |
+| game-jam | `skills/workflows/game-jam` |
+| game-loop | `skills/workflows/game-loop` |
+| game-ui-ux | `skills/disciplines/game-ui-ux` |
+| game-visuals | `skills/disciplines/game-visuals` |
+| godot-2d-movement | `skills/godot/godot-2d-movement` |
+| godot-3d-essentials | `skills/godot/godot-3d-essentials` |
+| godot-animation | `skills/godot/godot-animation` |
+| godot-audio | `skills/godot/godot-audio` |
+| godot-csharp | `skills/godot/godot-csharp` |
+| godot-export | `skills/godot/godot-export` |
+| godot-gdscript | `skills/godot/godot-gdscript` |
+| godot-gdscript-headless-testing | `skills/godot/godot-gdscript-headless-testing` |
+| godot-multiplayer | `skills/godot/godot-multiplayer` |
+| godot-nodes-scenes | `skills/godot/godot-nodes-scenes` |
+| godot-physics | `skills/godot/godot-physics` |
+| godot-resources | `skills/godot/godot-resources` |
+| godot-shaders | `skills/godot/godot-shaders` |
+| godot-signals-groups | `skills/godot/godot-signals-groups` |
+| godot-tilemap | `skills/godot/godot-tilemap` |
+| godot-ui-control | `skills/godot/godot-ui-control` |
+| input-systems | `skills/disciplines/input-systems` |
+| itch-publish | `skills/workflows/itch-publish` |
+| level-design | `skills/disciplines/level-design` |
+| love2d-core | `skills/other-engines/love2d-core` |
+| performance-optimization | `skills/disciplines/performance-optimization` |
+| phaser-arcade-physics | `skills/web-engines/phaser-arcade-physics` |
+| phaser-core | `skills/web-engines/phaser-core` |
+| physics-tuning | `skills/disciplines/physics-tuning` |
+| pixijs-rendering | `skills/web-engines/pixijs-rendering` |
+| platformer | `skills/genres/platformer` |
+| procedural-gen | `skills/disciplines/procedural-gen` |
+| prototype-fast | `skills/workflows/prototype-fast` |
+| puzzle | `skills/genres/puzzle` |
+| pygame-core | `skills/other-engines/pygame-core` |
+| roblox-characters | `skills/other-engines/roblox-characters` |
+| roblox-datastores | `skills/other-engines/roblox-datastores` |
+| roblox-luau | `skills/other-engines/roblox-luau` |
+| roblox-networking | `skills/other-engines/roblox-networking` |
+| roblox-physics | `skills/other-engines/roblox-physics` |
+| roblox-simulator-economy | `skills/other-engines/roblox-simulator-economy` |
+| roblox-studio-workflow | `skills/other-engines/roblox-studio-workflow` |
+| roblox-ui | `skills/other-engines/roblox-ui` |
+| roguelike | `skills/genres/roguelike` |
+| router | `router` |
+| rpg | `skills/genres/rpg` |
+| save-systems | `skills/disciplines/save-systems` |
+| shader-programming | `skills/disciplines/shader-programming` |
+| steam-publish | `skills/workflows/steam-publish` |
+| survival-crafting | `skills/genres/survival-crafting` |
+| threejs-gltf-loading | `skills/web-engines/threejs-gltf-loading` |
+| threejs-materials-lighting | `skills/web-engines/threejs-materials-lighting` |
+| threejs-scene-setup | `skills/web-engines/threejs-scene-setup` |
+| tower-defense | `skills/genres/tower-defense` |
+| unity-animation | `skills/unity/unity-animation` |
+| unity-build-pipeline | `skills/unity/unity-build-pipeline` |
+| unity-build-size | `skills/unity/unity-build-size` |
+| unity-csharp-scripting | `skills/unity/unity-csharp-scripting` |
+| unity-input-system | `skills/unity/unity-input-system` |
+| unity-navmesh | `skills/unity/unity-navmesh` |
+| unity-physics | `skills/unity/unity-physics` |
+| unity-scriptableobjects | `skills/unity/unity-scriptableobjects` |
+| unity-tilemap-2d | `skills/unity/unity-tilemap-2d` |
+| unreal-behavior-trees | `skills/unreal/unreal-behavior-trees` |
+| unreal-blueprints | `skills/unreal/unreal-blueprints` |
+| unreal-cpp-gameplay | `skills/unreal/unreal-cpp-gameplay` |
+| unreal-enhanced-input | `skills/unreal/unreal-enhanced-input` |
+| unreal-niagara | `skills/unreal/unreal-niagara` |
+| unreal-packaging | `skills/unreal/unreal-packaging` |
+| visual-novel | `skills/genres/visual-novel` |
+| web-game-playtest | `skills/web-engines/web-game-playtest` |
+
+## mattpocock/skills (29)
 
 [Upstream](https://github.com/mattpocock/skills/tree/4cf254eb8ad1036500595515332f8b3030c25cce) · `4cf254eb8ad1036500595515332f8b3030c25cce`
 
@@ -228,7 +232,25 @@
 | wizard | `skills/engineering/wizard` |
 | writing-for-agents | `skills/productivity/writing-for-agents` |
 
-## lpf513-gameSkills (10)
+## sekaikx/ForgeSkills (11)
+
+[Upstream](https://github.com/sekaikx/ForgeSkills/tree/cefbba0720b58b110a2e8ab36e71e46246ea1e29) · `cefbba0720b58b110a2e8ab36e71e46246ea1e29`
+
+| Skill | Repository directory |
+|---|---|
+| forge-art-direction | `skills/gamedev-art-direction` |
+| forge-blender-headless | `skills/gamedev-blender-headless` |
+| forge-foliage | `skills/gamedev-foliage` |
+| forge-godot-visual-polish | `skills/gamedev-godot-visual-polish` |
+| forge-locomotion | `skills/gamedev-locomotion` |
+| forge-modular-kit | `skills/gamedev-modular-kit` |
+| forge-reference-reconstruction | `skills/gamedev-reference-reconstruction` |
+| forge-vfx-impact | `skills/gamedev-vfx-impact` |
+| forge-visual-artifacts | `skills/gamedev-visual-artifacts` |
+| forge-visual-iteration | `skills/gamedev-visual-iteration` |
+| forge-world-from-data | `skills/gamedev-world-from-data` |
+
+## lpf513/gameSkills (10)
 
 [Upstream](https://github.com/lpf513/gameSkills/tree/075f2415c66848fca020c58872d4c1c7859ad597) · `075f2415c66848fca020c58872d4c1c7859ad597`
 
@@ -245,23 +267,15 @@
 | narrative-design | `narrative-design` |
 | probability-model | `probability-model` |
 
-## blender-game-skills (1)
+## MiLab-Bit/renpy (1)
 
-[Upstream](https://github.com/majidmanzarpour/blender-game-skills/tree/f5a1a73aad4a75911185df76dcafd60b1a506c6d) · `f5a1a73aad4a75911185df76dcafd60b1a506c6d`
-
-| Skill | Repository directory |
-|---|---|
-| blender-image-to-3d | `skills/blender-image-to-3d` |
-
-## godogen (1)
-
-[Upstream](https://github.com/htdt/godogen/tree/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965) · `07eaa1d11e82dc15bfdee1fcda994ec09cb6d965`
+Internal repository, not public · `ef2685e3e43bb3530fa3d3692367370141477bd0`
 
 | Skill | Repository directory |
 |---|---|
-| engine-guide | `skills/engine-guide` |
+| renpy | `.` |
 
-## anthropic-skills (1)
+## anthropics/skills (1)
 
 [Upstream](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0) · `c82f95bc9d46711013adb11f692bcd915f559ce0`
 
@@ -269,28 +283,20 @@
 |---|---|
 | frontend-design | `skills/frontend-design` |
 
-## milab-renpy (1)
+## htdt/godogen (1)
 
-[Upstream](https://github.com/MiLab-Bit/renpy/tree/ef2685e3e43bb3530fa3d3692367370141477bd0) · `ef2685e3e43bb3530fa3d3692367370141477bd0`
-
-| Skill | Repository directory |
-|---|---|
-| renpy | `.` |
-
-## ForgeSkills (11)
-
-[Upstream](https://github.com/sekaikx/ForgeSkills/tree/cefbba0720b58b110a2e8ab36e71e46246ea1e29) · `cefbba0720b58b110a2e8ab36e71e46246ea1e29` · Apache-2.0 · neutral art/workflow subsets; five overlapping subsets skipped against existing skills.
+[Upstream](https://github.com/htdt/godogen/tree/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965) · `07eaa1d11e82dc15bfdee1fcda994ec09cb6d965`
 
 | Skill | Repository directory |
 |---|---|
-| forge-art-direction | `skills/gamedev-art-direction` |
-| forge-blender-headless | `skills/gamedev-blender-headless` |
-| forge-foliage | `skills/gamedev-foliage` |
-| forge-godot-visual-polish | `skills/gamedev-godot-visual-polish` |
-| forge-locomotion | `skills/gamedev-locomotion` |
-| forge-modular-kit | `skills/gamedev-modular-kit` |
-| forge-reference-reconstruction | `skills/gamedev-reference-reconstruction` |
-| forge-vfx-impact | `skills/gamedev-vfx-impact` |
-| forge-visual-artifacts | `skills/gamedev-visual-artifacts` |
-| forge-visual-iteration | `skills/gamedev-visual-iteration` |
-| forge-world-from-data | `skills/gamedev-world-from-data` |
+| engine-guide | `skills/engine-guide` |
+
+## majidmanzarpour/blender-game-skills (1)
+
+[Upstream](https://github.com/majidmanzarpour/blender-game-skills/tree/f5a1a73aad4a75911185df76dcafd60b1a506c6d) · `f5a1a73aad4a75911185df76dcafd60b1a506c6d`
+
+| Skill | Repository directory |
+|---|---|
+| blender-image-to-3d | `skills/blender-image-to-3d` |
+
+<!-- skill-inventory:end -->

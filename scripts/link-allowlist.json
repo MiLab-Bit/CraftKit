@@ -1,0 +1,41 @@
+{
+  "note": "Hosts that answer bots with 403/429/503 or drop connections. Tolerated as ALLOW, never as OK. Remove an entry once it answers 200 reliably.",
+  "allow": [
+    {
+      "pattern": "^https://www\\.blender\\.org/",
+      "reason": "blender.org blocks non-browser user agents with 403"
+    },
+    {
+      "pattern": "^https://developer\\.android\\.com/",
+      "reason": "developer.android.com returns 503 to datacenter clients"
+    },
+    {
+      "pattern": "^https://www\\.sqlite\\.org/",
+      "reason": "sqlite.org returns 503 to datacenter clients"
+    },
+    {
+      "pattern": "^https://developers\\.openai\\.com/",
+      "reason": "OpenAI docs block automated fetches"
+    },
+    {
+      "pattern": "^https://learn\\.chatgpt\\.com/",
+      "reason": "ChatGPT learn portal blocks automated fetches"
+    },
+    {
+      "pattern": "^https://dev\\.epicgames\\.com/",
+      "reason": "Epic documentation returns 429 on burst requests"
+    },
+    {
+      "pattern": "^https://docs\\.unity\\.com/",
+      "reason": "Unity docs occasionally 429 on burst requests"
+    },
+    {
+      "pattern": "^https?://127\\.0\\.0\\.1[:/]",
+      "reason": "local editor MCP endpoint used as a configuration example; never reachable from CI"
+    },
+    {
+      "pattern": "^https://github\\.com/MiLab-Bit/renpy$",
+      "reason": "internal repository; recorded only as the pinned source of the Ren'Py skill, not published"
+    }
+  ]
+}

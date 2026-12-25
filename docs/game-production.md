@@ -26,7 +26,7 @@ Blender 可搭配任一路线。已有源文件管理和资产评审工具时优
 | [Epic C++ Coding Standard](https://dev.epicgames.com/documentation/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine) | 参考规范 | 建立项目 C++、反射类型、模块与评审约定。抽查新模块的公开接口和依赖方向。 |
 | [Kitsu](https://kitsu.cg-wire.com/) | 可选服务 | 美术返修量大时评估。用两个版本的同一资产验证预览、批注、负责人、批准版本与游戏资产 ID 的对应关系。 |
 
-项目中应能定位以下信息，沿用原有命名与存放位置，参照 [Craftbase 项目约定](https://github.com/MiLab-Bit/Craftbase/blob/main/docs/project-contract.md)。
+项目中应能定位以下信息，沿用原有命名与存放位置，参照 Craftbase 项目约定（内部仓库，暂未公开）。
 
 - **目标与验收**　设计基线、不可删减的玩法与关卡、目标平台、验收场景、负责人、变更理由和历史版本。
 - **工程规则**　模块依赖方向、插件与引擎版本、目录和命名、资产来源与授权、构建入口、回退路径。

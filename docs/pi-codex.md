@@ -2,7 +2,7 @@
 
 **2026-12-24 整理 · 发布日期按上游 UTC 记录。** 先核对运行机器上的实际版本，再验证会话隔离和长任务收尾。使用 Pi 自定义模型的项目还要检查降级配置。以下检查均待在目标环境执行。
 
-[CraftKit v1.5 目录](../catalog.json)记录过 Codex 0.178.0、Context Mode 2.2.20 和 Codebase Memory MCP 0.13.0。这些是历史观测值。Pi 是候选调度端。本文不调整安装清单，客户端适配归 [Craftbase](https://github.com/MiLab-Bit/Craftbase)。
+[CraftKit v1.5 目录](../catalog.json)记录过 Codex 0.178.0、Context Mode 2.2.20 和 Codebase Memory MCP 0.13.0。这些是历史观测值。Pi 是候选调度端。本文不调整安装清单，客户端适配归 Craftbase（内部仓库，暂未公开）。
 
 ## 正式发布
 
