@@ -135,6 +135,7 @@ Unity 项目示例：
 | `python3 scripts/craftkit.py links` | Probe every upstream URL; hosts in `scripts/link-allowlist.json` are reported as ALLOW, never as OK / 探测全部上游链接，白名单站点只记 ALLOW，不算通过 |
 | `python3 scripts/craftkit.py pins` | Compare pins with upstream versions; `--write` rewrites only npm, PyPI and release-tag values, apt and engine entries stay for human review / 对比上游版本，`--write` 只写回 npm、PyPI 与发布标签可判定的条目 |
 | `python3 scripts/craftkit.py build` | Regenerate the inventory table below and `skills/inventory.md` from the JSON files / 从 JSON 重新生成清单表与技能清单 |
+| `python3 -m unittest discover -s tests` | Self-tests: the checker must reject duplicate IDs, unknown status, stale tables, dead anchors and EN/ZH row mismatches / 自测：校验器必须能拦下重复 ID、未知状态、过期表、失效锚点和中英行数不一致 |
 
 标准库实现，无第三方依赖。`check` 在每次推送与 PR 时运行；`links` 每周、`pins` 每月运行，结果写入 workflow summary。
 

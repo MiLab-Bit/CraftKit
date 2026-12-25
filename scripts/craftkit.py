@@ -26,7 +26,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+_ROOT_OVERRIDE = os.environ.get("CRAFTKIT_ROOT")
+ROOT = Path(_ROOT_OVERRIDE).resolve() if _ROOT_OVERRIDE else Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 CATALOG = ROOT / "catalog.json"
 MANIFEST = ROOT / "skills" / "manifest.json"

@@ -63,7 +63,7 @@
       "method": "apt",
       "package_or_selection": "ripgrep",
       "status": "recommended",
-      "notes": "Check existing executable, platform and release integrity"
+      "notes": "Check existing executable, platform and release integrity. Distribution build (apt). Upstream 16.0.0 is not adopted, so `pins` reports DRIFT by design."
     },
     {
       "id": "fd",
@@ -73,7 +73,7 @@
       "method": "apt",
       "package_or_selection": "fd-find",
       "status": "recommended",
-      "notes": "Check existing executable, platform and release integrity"
+      "notes": "Check existing executable, platform and release integrity. Distribution build (apt). Upstream 10.5.2 is not adopted, so `pins` reports DRIFT by design."
     },
     {
       "id": "universal-ctags",
@@ -83,7 +83,7 @@
       "method": "apt",
       "package_or_selection": "universal-ctags",
       "status": "recommended",
-      "notes": "Check existing executable, platform and release integrity"
+      "notes": "Check existing executable, platform and release integrity. Distribution build (apt). Upstream 6.2.1 is not adopted, so `pins` reports DRIFT by design."
     },
     {
       "id": "aria2",
@@ -163,7 +163,7 @@
       "method": "apt",
       "package_or_selection": "shellcheck",
       "status": "recommended",
-      "notes": "Check existing executable, platform and release integrity"
+      "notes": "Check existing executable, platform and release integrity. Distribution build (apt). Upstream 0.12.0 is not adopted, so `pins` reports DRIFT by design."
     },
     {
       "id": "shfmt",
@@ -173,7 +173,7 @@
       "method": "apt",
       "package_or_selection": "shfmt",
       "status": "recommended",
-      "notes": "Check existing executable, platform and release integrity"
+      "notes": "Check existing executable, platform and release integrity. Distribution build (apt). Upstream 3.15.0 is not adopted, so `pins` reports DRIFT by design."
     },
     {
       "id": "just",
@@ -183,7 +183,7 @@
       "method": "apt",
       "package_or_selection": "just",
       "status": "recommended",
-      "notes": "Check existing executable, platform and release integrity"
+      "notes": "Check existing executable, platform and release integrity. Distribution build (apt). Upstream 1.60.0 is not adopted, so `pins` reports DRIFT by design."
     },
     {
       "id": "lnav",
@@ -193,7 +193,7 @@
       "method": "apt",
       "package_or_selection": "lnav",
       "status": "recommended",
-      "notes": "Check existing executable, platform and release integrity"
+      "notes": "Check existing executable, platform and release integrity. Distribution build (apt). Upstream 0.14.1 is not adopted, so `pins` reports DRIFT by design."
     },
     {
       "id": "actionlint",
@@ -458,7 +458,7 @@
       "method": "apt",
       "package_or_selection": "ffmpeg",
       "status": "optional",
-      "notes": "Media profile"
+      "notes": "Media profile. Distribution build (apt). GitHub tag ordering is not version ordering here, so `pins` cannot resolve this entry automatically."
     },
     {
       "id": "imagemagick",
@@ -468,7 +468,7 @@
       "method": "apt",
       "package_or_selection": "imagemagick",
       "status": "optional",
-      "notes": "Media profile"
+      "notes": "Media profile. Distribution build (apt, 6.x line). Upstream 7.1.2-38 belongs to the parallel 7.x line, so `pins` reports DRIFT by design."
     },
     {
       "id": "sox",
@@ -488,7 +488,7 @@
       "method": "apt",
       "package_or_selection": "assimp-utils",
       "status": "optional",
-      "notes": "Asset conversion"
+      "notes": "Asset conversion. Distribution build (apt). Upstream 6.0.6 is a major bump and is not adopted, so `pins` reports DRIFT by design."
     },
     {
       "id": "gltf-transform",
