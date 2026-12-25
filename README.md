@@ -129,6 +129,17 @@ Read-only JSON output with catalog SHA-256. Exact-ID selection deduplicates requ
 
 只读 JSON 输出包含目录哈希。精确 ID 选型支持去重，并拒绝已知的 Context Mode/RTK 重叠钩子组合。尚不验证本地可用性、完整依赖解析或安装状态。
 
+### Selection snapshots / 选型快照
+
+```bash
+python3 scripts/environment_lock.py lock ripgrep ast-grep > selection.json
+python3 scripts/environment_lock.py verify selection.json
+```
+
+Dependency resolution follows declared requires and conflicts, rejects cycles and missing references, and emits dependencies first. The snapshot detects catalog drift, not installed binary versions or package integrity. Catalog dependency metadata is still incomplete.
+
+依赖解析按已声明的 requires 和 conflicts 执行，检测循环及缺失依赖。快照用于检测目录漂移，不代表已安装环境锁定；正式目录依赖元数据仍需完善。
+
 ## 06. Resources / 资源入口
 
 **Inventory maturity / 目录成熟度:** The generated catalog and skill manifest are maintained inventories, not universal installation guarantees. Product engineering, token efficiency and reliability research are separate candidate profiles; their entries are not added to the formal counts until deduplicated and reviewed.
