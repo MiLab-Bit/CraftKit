@@ -10,7 +10,7 @@ Universal Agent Toolchain Catalog by MiLab · AI 原生专业生产工具链
 
 ### 01. Purpose
 
-CraftKit equips coding agents with discoverable professional tools, domain skills and production references for software engineering, game development and digital content creation. It is a runtime-independent catalog, not an orchestrator, package manager or background service.
+CraftKit equips agents with discoverable professional tools, domain skills and production references for product engineering, cloud operations, software engineering, game development and digital content creation. It is a runtime-independent catalog, not an orchestrator, package manager or background service.
 
 The objective is to enable agents to select real production tools, operate within project constraints and deliver verifiable artifacts rather than rely on text generation alone. Prefer lightweight command-line and headless workflows; introduce desktop editors and platform dependencies only when the project requires them.
 
@@ -32,7 +32,7 @@ flowchart TD
     I --> B
 ```
 
-This is a reference workflow for the consuming agent, not an execution engine implemented by CraftKit. Project governance spans every stage: version control, asset naming and budgets, automated tests, continuous integration (CI), platform software development kits (SDKs), and persistent context indexing.
+This is a reference workflow for the consuming agent, not an execution engine implemented by CraftKit. Project governance belongs to [Craftbase](https://github.com/MiLab-Bit/Craftbase); the following are capability selection concerns: version control, asset naming and budgets, automated tests, continuous integration (CI), platform software development kits (SDKs), and persistent context indexing.
 
 ### 03. Tool Modules
 
@@ -71,7 +71,7 @@ For a large game project, read profiles/game-production.json and docs/game-produ
 
 ### 01. 项目目的
 
-CraftKit 是 MiLab 面向编程智能体的专业工具目录、领域技能库与生产规范索引，服务于软件工程、游戏研发和数字内容生产。独立于 Agent Runtime（智能体运行时），不提供编排器、包管理器或常驻服务。
+CraftKit 是 MiLab 面向编程智能体的专业工具目录、领域技能库与生产规范索引，服务于产品工程、云平台运维、软件工程、游戏研发和数字内容生产。独立于 Agent Runtime（智能体运行时），不提供编排器、包管理器或常驻服务。
 
 目标是让 Agent 调用真实生产工具，在项目约束下交付可验证的成果，而非仅依赖文本生成。优先使用轻量、命令行和无头工具；桌面编辑器及平台依赖按项目需要引入。
 
@@ -81,7 +81,7 @@ CraftKit 是 MiLab 面向编程智能体的专业工具目录、领域技能库�
 
 项目需求与验收标准 → Agent 与上下文发现 → 工具目录与配置方案选型 → 环境及依赖审计 → 经授权的安装与配置 → 工程、引擎及资产生产 → 测试、验证与构建 → 交付及证据 → 项目知识沉淀。验证失败则回到生产阶段修复并复验。
 
-该管线是供 Agent 执行的参考工作流，并非 CraftKit 内置的执行引擎。项目规范、版本控制、资产命名与预算、自动化测试、持续集成（CI）、平台软件开发工具包（SDK）及长期上下文索引贯穿各阶段。
+该管线是供 Agent 执行的参考工作流，并非 CraftKit 内置的执行引擎。项目治理归属 [Craftbase](https://github.com/MiLab-Bit/Craftbase)；版本控制、资产命名与预算、自动化测试、持续集成（CI）、平台 SDK 及上下文索引在此仅作为能力选型事项。
 
 ### 03. 工具模块
 
@@ -119,6 +119,17 @@ Unity 项目示例：
 > 读取 profiles/game-production.json 和 docs/game-production.md，逐项标记已验证、待验证、缺失及不适用的能力。保留现有项目规范，先报告成本、前提和最小验证方法，再决定是否实施。
 
 ## 06. Resources / 资源入口
+
+**Inventory maturity / 目录成熟度:** The generated catalog and skill manifest are maintained inventories, not universal installation guarantees. Product engineering, token efficiency and reliability research are separate candidate profiles; their entries are not added to the formal counts until deduplicated and reviewed.
+
+生成目录与技能清单属于维护中的正式目录，并非通用安装保证。产品工程、Token 效率及生产可靠性研究属于独立候选配置，去重及审核前不计入正式数量。
+
+| Profile / 配置 | Intended use / 用途 |
+|---|---|
+| Product & Engineering | Pi / DSH: product, cloud, language and business tooling / 产品、云、语言及业务工具 |
+| Game & 3D | Codex: engines, assets and game production / 引擎、资产及游戏生产 |
+| Shared foundation | All compatible clients: retrieval, security, efficiency, reliability / 检索、安全、效率、可靠性 |
+
 
 | Resource / 资源 | Link / 入口 |
 |---|---|
@@ -304,9 +315,9 @@ Operator-reported: 228 registered skills, zero broken links, 38 healthy checks, 
 
 ## Boundaries / 项目边界
 
-CraftKit supplies tools and skills. Craftbase (internal repository, not yet public) owns production contracts and client adaptation. LordsHarness (internal repository, not yet public) owns game production specialization. Third-party projects retain their own licenses. No third-party code is redistributed here.
+CraftKit owns tool and skill metadata, upstream pins, installation guidance and capability smoke checks. [Craftbase](https://github.com/MiLab-Bit/Craftbase) owns project contracts, state, permissions, acceptance evidence and client adaptation; it consumes pinned catalog references without copying the registry. LordsHarness (internal repository, not yet public) owns game production specialization. Third-party projects retain their own licenses. No third-party code is redistributed here.
 
-CraftKit 提供工具与技能目录；Craftbase（内部仓库，暂未公开）负责生产契约与客户端适配；LordsHarness（内部仓库，暂未公开）负责游戏生产专项能力。第三方项目保留原有许可证，本仓库不重新分发第三方代码。
+CraftKit 负责工具与技能元数据、上游版本、安装指南和能力冒烟检查；[Craftbase](https://github.com/MiLab-Bit/Craftbase) 负责项目契约、状态、权限、验收证据及客户端适配，引用固定版本目录而不复制注册表；LordsHarness（内部仓库，暂未公开）负责游戏生产专项能力。第三方项目保留原有许可证，本仓库不重新分发第三方代码。
 
 ## License / 许可证
 
