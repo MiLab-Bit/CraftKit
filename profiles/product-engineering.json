@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "guide": "docs/product-engineering-profile.md",
+  "catalog": "catalog.json",
+  "skill_manifest": "skills/manifest.json",
+  "status": "research-candidate",
+  "runtimes": [
+    "pi",
+    "dsh"
+  ],
+  "excluded": [
+    "game",
+    "3d-production",
+    "consumer-shopping"
+  ],
+  "selection": "CLI first; lazy MCP; skills on demand; no mandatory paid software subscription; verify cloud costs and licenses before use.",
+  "reuse": [
+    "context-mode",
+    "codebase-memory-mcp",
+    "ripgrep",
+    "ast-grep",
+    "difftastic",
+    "gitleaks",
+    "ruff",
+    "shellcheck",
+    "shfmt",
+    "editorconfig",
+    "osv-scanner",
+    "hurl",
+    "actionlint",
+    "hadolint"
+  ],
+  "candidate_groups": [
+    {
+      "area": "Developer cloud / 开发者云平台",
+      "upstreams": [
+        {
+          "name": "Agent Toolkit",
+          "url": "https://github.com/aliyun/alibabacloud-agent-toolkit",
+          "status": "candidate"
+        },
+        {
+          "name": "CLI",
+          "url": "https://github.com/aliyun/aliyun-cli",
+          "status": "candidate"
+        },
+        {
+          "name": "Ops MCP",
+          "url": "https://github.com/aliyun/alibaba-cloud-ops-mcp-server",
+          "status": "candidate"
+        },
+        {
+          "name": "Monitor MCP",
+          "url": "https://help.aliyun.com/en/cms/cloudmonitor-2-0/cloud-monitor-mcp",
+          "status": "candidate"
+        },
+        {
+          "name": "OSSUtil",
+          "url": "https://github.com/aliyun/ossutil",
+          "status": "candidate"
+        },
+        {
+          "name": "Serverless Devs",
+          "url": "https://github.com/Serverless-Devs/Serverless-Devs",
+          "status": "candidate"
+        },
+        {
+          "name": "Python SDK",
+          "url": "https://github.com/aliyun/alibabacloud-python-sdk",
+          "status": "candidate"
+        },
+        {
+          "name": "IaC",
+          "url": "https://github.com/aliyun/terraform-provider-alicloud",
+          "status": "candidate"
+        },
+        {
+          "name": "CLI",
+          "url": "https://github.com/TencentCloud/tencentcloud-cli",
+          "status": "candidate"
+        },
+        {
+          "name": "CloudBase Toolkit",
+          "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit",
+          "status": "candidate"
+        },
+        {
+          "name": "Skills",
+          "url": "https://github.com/TencentCloudBase/cloudbase-skills",
+          "status": "candidate"
+        },
+        {
+          "name": "CloudBase CLI",
+          "url": "https://github.com/TencentCloudBase/cloudbase-cli",
+          "status": "candidate"
+        },
+        {
+          "name": "COSCLI",
+          "url": "https://github.com/tencentyun/coscli",
+          "status": "candidate"
+        },
+        {
+          "name": "SDK",
+          "url": "https://github.com/TencentCloud/tencentcloud-sdk-python",
+          "status": "candidate"
+        },
+        {
+          "name": "IaC",
+          "url": "https://github.com/tencentcloudstack/terraform-provider-tencentcloud",
+          "status": "candidate"
+        },
+        {
+          "name": "KooCLI documentation",
+          "url": "https://support.huaweicloud.com/cli/",
+          "status": "candidate"
+        },
+        {
+          "name": "SDK",
+          "url": "https://github.com/huaweicloud/huaweicloud-sdk-python-v3",
+          "status": "candidate"
+        },
+        {
+          "name": "SDK",
+          "url": "https://github.com/volcengine/volcengine-python-sdk",
+          "status": "candidate"
+        },
+        {
+          "name": "IaC",
+          "url": "https://github.com/volcengine/terraform-provider-volcengine",
+          "status": "candidate"
+        },
+        {
+          "name": "SDK",
+          "url": "https://github.com/baidubce/bce-sdk-python",
+          "status": "candidate"
+        },
+        {
+          "name": "AWS CLI",
+          "url": "https://github.com/aws/aws-cli",
+          "status": "candidate"
+        },
+        {
+          "name": "Azure CLI",
+          "url": "https://github.com/Azure/azure-cli",
+          "status": "candidate"
+        },
+        {
+          "name": "gcloud",
+          "url": "https://cloud.google.com/sdk/docs",
+          "status": "candidate"
+        },
+        {
+          "name": "Wrangler",
+          "url": "https://github.com/cloudflare/workers-sdk",
+          "status": "candidate"
+        },
+        {
+          "name": "Cloudflare MCP",
+          "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+          "status": "candidate"
+        },
+        {
+          "name": "Vercel CLI",
+          "url": "https://github.com/vercel/vercel",
+          "status": "candidate"
+        },
+        {
+          "name": "Supabase CLI",
+          "url": "https://github.com/supabase/cli",
+          "status": "candidate"
+        },
+        {
+          "name": "Supabase MCP",
+          "url": "https://github.com/supabase-community/supabase-mcp",
+          "status": "candidate"
+        },
+        {
+          "name": "WeChat miniprogram-ci",
+          "url": "https://www.npmjs.com/package/miniprogram-ci",
+          "status": "candidate"
+        },
+        {
+          "name": "fastlane",
+          "url": "https://github.com/fastlane/fastlane",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "area": "Developer accounts and operations / 开发者账户与运维",
+      "upstreams": [
+        {
+          "name": "Agent Browser",
+          "url": "https://github.com/vercel-labs/agent-browser",
+          "status": "candidate"
+        },
+        {
+          "name": "Playwright MCP",
+          "url": "https://github.com/microsoft/playwright-mcp",
+          "status": "candidate"
+        },
+        {
+          "name": "MCPorter",
+          "url": "https://github.com/steipete/mcporter",
+          "status": "candidate"
+        },
+        {
+          "name": "Scrapling",
+          "url": "https://github.com/D4Vinci/Scrapling",
+          "status": "candidate"
+        },
+        {
+          "name": "SearXNG",
+          "url": "https://github.com/searxng/searxng",
+          "status": "candidate"
+        },
+        {
+          "name": "Crawl4AI",
+          "url": "https://github.com/unclecode/crawl4ai",
+          "status": "candidate"
+        },
+        {
+          "name": "GitHub CLI",
+          "url": "https://github.com/cli/cli",
+          "status": "candidate"
+        },
+        {
+          "name": "GitHub MCP",
+          "url": "https://github.com/github/github-mcp-server",
+          "status": "candidate"
+        },
+        {
+          "name": "GLab",
+          "url": "https://gitlab.com/gitlab-org/cli",
+          "status": "candidate"
+        },
+        {
+          "name": "Google Workspace MCP",
+          "url": "https://github.com/taylorwilsdon/google_workspace_mcp",
+          "status": "candidate"
+        },
+        {
+          "name": "Gog",
+          "url": "https://github.com/steipete/gogcli",
+          "status": "candidate"
+        },
+        {
+          "name": "Notion MCP",
+          "url": "https://github.com/makenotion/notion-mcp-server",
+          "status": "candidate"
+        },
+        {
+          "name": "Slack MCP",
+          "url": "https://github.com/korotovsky/slack-mcp-server",
+          "status": "candidate"
+        },
+        {
+          "name": "Feishu Open Platform",
+          "url": "https://open.feishu.cn/",
+          "status": "candidate"
+        },
+        {
+          "name": "DingTalk Open Platform",
+          "url": "https://open.dingtalk.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "Rclone",
+          "url": "https://github.com/rclone/rclone",
+          "status": "candidate"
+        },
+        {
+          "name": "Restic",
+          "url": "https://github.com/restic/restic",
+          "status": "candidate"
+        },
+        {
+          "name": "Uptime Kuma",
+          "url": "https://github.com/louislam/uptime-kuma",
+          "status": "candidate"
+        },
+        {
+          "name": "Beszel",
+          "url": "https://github.com/henrygd/beszel",
+          "status": "candidate"
+        },
+        {
+          "name": "Prometheus",
+          "url": "https://github.com/prometheus/prometheus",
+          "status": "candidate"
+        },
+        {
+          "name": "Grafana",
+          "url": "https://github.com/grafana/grafana",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenTofu",
+          "url": "https://github.com/opentofu/opentofu",
+          "status": "candidate"
+        },
+        {
+          "name": "Docker CLI",
+          "url": "https://github.com/docker/cli",
+          "status": "candidate"
+        },
+        {
+          "name": "kubectl",
+          "url": "https://kubernetes.io/docs/reference/kubectl/",
+          "status": "candidate"
+        },
+        {
+          "name": "Helm",
+          "url": "https://github.com/helm/helm",
+          "status": "candidate"
+        },
+        {
+          "name": "SOPS",
+          "url": "https://github.com/getsops/sops",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenBao",
+          "url": "https://github.com/openbao/openbao",
+          "status": "candidate"
+        },
+        {
+          "name": "OPA",
+          "url": "https://github.com/open-policy-agent/opa",
+          "status": "candidate"
+        },
+        {
+          "name": "Bubblewrap",
+          "url": "https://github.com/containers/bubblewrap",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "area": "Language execution / 语言执行规范",
+      "upstreams": [
+        {
+          "name": "Google Style Guides",
+          "url": "https://google.github.io/styleguide/",
+          "status": "candidate"
+        },
+        {
+          "name": "lang-guidelines",
+          "url": "https://github.com/youssef-tharwat/lang-guidelines",
+          "status": "candidate"
+        },
+        {
+          "name": "Agent Skills Standard",
+          "url": "https://github.com/HoangNguyen0403/agent-skills-standard",
+          "status": "candidate"
+        },
+        {
+          "name": "Trail of Bits Skills",
+          "url": "https://github.com/trailofbits/skills",
+          "status": "candidate"
+        },
+        {
+          "name": "Sentry Skills",
+          "url": "https://github.com/getsentry/skills",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "area": "Product operations / 产品工作",
+      "upstreams": [
+        {
+          "name": "PM Skills",
+          "url": "https://github.com/phuryn/pm-skills",
+          "status": "candidate"
+        },
+        {
+          "name": "Product Manager Skills",
+          "url": "https://github.com/deanpeters/Product-Manager-Skills",
+          "status": "candidate"
+        },
+        {
+          "name": "Marketing Skills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "status": "candidate"
+        },
+        {
+          "name": "GStack",
+          "url": "https://github.com/garrytan/gstack",
+          "status": "candidate"
+        },
+        {
+          "name": "Anthropic Skills",
+          "url": "https://github.com/anthropics/skills",
+          "status": "candidate"
+        },
+        {
+          "name": "Vercel Agent Skills",
+          "url": "https://github.com/vercel-labs/agent-skills",
+          "status": "candidate"
+        },
+        {
+          "name": "Penpot",
+          "url": "https://github.com/penpot/penpot",
+          "status": "candidate"
+        },
+        {
+          "name": "Excalidraw",
+          "url": "https://github.com/excalidraw/excalidraw",
+          "status": "candidate"
+        },
+        {
+          "name": "Mermaid CLI",
+          "url": "https://github.com/mermaid-js/mermaid-cli",
+          "status": "candidate"
+        },
+        {
+          "name": "Storybook",
+          "url": "https://github.com/storybookjs/storybook",
+          "status": "candidate"
+        },
+        {
+          "name": "axe-core",
+          "url": "https://github.com/dequelabs/axe-core",
+          "status": "candidate"
+        },
+        {
+          "name": "Lighthouse",
+          "url": "https://github.com/GoogleChrome/lighthouse",
+          "status": "candidate"
+        },
+        {
+          "name": "PostHog",
+          "url": "https://github.com/PostHog/posthog",
+          "status": "candidate"
+        },
+        {
+          "name": "Umami",
+          "url": "https://github.com/umami-software/umami",
+          "status": "candidate"
+        },
+        {
+          "name": "Metabase",
+          "url": "https://github.com/metabase/metabase",
+          "status": "candidate"
+        },
+        {
+          "name": "DuckDB",
+          "url": "https://github.com/duckdb/duckdb",
+          "status": "candidate"
+        },
+        {
+          "name": "Formbricks",
+          "url": "https://github.com/formbricks/formbricks",
+          "status": "candidate"
+        },
+        {
+          "name": "Plane",
+          "url": "https://github.com/makeplane/plane",
+          "status": "candidate"
+        },
+        {
+          "name": "Twenty",
+          "url": "https://github.com/twentyhq/twenty",
+          "status": "candidate"
+        },
+        {
+          "name": "Mautic",
+          "url": "https://github.com/mautic/mautic",
+          "status": "candidate"
+        },
+        {
+          "name": "Activepieces",
+          "url": "https://github.com/activepieces/activepieces",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "area": "Office / 办公交付",
+      "upstreams": [
+        {
+          "name": "MarkItDown",
+          "url": "https://github.com/microsoft/markitdown",
+          "status": "candidate"
+        },
+        {
+          "name": "Docling",
+          "url": "https://github.com/docling-project/docling",
+          "status": "candidate"
+        },
+        {
+          "name": "Pandoc",
+          "url": "https://github.com/jgm/pandoc",
+          "status": "candidate"
+        },
+        {
+          "name": "Typst",
+          "url": "https://github.com/typst/typst",
+          "status": "candidate"
+        },
+        {
+          "name": "LibreOffice",
+          "url": "https://www.libreoffice.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Polars",
+          "url": "https://github.com/pola-rs/polars",
+          "status": "candidate"
+        },
+        {
+          "name": "Quarto",
+          "url": "https://github.com/quarto-dev/quarto-cli",
+          "status": "candidate"
+        }
+      ]
+    }
+  ],
+  "acceptance": [
+    "upstream and license review",
+    "deduplicate catalog and skills",
+    "read-only account validation",
+    "sandbox deploy and rollback",
+    "language quality gates",
+    "product artifact validation"
+  ],
+  "permissions": {
+    "default": "read-only",
+    "production_write": "scoped approval",
+    "destructive": "explicit confirmation"
+  }
+}
