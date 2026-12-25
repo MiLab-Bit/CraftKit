@@ -16,7 +16,28 @@ def resolve(entries, ids):
     missing = sorted(set(ids) - index.keys())
     if missing:
         raise ValueError("unknown IDs: " + ", ".join(missing))
-    selected = list(dict.fromkeys(ids))
+    selected = []
+    active = set()
+    done = set()
+    def visit(key):
+        if key in active:
+            raise ValueError("dependency cycle: " + key)
+        if key in done:
+            return
+        if key not in index:
+            raise ValueError("unknown dependency: " + key)
+        active.add(key)
+        for dep in index[key].get("requires", []):
+            visit(dep)
+        active.remove(key)
+        done.add(key)
+        selected.append(key)
+    for key in ids:
+        visit(key)
+    for key in selected:
+        conflicts = set(index[key].get("conflicts", [])) & done
+        if conflicts:
+            raise ValueError("conflict: " + key + " / " + ", ".join(sorted(conflicts)))
     if {"context-mode", "rtk"} <= set(selected):
         raise ValueError("overlapping output hooks require explicit separate review")
     return [index[key] for key in selected]
