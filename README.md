@@ -2,48 +2,142 @@
 
 **Professional Craft. Any Agent.**
 
-Universal Agent Toolchain Catalog by MiLab.
+Universal Agent Toolchain Catalog by MiLab · AI 原生专业生产工具链
 
-面向 AI Agent 的专业工具下载清单与能力索引。独立于 Agent Runtime，不提供编排器、包管理器或常驻服务。
+[English](#english) · [简体中文](#简体中文) · [Full inventory / 完整清单](#04-tool-inventory--具体清单--v15-105-entries)
 
-## Start here
+## English
 
-- [Machine-readable catalog](catalog.json)
-- [Skill selection (230)](skills/inventory.md) · [JSON manifest](skills/manifest.json) · [CSV](skills/manifest.csv)
-- [Desktop MCP setup · Unreal Engine, Unity & Blender](docs/editor-mcp.md) · [Agent profile](profiles/editor-mcp.json)
-- [Game production checklist · 大型游戏生产管理清单](docs/game-production.md) · [Agent profile](profiles/game-production.json)
-- [Pi & Codex compatibility · 扩展、上下文、MCP 与多 Agent 验收](docs/pi-codex.md)
-- [Installation guide](docs/installation.md)
-- [Selection policy](docs/selection-policy.md)
-- [Advanced 3D Game & Graphics profile](docs/advanced-3d-graphics-profile.md) — research-derived tool candidates and capability checks; not installed inventory.
+### 01. Purpose
 
-Give this repository to your Agent and ask it to inspect the catalog, select a profile, verify upstream releases and existing dependencies, propose an installation plan, and validate approved changes. Never blindly install every entry.
+CraftKit equips coding agents with discoverable professional tools, domain skills and production references for software engineering, game development and digital content creation. It is a runtime-independent catalog, not an orchestrator, package manager or background service.
 
-## 桌面游戏开发
+The objective is to enable agents to select real production tools, operate within project constraints and deliver verifiable artifacts rather than rely on text generation alone. Prefer lightweight command-line and headless workflows; introduce desktop editors and platform dependencies only when the project requires them.
 
-可按项目安装 Unreal Engine、Unity、Blender 及其模型上下文协议（MCP）工具。只做资产时可单独选 Blender。开发游戏时选目标引擎，需要制作资产再加 Blender。原有无头服务器方案保留。
+### 02. Pipeline Architecture
 
-**可直接交给 Agent 的 Unity 项目示例**
+```mermaid
+flowchart TD
+    A[Project requirements and acceptance criteria] --> B[Agent and context discovery]
+    B --> C[Catalog and profile selection]
+    C --> D[Dependency and environment audit]
+    D --> E[Approved installation and configuration]
+    E --> F[Engineering / engine / asset production]
+    F --> G[Testing, validation and build]
+    G --> H[Delivery and evidence]
+    G -->|Failure| F
+    H --> I[Versioned project knowledge]
+    I --> B
+```
 
-> 读取 catalog.json 和 profiles/editor-mcp.json，按 docs/editor-mcp.md 为当前 Unity 项目接入 Unity 和 Blender。复用已有版本，先列出缺失项，检查项目路径与配置冲突。安装后分别验证工具发现、场景读取和 FBX 导入，记录未通过的步骤。
+This is a reference workflow for the consuming agent, not an execution engine implemented by CraftKit. Project governance spans every stage: version control, asset naming and budgets, automated tests, continuous integration (CI), platform software development kits (SDKs), and persistent context indexing.
 
-## 大型游戏生产管理清单
+### 03. Tool Modules
 
-[七项能力与选型依据](docs/game-production.md)覆盖项目规范、自动化测试与构建、版本控制、资产命名与预算、持续集成、平台 SDK 和长期上下文索引。v1.5 新增 44 个选型条目，含引擎内置能力、独立工具、平台服务与参考规范。原有 230 项技能保持不变。
+| Module | Responsibility | Representative tools |
+|---|---|---|
+| Agent | Runtime entry and compatibility | Codex; Pi compatibility guidance |
+| Context | Retrieval, indexing and output efficiency | Context Mode, RTK, Codebase Memory MCP, clangd |
+| Engineering | Search, editing, security, automation and diagnostics | ripgrep, ast-grep, difftastic, gitleaks, just, Hurl |
+| Skills | Reusable domain procedures | General engineering, frontend, game and Blender skills |
+| Game | Engine integration, gameplay, testing and packaging | Unreal Engine, Unity, Godot, three.js, Ren'Py |
+| Art | Asset creation, conversion and validation | Blender, FFmpeg, ImageMagick, Assimp, glTF Transform |
+| Reference | Production standards and architectural guidance | MADR, engine coding and asset naming standards |
 
-> 读取 catalog.json 和 profiles/game-production.json，按现有引擎、版本库和目标平台做差距分析。逐项列出已验证、待验证、缺失和不适用，给出依据、成本前提与最小验证办法。只输出清单，保留项目已有规范和工具。
+Model Context Protocol (MCP) connects compatible agents to editor capabilities. Choose Unreal or Unity for the target project, add Blender for asset work, or retain a headless workflow when sufficient.
 
-## Catalog v1.5 (105 entries)
+### 04. Tool Inventory
+
+The shared [complete inventory](#04-tool-inventory--具体清单--v15-105-entries) contains upstream links, observed versions and selection labels for 105 catalog entries. The skill inventory contains 230 selectable skills across nine pinned repositories. Observed versions are not a universal lockfile.
+
+### 05. Getting Started
+
+```bash
+git clone https://github.com/MiLab-Bit/CraftKit.git
+cd CraftKit
+```
+
+Give the repository to your agent. Read the machine-readable catalog and the relevant profile, audit the existing environment, verify upstream requirements, propose a minimal installation plan, obtain approval, then validate the selected capabilities. Do not install the entire catalog indiscriminately.
+
+Example agent prompt:
+
+> Read catalog.json, profiles/editor-mcp.json and docs/editor-mcp.md. For the current Unity project, select Unity and Blender integrations. Reuse existing versions, identify missing dependencies and configuration conflicts, and validate tool discovery, scene reading and FBX import after approved changes. Report failures and evidence.
+
+For a large game project, read profiles/game-production.json and docs/game-production.md. Classify each capability as verified, pending verification, missing or not applicable. Preserve existing project standards and report costs, prerequisites and minimal validation steps before changing anything.
+
+## 简体中文
+
+### 01. 项目目的
+
+CraftKit 是 MiLab 面向编程智能体的专业工具目录、领域技能库与生产规范索引，服务于软件工程、游戏研发和数字内容生产。独立于 Agent Runtime（智能体运行时），不提供编排器、包管理器或常驻服务。
+
+目标是让 Agent 调用真实生产工具，在项目约束下交付可验证的成果，而非仅依赖文本生成。优先使用轻量、命令行和无头工具；桌面编辑器及平台依赖按项目需要引入。
+
+### 02. 管线设计
+
+项目需求与验收标准 → Agent 与上下文发现 → 工具目录与配置方案选型 → 环境及依赖审计 → 经授权的安装与配置 → 工程、引擎及资产生产 → 测试、验证与构建 → 交付及证据 → 项目知识沉淀。验证失败则回到生产阶段修复并复验。
+
+该管线是供 Agent 执行的参考工作流，并非 CraftKit 内置的执行引擎。项目规范、版本控制、资产命名与预算、自动化测试、持续集成（CI）、平台软件开发工具包（SDK）及长期上下文索引贯穿各阶段。
+
+### 03. 工具模块
+
+| 模块 | 职责 | 代表工具 |
+|---|---|---|
+| Agent | 运行时入口与兼容性 | Codex、Pi 兼容性指南 |
+| Context | 上下文检索、索引与输出效率 | Context Mode、RTK、Codebase Memory MCP、clangd |
+| Engineering | 搜索、编辑、安全、自动化及诊断 | ripgrep、ast-grep、difftastic、gitleaks、just、Hurl |
+| Skills | 可复用的领域工作流程 | 通用工程、前端、游戏及 Blender 技能 |
+| Game | 引擎接入、玩法、测试与打包 | Unreal Engine、Unity、Godot、three.js、Ren'Py |
+| Art | 资产制作、转换与验证 | Blender、FFmpeg、ImageMagick、Assimp、glTF Transform |
+| Reference | 生产标准与架构参考 | MADR、引擎编码规范及资产命名规范 |
+
+通过模型上下文协议（MCP）连接兼容的 Agent 与编辑器能力。按项目选择 Unreal 或 Unity，需要资产制作时加入 Blender；能够满足需求时保留无头方案。
+
+### 04. 具体清单
+
+下方[完整工具清单](#04-tool-inventory--具体清单--v15-105-entries)保留 105 项目录条目的上游链接、记录版本和选型标签。技能目录包含来自九个固定版本仓库的 230 项可选技能。记录版本不代表通用依赖锁定文件。
+
+### 05. 使用方式
+
+```bash
+git clone https://github.com/MiLab-Bit/CraftKit.git
+cd CraftKit
+```
+
+将仓库交给 Agent，读取机器可读目录和对应配置方案，审计现有环境，核查上游依赖，提出最小安装计划，经授权后执行并验证。不要无差别安装全部工具。
+
+Unity 项目示例：
+
+> 读取 catalog.json、profiles/editor-mcp.json 和 docs/editor-mcp.md，为当前 Unity 项目选择 Unity 与 Blender 接入方案。复用已有版本，检查缺失依赖和配置冲突，经授权安装后验证工具发现、场景读取和 FBX 导入，报告失败项与证据。
+
+大型游戏项目示例：
+
+> 读取 profiles/game-production.json 和 docs/game-production.md，逐项标记已验证、待验证、缺失及不适用的能力。保留现有项目规范，先报告成本、前提和最小验证方法，再决定是否实施。
+
+## Resources / 资源入口
+
+| Resource / 资源 | Link / 入口 |
+|---|---|
+| Machine-readable catalog / 机器可读目录 | [catalog.json](catalog.json) |
+| Skills / 技能清单 | [Inventory](skills/inventory.md) · [JSON](skills/manifest.json) · [CSV](skills/manifest.csv) |
+| Desktop editor MCP / 桌面编辑器接入 | [Guide](docs/editor-mcp.md) · [Profile](profiles/editor-mcp.json) |
+| Game production / 大型游戏生产管理 | [Guide](docs/game-production.md) · [Profile](profiles/game-production.json) |
+| Pi & Codex compatibility / 兼容性 | [Guide](docs/pi-codex.md) |
+| Installation / 安装 | [Guide](docs/installation.md) |
+| Selection / 选型策略 | [Policy](docs/selection-policy.md) |
+| Advanced 3D graphics / 高级三维图形 | [Research profile](docs/advanced-3d-graphics-profile.md) — candidates, not installed inventory / 研究候选，非安装清单 |
+
+## 04. Tool Inventory / 具体清单 — v1.5 (105 entries)
 
 ### agent
 
-| Tool | Observed version | Selection |
+| Tool | Observed version / 记录版本 | Selection / 选型 |
 |---|---|---|
 | [codex](https://github.com/openai/codex) | 0.178.0 | optional |
 
 ### context
 
-| Tool | Observed version | Selection |
+| Tool | Observed version / 记录版本 | Selection / 选型 |
 |---|---|---|
 | [context-mode](https://github.com/mksglu/context-mode) | 2.2.20 | recommended |
 | [rtk](https://github.com/rtk-ai/rtk) | 1.3.0 | standby |
@@ -54,7 +148,7 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 
 ### engineering
 
-| Tool | Observed version | Selection |
+| Tool | Observed version / 记录版本 | Selection / 选型 |
 |---|---|---|
 | [ripgrep](https://github.com/BurntSushi/ripgrep) | 14.1.0 | recommended |
 | [fd](https://github.com/sharkdp/fd) | 9.0.0 | recommended |
@@ -89,14 +183,14 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 
 ### skills
 
-| Tool | Observed version | Selection |
+| Tool | Observed version / 记录版本 | Selection / 选型 |
 |---|---|---|
 | [mattpocock-skills](https://github.com/mattpocock/skills) | Unpinned | recommended |
 | [frontend-design](https://github.com/anthropics/skills) | Unpinned | recommended |
 
 ### game
 
-| Tool | Observed version | Selection |
+| Tool | Observed version / 记录版本 | Selection / 选型 |
 |---|---|---|
 | [gamedev-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Unpinned | optional |
 | [godogen](https://github.com/htdt/godogen) | 07eaa1d | optional |
@@ -142,7 +236,7 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 
 ### art
 
-| Tool | Observed version | Selection |
+| Tool | Observed version / 记录版本 | Selection / 选型 |
 |---|---|---|
 | [blender-skills](https://github.com/arjun988/blender-skills) | Unpinned | optional |
 | [blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills) | Unpinned | optional |
@@ -165,7 +259,7 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 
 ### reference
 
-| Tool | Observed version | Selection |
+| Tool | Observed version / 记录版本 | Selection / 选型 |
 |---|---|---|
 | [dreamuv](https://github.com/leukbaars/DreamUV) | Unpinned | reference |
 | [codex-gamedev-harness](https://github.com/ddalkakgames/codex-gamedev-harness) | Unpinned | reference |
@@ -175,10 +269,15 @@ Give this repository to your Agent and ask it to inspect the catalog, select a p
 | [console-access](https://dev.epicgames.com/documentation/unreal-engine/xbox-development-in-unreal-engine) | Unpinned | reference |
 | [git-log](https://git-scm.com/docs/git-log) | Unpinned | reference |
 
-## Baseline
+
+## Baseline / 验证基线
 
 Operator-reported: 228 registered skills, zero broken links, 38 healthy checks, zero genuine failures. These are historical installation observations, not a promise of compatibility or a reproducible lockfile. Catalog v1.5 lists 230 selectable skills across nine pinned repositories. The two additional Blender export skills are optional. The historical registration count remains 228. The published Ren'Py skill is separate from its SDK. Other upstream paths and dependencies remain subject to verification. Model provider configuration is separate.
 
-## Boundaries
+历史操作者报告：228 项已注册技能、零失效链接、38 项健康检查、零实际失败。上述为历史观察，不代表当前环境或所有平台均已验证。v1.5 包含 230 项可选技能，其中新增两项 Blender 导出技能为可选项；Ren'Py 技能与 SDK 独立。模型供应商配置另行管理。
+
+## Boundaries / 项目边界
 
 CraftKit supplies tools and skills. [Craftbase](https://github.com/MiLab-Bit/Craftbase) owns production contracts and client adaptation. [LordsHarness](https://github.com/MiLab-Bit/LordsHarness) owns game production specialization. Third-party projects retain their own licenses. No third-party code is redistributed here.
+
+CraftKit 提供工具与技能目录；[Craftbase](https://github.com/MiLab-Bit/Craftbase) 负责生产契约与客户端适配；[LordsHarness](https://github.com/MiLab-Bit/LordsHarness) 负责游戏生产专项能力。第三方项目保留原有许可证，本仓库不重新分发第三方代码。
