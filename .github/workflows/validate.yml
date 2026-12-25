@@ -25,8 +25,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run the checker's own test suite
-        run: python3 -m unittest discover -s tests -v
+      - name: Run the checker's own test suite with coverage
+        run: |
+          python3 -m pip install --quiet coverage
+          python3 -m coverage run --source=scripts -m unittest discover -s tests -v
+          python3 -m coverage report --fail-under=75
 
   consistency:
     name: consistency (offline)

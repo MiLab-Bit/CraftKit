@@ -10,6 +10,8 @@ supposed to report. The gate in CI is only trustworthy if these pass.
 
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import os
 import subprocess
@@ -17,6 +19,8 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
+from unittest import mock
 
 REPO = Path(__file__).resolve().parent.parent
 SCRIPT = REPO / "scripts" / "craftkit.py"
@@ -27,6 +31,7 @@ import craftkit  # noqa: E402  (import after sys.path tweak)
 ENTRY = {
     "id": "sample-tool",
     "category": "engineering",
+    "zh": "示例工具",
     "observed_version": "1.2.3",
     "upstream": "https://example.com/sample-tool",
     "method": "release",
@@ -113,7 +118,29 @@ class FixtureCase(unittest.TestCase):
     def read(self, relative: str) -> str:
         return (self.root / relative).read_text(encoding="utf-8")
 
-    def run_cli(self, command: str) -> subprocess.CompletedProcess:
+    def bind_paths(self) -> None:
+        """Point the checker at the fixture. In-process, so coverage sees it."""
+        craftkit.ROOT = self.root
+        craftkit.README = self.root / "README.md"
+        craftkit.CATALOG = self.root / "catalog.json"
+        craftkit.MANIFEST = self.root / "skills" / "manifest.json"
+        craftkit.INVENTORY = self.root / "skills" / "inventory.md"
+        craftkit.ALLOWLIST = self.root / "scripts" / "link-allowlist.json"
+        craftkit.PIN_SOURCES = self.root / "scripts" / "pin-sources.json"
+
+    def run_cli(self, command: str):
+        self.bind_paths()
+        buffer = io.StringIO()
+        argv = sys.argv
+        sys.argv = ["craftkit.py", command]
+        try:
+            with contextlib.redirect_stdout(buffer):
+                code = craftkit.main()
+        finally:
+            sys.argv = argv
+        return SimpleNamespace(returncode=code, stdout=buffer.getvalue(), stderr="")
+
+    def run_cli_subprocess(self, command: str) -> subprocess.CompletedProcess:
         env = dict(os.environ, CRAFTKIT_ROOT=str(self.root))
         env.pop("GITHUB_TOKEN", None)
         env.pop("GH_TOKEN", None)
@@ -146,9 +173,14 @@ class CleanFixture(FixtureCase):
         self.assertEqual(before_readme, self.read("README.md"))
         self.assertEqual(before_inventory, self.read("skills/inventory.md"))
 
+    def test_cli_entrypoint_runs_out_of_process(self):
+        result = self.run_cli_subprocess("check")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr + result.stderr)
+        self.assertIn("check: ok", result.stdout)
+
     def test_build_fills_markers(self):
         readme = self.read("README.md")
-        self.assertIn("| [sample-tool](https://example.com/sample-tool) | 1.2.3 | recommended |", readme)
+        self.assertIn("| [sample-tool](https://example.com/sample-tool) | 示例工具 | 1.2.3 | recommended |", readme)
         inventory = self.read("skills/inventory.md")
         self.assertIn("| sample-skill | `skills/sample-skill` |", inventory)
 
@@ -246,6 +278,86 @@ class ManifestRules(FixtureCase):
         data["skills"][0]["commit"] = "abc123"
         self.write("skills/manifest.json", json.dumps(data, ensure_ascii=False, indent=2))
         self.assert_check_fails("not a 40-character sha")
+
+
+class LinkHealth(FixtureCase):
+    """The link job must fail on real breakage and tolerate declared blocks."""
+
+    def setUp(self):
+        super().setUp()
+        self.bind_paths()
+        (self.root / "scripts").mkdir(exist_ok=True)
+
+    def write_allowlist(self, pattern, reason="test"):
+        self.write("scripts/link-allowlist.json", json.dumps(
+            {"allow": [{"pattern": pattern, "reason": reason}]}))
+
+    def test_broken_link_fails_the_job(self):
+        self.write_allowlist("^$")
+        with mock.patch.object(craftkit, "probe", side_effect=lambda u: (u, 404)), \
+                contextlib.redirect_stdout(io.StringIO()) as out:
+            code = craftkit.cmd_links(fail_on_new=True)
+        self.assertEqual(code, 1)
+        self.assertIn("BROKEN 404", out.getvalue())
+
+    def test_allowlisted_block_is_reported_but_tolerated(self):
+        self.write_allowlist(r"^https://example\.com/")
+        with mock.patch.object(craftkit, "probe", side_effect=lambda u: (u, 403)), \
+                contextlib.redirect_stdout(io.StringIO()) as out:
+            code = craftkit.cmd_links(fail_on_new=True)
+        self.assertEqual(code, 0)
+        self.assertIn("ALLOW 403", out.getvalue())
+
+
+class PinResolution(FixtureCase):
+
+    def test_github_tags_use_version_order_not_tag_order(self):
+        tags = [{"name": "llvmorg-24-init"}, {"name": "llvmorg-23.1.10"},
+                {"name": "llvmorg-23.1.8"}]
+        with mock.patch.object(craftkit, "probe_json", return_value=tags):
+            resolved = craftkit.latest_github_tags("llvm/llvm-project", None,
+                                                   r"llvmorg-(\d+\.\d+\.\d+)$")
+        self.assertEqual(resolved, ("23.1.10", "github-tags"))
+
+    def test_unity_package_resolver(self):
+        with mock.patch.object(craftkit, "probe_json",
+                               return_value={"dist-tags": {"latest": "1.4.6"}}):
+            self.assertEqual(craftkit.latest_unity_package("com.unity.test-framework"),
+                             ("1.4.6", "unity-package"))
+
+    def test_release_pattern_extracts_version(self):
+        with mock.patch.object(craftkit, "probe_json",
+                               return_value={"tag_name": "8.6.2.26112614"}):
+            self.assertEqual(craftkit.latest_github_release("renpy/renpy", None,
+                                                            r"^(\d+\.\d+\.\d+)"),
+                             ("8.6.2", "github-release"))
+
+    def test_write_only_touches_package_manager_and_release_values(self):
+        self.set_catalog(lambda d: d["entries"][0].update(
+            {"method": "npm", "observed_version": "1.0.0"}))
+        self.run_cli("build")
+        answers = {
+            "sample-tool": ("2.0.0", "npm"),
+        }
+        with mock.patch.object(craftkit, "resolve_latest",
+                               side_effect=lambda e, t, r=None: answers.get(
+                                   e["id"], (None, "manual"))), \
+                contextlib.redirect_stdout(io.StringIO()) as out:
+            code = craftkit.cmd_pins(write=True, strict=False)
+        self.assertEqual(code, 0)
+        self.assertIn("updated 1 pin", out.getvalue())
+        data = json.loads(self.read("catalog.json"))
+        self.assertEqual(data["entries"][0]["observed_version"], "2.0.0")
+
+    def test_manual_source_is_never_written(self):
+        spec = {"sources": {"sample-tool": {"kind": "manual", "reason": "no endpoint"}}}
+        self.write("scripts/pin-sources.json", json.dumps(spec))
+        with mock.patch.object(craftkit, "resolve_latest",
+                               return_value=(None, "manual")), \
+                contextlib.redirect_stdout(io.StringIO()):
+            craftkit.cmd_pins(write=True, strict=False)
+        data = json.loads(self.read("catalog.json"))
+        self.assertEqual(data["entries"][0]["observed_version"], "1.2.3")
 
 
 class VersionNormalisation(unittest.TestCase):

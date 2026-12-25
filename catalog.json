@@ -8,6 +8,7 @@
     {
       "id": "codex",
       "category": "agent",
+      "zh": "编码智能体",
       "observed_version": "0.180.0",
       "upstream": "https://github.com/openai/codex",
       "method": "npm",
@@ -18,6 +19,7 @@
     {
       "id": "context-mode",
       "category": "context",
+      "zh": "上下文压缩",
       "observed_version": "2.2.24",
       "upstream": "https://github.com/mksglu/context-mode",
       "method": "native-plugin",
@@ -28,6 +30,7 @@
     {
       "id": "rtk",
       "category": "context",
+      "zh": "输出压缩器",
       "observed_version": "1.4.0",
       "upstream": "https://github.com/rtk-ai/rtk",
       "method": "release",
@@ -38,6 +41,7 @@
     {
       "id": "codebase-memory-mcp",
       "category": "context",
+      "zh": "代码库记忆",
       "observed_version": "0.13.0",
       "upstream": "https://github.com/DeusData/codebase-memory-mcp",
       "method": "release",
@@ -48,6 +52,7 @@
     {
       "id": "ccusage",
       "category": "context",
+      "zh": "用量统计",
       "observed_version": "20.1.4",
       "upstream": "https://github.com/ryoppippi/ccusage",
       "method": "npm",
@@ -58,6 +63,7 @@
     {
       "id": "ripgrep",
       "category": "engineering",
+      "zh": "文本搜索",
       "observed_version": "14.1.0",
       "upstream": "https://github.com/BurntSushi/ripgrep",
       "method": "apt",
@@ -68,6 +74,7 @@
     {
       "id": "fd",
       "category": "engineering",
+      "zh": "文件查找",
       "observed_version": "9.0.0",
       "upstream": "https://github.com/sharkdp/fd",
       "method": "apt",
@@ -78,6 +85,7 @@
     {
       "id": "universal-ctags",
       "category": "engineering",
+      "zh": "标签索引",
       "observed_version": "5.9.0",
       "upstream": "https://github.com/universal-ctags/ctags",
       "method": "apt",
@@ -88,6 +96,7 @@
     {
       "id": "aria2",
       "category": "engineering",
+      "zh": "多线程下载",
       "observed_version": "1.37.0",
       "upstream": "https://github.com/aria2/aria2",
       "method": "apt",
@@ -98,6 +107,7 @@
     {
       "id": "ast-grep",
       "category": "engineering",
+      "zh": "结构化搜索",
       "observed_version": "0.51.4",
       "upstream": "https://github.com/ast-grep/ast-grep",
       "method": "release",
@@ -108,6 +118,7 @@
     {
       "id": "difftastic",
       "category": "engineering",
+      "zh": "语法差异",
       "observed_version": "0.72.0",
       "upstream": "https://github.com/Wilfred/difftastic",
       "method": "release",
@@ -118,6 +129,7 @@
     {
       "id": "gitleaks",
       "category": "engineering",
+      "zh": "密钥扫描",
       "observed_version": "8.30.1",
       "upstream": "https://github.com/gitleaks/gitleaks",
       "method": "release",
@@ -128,6 +140,7 @@
     {
       "id": "uv",
       "category": "engineering",
+      "zh": "Python 包管理",
       "observed_version": "0.14.0",
       "upstream": "https://github.com/astral-sh/uv",
       "method": "release",
@@ -138,6 +151,7 @@
     {
       "id": "jq",
       "category": "engineering",
+      "zh": "JSON 处理",
       "observed_version": null,
       "upstream": "https://github.com/jqlang/jq",
       "method": "apt",
@@ -148,6 +162,7 @@
     {
       "id": "ruff",
       "category": "engineering",
+      "zh": "Python 检查",
       "observed_version": "0.17.8",
       "upstream": "https://github.com/astral-sh/ruff",
       "method": "release",
@@ -158,6 +173,7 @@
     {
       "id": "shellcheck",
       "category": "engineering",
+      "zh": "Shell 检查",
       "observed_version": "0.9.0",
       "upstream": "https://github.com/koalaman/shellcheck",
       "method": "apt",
@@ -168,6 +184,7 @@
     {
       "id": "shfmt",
       "category": "engineering",
+      "zh": "Shell 格式化",
       "observed_version": "3.8.0",
       "upstream": "https://github.com/mvdan/sh",
       "method": "apt",
@@ -178,6 +195,7 @@
     {
       "id": "just",
       "category": "engineering",
+      "zh": "任务运行",
       "observed_version": "1.21.0",
       "upstream": "https://github.com/casey/just",
       "method": "apt",
@@ -188,6 +206,7 @@
     {
       "id": "lnav",
       "category": "engineering",
+      "zh": "日志查看",
       "observed_version": "0.11.2",
       "upstream": "https://github.com/tstack/lnav",
       "method": "apt",
@@ -198,6 +217,7 @@
     {
       "id": "actionlint",
       "category": "engineering",
+      "zh": "Actions 检查",
       "observed_version": "1.7.12",
       "upstream": "https://github.com/rhysd/actionlint",
       "method": "release",
@@ -208,6 +228,7 @@
     {
       "id": "hadolint",
       "category": "engineering",
+      "zh": "镜像检查",
       "observed_version": "2.17.0",
       "upstream": "https://github.com/hadolint/hadolint",
       "method": "release",
@@ -218,6 +239,7 @@
     {
       "id": "hurl",
       "category": "engineering",
+      "zh": "HTTP 测试",
       "observed_version": "8.1.0",
       "upstream": "https://github.com/Orange-OpenSource/hurl",
       "method": "release",
@@ -228,6 +250,7 @@
     {
       "id": "oha",
       "category": "engineering",
+      "zh": "压力测试",
       "observed_version": "1.17.0",
       "upstream": "https://github.com/hatoo/oha",
       "method": "release",
@@ -238,6 +261,7 @@
     {
       "id": "osv-scanner",
       "category": "engineering",
+      "zh": "漏洞扫描",
       "observed_version": "2.8.1",
       "upstream": "https://github.com/google/osv-scanner",
       "method": "release",
@@ -248,6 +272,7 @@
     {
       "id": "mattpocock-skills",
       "category": "skills",
+      "zh": "工程技能集",
       "observed_version": null,
       "upstream": "https://github.com/mattpocock/skills",
       "method": "git",
@@ -260,6 +285,7 @@
     {
       "id": "frontend-design",
       "category": "skills",
+      "zh": "前端设计",
       "observed_version": null,
       "upstream": "https://github.com/anthropics/skills",
       "method": "git",
@@ -272,6 +298,7 @@
     {
       "id": "gamedev-skills",
       "category": "game",
+      "zh": "游戏开发技能",
       "observed_version": null,
       "upstream": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "method": "git",
@@ -284,6 +311,7 @@
     {
       "id": "godogen",
       "category": "game",
+      "zh": "关卡生成",
       "observed_version": "07eaa1d",
       "upstream": "https://github.com/htdt/godogen",
       "method": "git",
@@ -296,6 +324,7 @@
     {
       "id": "gameSkills",
       "category": "game",
+      "zh": "游戏技能集",
       "observed_version": null,
       "upstream": "https://github.com/lpf513/gameSkills",
       "method": "git",
@@ -308,6 +337,7 @@
     {
       "id": "unreal-engine",
       "category": "game",
+      "zh": "虚幻引擎",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/install-unreal-engine",
       "method": "launcher",
@@ -318,6 +348,7 @@
     {
       "id": "unreal-mcp",
       "category": "game",
+      "zh": "虚幻 MCP",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor",
       "method": "editor-plugin",
@@ -328,6 +359,7 @@
     {
       "id": "unity-editor",
       "category": "game",
+      "zh": "Unity 编辑器",
       "observed_version": null,
       "upstream": "https://unity.com/download",
       "method": "launcher",
@@ -338,6 +370,7 @@
     {
       "id": "unity-cli",
       "category": "game",
+      "zh": "Unity 命令行",
       "observed_version": null,
       "upstream": "https://docs.unity.com/en-us/unity-cli/use-unity-cli",
       "method": "release",
@@ -348,6 +381,7 @@
     {
       "id": "unity-pipeline",
       "category": "game",
+      "zh": "Unity 管线包",
       "observed_version": null,
       "upstream": "https://docs.unity.com/en-us/unity-cli/unity-pipeline/unity-pipeline-package",
       "method": "project-package",
@@ -358,6 +392,7 @@
     {
       "id": "unity-mcp",
       "category": "game",
+      "zh": "Unity MCP",
       "observed_version": null,
       "upstream": "https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli",
       "method": "cli-subcommand",
@@ -368,6 +403,7 @@
     {
       "id": "blender-skills",
       "category": "art",
+      "zh": "Blender 技能集",
       "observed_version": null,
       "upstream": "https://github.com/arjun988/blender-skills",
       "method": "git",
@@ -380,6 +416,7 @@
     {
       "id": "blender-game-skills",
       "category": "art",
+      "zh": "Blender 游戏技能",
       "observed_version": null,
       "upstream": "https://github.com/majidmanzarpour/blender-game-skills",
       "method": "git",
@@ -392,6 +429,7 @@
     {
       "id": "blender",
       "category": "art",
+      "zh": "Blender 建模",
       "observed_version": "4.5.16",
       "upstream": "https://www.blender.org/download/",
       "method": "release",
@@ -402,6 +440,7 @@
     {
       "id": "mcp-for-blender",
       "category": "art",
+      "zh": "Blender MCP",
       "observed_version": "2.7.0",
       "upstream": "https://github.com/ahujasid/mcp-for-blender",
       "method": "uvx",
@@ -413,6 +452,7 @@
     {
       "id": "godot",
       "category": "game",
+      "zh": "Godot 引擎",
       "observed_version": "4.8-stable",
       "upstream": "https://github.com/godotengine/godot",
       "method": "release",
@@ -423,6 +463,7 @@
     {
       "id": "three",
       "category": "game",
+      "zh": "three.js 渲染",
       "observed_version": "0.188.0",
       "upstream": "https://github.com/mrdoob/three.js",
       "method": "npm",
@@ -433,6 +474,7 @@
     {
       "id": "rapier",
       "category": "game",
+      "zh": "Rapier 物理",
       "observed_version": "0.21.0",
       "upstream": "https://github.com/dimforge/rapier.js",
       "method": "npm",
@@ -443,6 +485,7 @@
     {
       "id": "renpy",
       "category": "game",
+      "zh": "Ren'Py 引擎",
       "observed_version": "8.6.2",
       "upstream": "https://www.renpy.org/",
       "method": "release",
@@ -453,6 +496,7 @@
     {
       "id": "ffmpeg",
       "category": "art",
+      "zh": "音视频转码",
       "observed_version": "6.1.1",
       "upstream": "https://github.com/FFmpeg/FFmpeg",
       "method": "apt",
@@ -463,6 +507,7 @@
     {
       "id": "imagemagick",
       "category": "art",
+      "zh": "图像处理",
       "observed_version": "6.9.12",
       "upstream": "https://github.com/ImageMagick/ImageMagick",
       "method": "apt",
@@ -473,6 +518,7 @@
     {
       "id": "sox",
       "category": "art",
+      "zh": "音频处理",
       "observed_version": "14.4.2",
       "upstream": "https://github.com/chirlu/sox",
       "method": "apt",
@@ -483,6 +529,7 @@
     {
       "id": "assimp",
       "category": "art",
+      "zh": "模型导入",
       "observed_version": "5.3.1",
       "upstream": "https://github.com/assimp/assimp",
       "method": "apt",
@@ -493,6 +540,7 @@
     {
       "id": "gltf-transform",
       "category": "art",
+      "zh": "glTF 处理",
       "observed_version": "4.5.1",
       "upstream": "https://github.com/donmccurdy/glTF-Transform",
       "method": "npm",
@@ -503,6 +551,7 @@
     {
       "id": "dreamuv",
       "category": "reference",
+      "zh": "UV 展开",
       "observed_version": null,
       "upstream": "https://github.com/leukbaars/DreamUV",
       "method": "git",
@@ -513,6 +562,7 @@
     {
       "id": "codex-gamedev-harness",
       "category": "reference",
+      "zh": "游戏开发脚手架",
       "observed_version": null,
       "upstream": "https://github.com/ddalkakgames/codex-gamedev-harness",
       "method": "git",
@@ -523,6 +573,7 @@
     {
       "id": "renpy-skill",
       "category": "game",
+      "zh": "Ren'Py 技能",
       "observed_version": null,
       "method": "git",
       "package_or_selection": "SKILL.md at repository root",
@@ -535,6 +586,7 @@
     {
       "id": "inkscape",
       "category": "art",
+      "zh": "矢量绘图",
       "observed_version": "1.2.2",
       "upstream": "https://github.com/inkscape/inkscape",
       "method": "apt",
@@ -546,6 +598,7 @@
     {
       "id": "terrain3d",
       "category": "game",
+      "zh": "地形插件",
       "observed_version": null,
       "upstream": "https://github.com/TokisanGames/Terrain3D",
       "method": "git",
@@ -557,6 +610,7 @@
     {
       "id": "effekseer",
       "category": "art",
+      "zh": "粒子特效",
       "observed_version": null,
       "upstream": "https://github.com/effekseer/Effekseer",
       "method": "git",
@@ -568,6 +622,7 @@
     {
       "id": "material-maker",
       "category": "art",
+      "zh": "材质生成",
       "observed_version": null,
       "upstream": "https://github.com/RodZill4/material-maker",
       "method": "git",
@@ -579,6 +634,7 @@
     {
       "id": "krita",
       "category": "art",
+      "zh": "数字绘画",
       "observed_version": null,
       "upstream": "https://github.com/KDE/krita",
       "method": "apt",
@@ -590,6 +646,7 @@
     {
       "id": "libresprite",
       "category": "art",
+      "zh": "像素画",
       "observed_version": "1.3",
       "upstream": "https://github.com/LibreSprite/LibreSprite",
       "method": "release",
@@ -601,6 +658,7 @@
     {
       "id": "gltf-validator",
       "category": "art",
+      "zh": "glTF 校验",
       "observed_version": "2.0.0-dev.3.10",
       "upstream": "https://github.com/KhronosGroup/glTF-Validator",
       "method": "npm",
@@ -611,6 +669,7 @@
     {
       "id": "ozz-animation",
       "category": "game",
+      "zh": "骨骼动画",
       "observed_version": "Unpinned",
       "upstream": "https://github.com/guillaumeblanc/ozz-animation",
       "method": "source",
@@ -621,6 +680,7 @@
     {
       "id": "three-quarks",
       "category": "game",
+      "zh": "粒子系统",
       "observed_version": "0.18.0",
       "upstream": "https://github.com/Alchemist0823/three.quarks",
       "method": "npm",
@@ -631,6 +691,7 @@
     {
       "id": "polyhaven-api",
       "category": "art",
+      "zh": "素材库接口",
       "observed_version": "Unpinned",
       "upstream": "https://github.com/Poly-Haven/Public-API",
       "method": "remote-api",
@@ -641,6 +702,7 @@
     {
       "id": "github-projects",
       "category": "engineering",
+      "zh": "项目看板",
       "observed_version": null,
       "upstream": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects",
       "method": "hosted-feature",
@@ -651,6 +713,7 @@
     {
       "id": "editorconfig",
       "category": "engineering",
+      "zh": "编辑器配置",
       "observed_version": null,
       "upstream": "https://editorconfig.org/",
       "method": "project-config",
@@ -661,6 +724,7 @@
     {
       "id": "madr",
       "category": "reference",
+      "zh": "架构决策记录",
       "observed_version": null,
       "upstream": "https://github.com/adr/madr",
       "method": "reference",
@@ -671,6 +735,7 @@
     {
       "id": "unreal-coding-standard",
       "category": "reference",
+      "zh": "虚幻编码规范",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine",
       "method": "reference",
@@ -681,6 +746,7 @@
     {
       "id": "kitsu",
       "category": "art",
+      "zh": "美术审片",
       "observed_version": null,
       "upstream": "https://kitsu.cg-wire.com/",
       "method": "optional-service",
@@ -691,6 +757,7 @@
     {
       "id": "unreal-ubt",
       "category": "game",
+      "zh": "虚幻构建工具",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-build-tool-in-unreal-engine",
       "method": "engine-builtin",
@@ -701,6 +768,7 @@
     {
       "id": "unreal-automation",
       "category": "game",
+      "zh": "虚幻自动化测试",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/run-automation-tests-in-unreal-engine",
       "method": "engine-builtin",
@@ -711,6 +779,7 @@
     {
       "id": "unreal-functional-testing",
       "category": "game",
+      "zh": "虚幻功能测试",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine",
       "method": "engine-builtin",
@@ -721,6 +790,7 @@
     {
       "id": "unreal-uat",
       "category": "game",
+      "zh": "虚幻打包部署",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/build-operations-cooking-packaging-deploying-and-running-projects-in-unreal-engine",
       "method": "engine-builtin",
@@ -731,6 +801,7 @@
     {
       "id": "unreal-gauntlet",
       "category": "game",
+      "zh": "虚幻设备测试",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine",
       "method": "engine-builtin",
@@ -741,7 +812,8 @@
     {
       "id": "unity-test-framework",
       "category": "game",
-      "observed_version": null,
+      "zh": "Unity 测试框架",
+      "observed_version": "1.4.6",
       "upstream": "https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/reference-command-line.html",
       "method": "project-package",
       "package_or_selection": "com.unity.test-framework",
@@ -751,6 +823,7 @@
     {
       "id": "unity-buildplayer",
       "category": "game",
+      "zh": "Unity 构建",
       "observed_version": null,
       "upstream": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/BuildPipeline.BuildPlayer.html",
       "method": "engine-builtin",
@@ -761,7 +834,8 @@
     {
       "id": "git-lfs",
       "category": "engineering",
-      "observed_version": null,
+      "zh": "大文件存储",
+      "observed_version": "3.8.1",
       "upstream": "https://git-lfs.com/",
       "method": "release",
       "package_or_selection": "Git Large File Storage",
@@ -771,6 +845,7 @@
     {
       "id": "github-rulesets",
       "category": "engineering",
+      "zh": "分支规则集",
       "observed_version": null,
       "upstream": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
       "method": "hosted-feature",
@@ -781,6 +856,7 @@
     {
       "id": "github-codeowners",
       "category": "engineering",
+      "zh": "代码归属",
       "observed_version": null,
       "upstream": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners",
       "method": "project-config",
@@ -791,6 +867,7 @@
     {
       "id": "perforce-p4",
       "category": "engineering",
+      "zh": "Perforce 版本库",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-perforce-as-source-control-for-unreal-engine",
       "method": "optional-service",
@@ -801,6 +878,7 @@
     {
       "id": "unreal-ofpa",
       "category": "game",
+      "zh": "关卡分文件存储",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/one-file-per-actor-in-unreal-engine",
       "method": "engine-builtin",
@@ -811,6 +889,7 @@
     {
       "id": "unreal-game-sync",
       "category": "game",
+      "zh": "预编译同步",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/unreal-engine/using-precompiled-binaries-in-unreal-game-sync-for-unreal-engine",
       "method": "engine-tool",
@@ -821,6 +900,7 @@
     {
       "id": "unity-version-control",
       "category": "game",
+      "zh": "Unity 版本控制",
       "observed_version": null,
       "upstream": "https://docs.unity.com/en-us/unity-version-control/use-smart-locks",
       "method": "optional-service",
@@ -831,6 +911,7 @@
     {
       "id": "unreal-asset-naming",
       "category": "reference",
+      "zh": "资产命名规范",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/recommended-asset-naming-conventions-in-unreal-engine-projects",
       "method": "reference",
@@ -841,6 +922,7 @@
     {
       "id": "unreal-data-validation",
       "category": "game",
+      "zh": "数据校验",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/data-validation-in-unreal-engine",
       "method": "editor-plugin",
@@ -851,6 +933,7 @@
     {
       "id": "unreal-asset-manager",
       "category": "game",
+      "zh": "资产管理",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-management-in-unreal-engine",
       "method": "engine-builtin",
@@ -861,6 +944,7 @@
     {
       "id": "unreal-reference-viewer",
       "category": "game",
+      "zh": "引用查看",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/unreal-engine/reference-viewer-in-unreal-engine",
       "method": "engine-builtin",
@@ -871,6 +955,7 @@
     {
       "id": "unreal-insights",
       "category": "game",
+      "zh": "性能剖析",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine",
       "method": "engine-tool",
@@ -881,7 +966,8 @@
     {
       "id": "unity-project-auditor",
       "category": "game",
-      "observed_version": null,
+      "zh": "项目审计",
+      "observed_version": "3.2.0",
       "upstream": "https://docs.unity3d.com/Packages/com.unity.project-auditor@1.0/manual/index.html",
       "method": "project-package",
       "package_or_selection": "com.unity.project-auditor",
@@ -891,6 +977,7 @@
     {
       "id": "ayon",
       "category": "art",
+      "zh": "生产管线",
       "observed_version": null,
       "upstream": "https://help.ayon.app/en/articles/2228078-working-with-unreal-in-ayon",
       "method": "optional-service",
@@ -901,6 +988,7 @@
     {
       "id": "github-actions",
       "category": "engineering",
+      "zh": "GitHub 流水线",
       "observed_version": null,
       "upstream": "https://docs.github.com/en/actions/get-started/understand-github-actions",
       "method": "hosted-feature",
@@ -911,6 +999,7 @@
     {
       "id": "unreal-buildgraph",
       "category": "game",
+      "zh": "构建图",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/unreal-engine/buildgraph-for-unreal-engine",
       "method": "engine-builtin",
@@ -921,6 +1010,7 @@
     {
       "id": "unreal-horde",
       "category": "game",
+      "zh": "构建调度",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-build-automation-tutorial-for-unreal-engine",
       "method": "optional-service",
@@ -931,6 +1021,7 @@
     {
       "id": "unreal-ddc",
       "category": "game",
+      "zh": "派生数据缓存",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/unreal-engine/using-derived-data-cache-in-unreal-engine",
       "method": "engine-builtin",
@@ -941,6 +1032,7 @@
     {
       "id": "unreal-uba",
       "category": "game",
+      "zh": "远程编译加速",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-unreal-build-accelerator-and-remote-compilation-tutorial-for-unreal-engine",
       "method": "engine-tool",
@@ -951,6 +1043,7 @@
     {
       "id": "unity-build-automation",
       "category": "game",
+      "zh": "Unity 云构建",
       "observed_version": null,
       "upstream": "https://docs.unity.com/en-us/build-automation",
       "method": "optional-service",
@@ -961,6 +1054,7 @@
     {
       "id": "unreal-turnkey",
       "category": "game",
+      "zh": "一键打包",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-turnkey-commandline-for-unreal-engine",
       "method": "engine-builtin",
@@ -971,6 +1065,7 @@
     {
       "id": "msvc-toolchain",
       "category": "engineering",
+      "zh": "MSVC 工具链",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine",
       "method": "platform-toolchain",
@@ -981,6 +1076,7 @@
     {
       "id": "windows-sdk",
       "category": "engineering",
+      "zh": "Windows SDK",
       "observed_version": null,
       "upstream": "https://learn.microsoft.com/en-us/windows/apps/windows-sdk/",
       "method": "platform-sdk",
@@ -991,6 +1087,7 @@
     {
       "id": "android-toolchain",
       "category": "engineering",
+      "zh": "Android 工具链",
       "observed_version": null,
       "upstream": "https://developer.android.com/studio",
       "method": "platform-toolchain",
@@ -1001,6 +1098,7 @@
     {
       "id": "apple-xcode",
       "category": "engineering",
+      "zh": "Apple Xcode",
       "observed_version": null,
       "upstream": "https://developer.apple.com/xcode/system-requirements",
       "method": "platform-toolchain",
@@ -1011,6 +1109,7 @@
     {
       "id": "unreal-linux-toolchain",
       "category": "game",
+      "zh": "虚幻 Linux 工具链",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/unreal-engine/linux-development-requirements-for-unreal-engine",
       "method": "platform-toolchain",
@@ -1021,6 +1120,7 @@
     {
       "id": "unity-platform-modules",
       "category": "game",
+      "zh": "Unity 平台模块",
       "observed_version": null,
       "upstream": "https://docs.unity.com/en-us/hub/install-editors",
       "method": "editor-module",
@@ -1031,6 +1131,7 @@
     {
       "id": "console-access",
       "category": "reference",
+      "zh": "主机开发权限",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/unreal-engine/xbox-development-in-unreal-engine",
       "method": "reference",
@@ -1041,7 +1142,8 @@
     {
       "id": "clangd",
       "category": "context",
-      "observed_version": null,
+      "zh": "C/C++ 语言服务",
+      "observed_version": "23.1.8",
       "upstream": "https://clangd.llvm.org/installation",
       "method": "release",
       "package_or_selection": "clangd",
@@ -1051,6 +1153,7 @@
     {
       "id": "unreal-asset-registry",
       "category": "game",
+      "zh": "资产注册表",
       "observed_version": null,
       "upstream": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-registry-in-unreal-engine",
       "method": "engine-builtin",
@@ -1061,6 +1164,7 @@
     {
       "id": "sqlite-fts5",
       "category": "context",
+      "zh": "全文检索",
       "observed_version": null,
       "upstream": "https://www.sqlite.org/fts5.html",
       "method": "library-feature",
@@ -1071,6 +1175,7 @@
     {
       "id": "git-log",
       "category": "reference",
+      "zh": "Git 历史查询",
       "observed_version": null,
       "upstream": "https://git-scm.com/docs/git-log",
       "method": "reference",

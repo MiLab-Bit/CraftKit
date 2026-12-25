@@ -33,6 +33,7 @@ CATALOG = ROOT / "catalog.json"
 MANIFEST = ROOT / "skills" / "manifest.json"
 INVENTORY = ROOT / "skills" / "inventory.md"
 ALLOWLIST = ROOT / "scripts" / "link-allowlist.json"
+PIN_SOURCES = ROOT / "scripts" / "pin-sources.json"
 
 BEGIN = "<!-- catalog-table:begin -->"
 END = "<!-- catalog-table:end -->"
@@ -43,8 +44,8 @@ CATEGORY_ORDER = ["agent", "context", "engineering", "skills", "game", "art", "r
 STATUS_ALLOWED = {"recommended", "optional", "standby", "reference"}
 
 TABLE_HEAD = [
-    "| Tool | Observed version / 记录版本 | Selection / 选型 |",
-    "|---|---|---|",
+    "| Tool | 中文 | Observed version / 记录版本 | Selection / 选型 |",
+    "|---|---|---|---|",
 ]
 
 
@@ -89,7 +90,8 @@ def render_catalog_table() -> str:
             else:
                 name = entry["id"]
             version = entry.get("observed_version") or "Unpinned"
-            lines.append(f"| {name} | {version} | {entry['status']} |")
+            zh = entry.get("zh") or ""
+            lines.append(f"| {name} | {zh} | {version} | {entry['status']} |")
         lines.append("")
     lines.append(END)
     return "\n".join(lines)
@@ -229,6 +231,8 @@ def check_catalog(errors: list[str], warnings: list[str]) -> None:
             errors.append(
                 f"catalog.json: {eid} has no upstream; mark it \"visibility\": \"internal\" or add one"
             )
+        if not entry.get("zh"):
+            warnings.append(f"catalog.json: {eid} has no zh name; the inventory row is hard to read for Chinese readers")
         version = entry.get("observed_version")
         if version is not None and not isinstance(version, str):
             errors.append(f"catalog.json: {eid} observed_version must be a string or null")
@@ -395,6 +399,43 @@ def latest_pypi(package: str) -> tuple[str, str] | None:
     return (version, "pypi") if version else None
 
 
+def latest_github_release(repo: str, token: str | None, pattern: str | None = None):
+    release = probe_json(f"https://api.github.com/repos/{repo}/releases/latest", token) or {}
+    tag = release.get("tag_name")
+    if not tag:
+        return None
+    if pattern:
+        match = re.search(pattern, tag)
+        return (match.group(1), "github-release") if match else None
+    return tag, "github-release"
+
+
+def latest_github_tags(repo: str, token: str | None, pattern: str | None = None):
+    tags = probe_json(f"https://api.github.com/repos/{repo}/tags?per_page=100", token)
+    if not isinstance(tags, list):
+        return None
+    best: tuple[tuple[int, ...], str] | None = None
+    for tag in tags:
+        name = tag.get("name", "")
+        match = re.search(pattern, name) if pattern else None
+        if not match:
+            continue
+        value = match.group(1)
+        try:
+            key = tuple(int(part) for part in value.split("."))
+        except ValueError:
+            continue
+        if best is None or key > best[0]:
+            best = (key, value)
+    return (best[1], "github-tags") if best else None
+
+
+def latest_unity_package(package: str):
+    data = probe_json(f"https://packages.unity.com/{package}") or {}
+    version = (data.get("dist-tags") or {}).get("latest")
+    return (version, "unity-package") if version else None
+
+
 def latest_github(upstream: str, token: str | None):
     """Return (version, source). release = published release tag, tag = newest tag.
 
@@ -425,7 +466,29 @@ def normalize_version(value) -> str | None:
     return match.group(1) if match else None
 
 
-def resolve_latest(entry: dict, token: str | None):
+def pin_sources() -> dict:
+    if not PIN_SOURCES.exists():
+        return {}
+    return load_json(PIN_SOURCES).get("sources", {})
+
+
+def resolve_latest(entry: dict, token: str | None, registry: dict | None = None):
+    spec = (registry if registry is not None else pin_sources()).get(entry["id"])
+    if spec:
+        kind = spec.get("kind")
+        if kind == "manual":
+            return None, "manual"
+        if kind == "github-release":
+            return latest_github_release(spec["repo"], token, spec.get("pattern"))
+        if kind == "github-tags":
+            return latest_github_tags(spec["repo"], token, spec.get("pattern"))
+        if kind == "unity-package":
+            return latest_unity_package(spec["package"])
+        if kind == "npm":
+            return latest_npm(spec["package"])
+        if kind == "pypi":
+            return latest_pypi(spec["package"])
+        return None
     method = entry.get("method")
     package = (entry.get("package_or_selection") or "").split(" ")[0].strip()
     if method == "npm" and package and not package[0].isupper():
@@ -443,16 +506,19 @@ def cmd_pins(write: bool, strict: bool) -> int:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     data = catalog()
     entries = [e for e in data["entries"] if (e.get("upstream") or "").startswith("http")]
+    registry = pin_sources()
     rows = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-        futures = {pool.submit(resolve_latest, e, token): e for e in entries}
+        futures = {pool.submit(resolve_latest, e, token, registry): e for e in entries}
         for future in concurrent.futures.as_completed(futures):
             entry = futures[future]
             latest, source = future.result() or (None, "none")
             current = entry.get("observed_version")
             current_norm = normalize_version(current)
             latest_norm = normalize_version(latest)
-            if not latest_norm:
+            if source == "manual":
+                status = "MANUAL"
+            elif not latest_norm:
                 status = "UNRESOLVED"
             elif current_norm is None:
                 status = "UNPINNED"
@@ -462,14 +528,14 @@ def cmd_pins(write: bool, strict: bool) -> int:
                 status = "DRIFT"
             rows.append((entry["id"], current, f"{latest_norm} ({source})", status, entry, latest_norm, source))
 
-    order = {"DRIFT": 0, "UNPINNED": 1, "UNRESOLVED": 2, "OK": 3}
+    order = {"DRIFT": 0, "UNPINNED": 1, "UNRESOLVED": 2, "MANUAL": 3, "OK": 4}
     rows.sort(key=lambda r: (order[r[3]], r[0]))
     counts = {k: sum(1 for r in rows if r[3] == k) for k in order}
-    print(f"pins: {counts['OK']} ok, {counts['DRIFT']} drift, "
-          f"{counts['UNPINNED']} unpinned, {counts['UNRESOLVED']} unresolved")
+    print(f"pins: {counts['OK']} ok, {counts['DRIFT']} drift, {counts['UNPINNED']} unpinned, "
+          f"{counts['UNRESOLVED']} unresolved, {counts['MANUAL']} declared manual")
     print(f"{'status':11} {'id':28} {'catalog':14} latest")
     for sid, current, latest, status, *_ in rows:
-        if status == "OK":
+        if status in ("OK", "MANUAL"):
             continue
         print(f"{status:11} {sid:28} {str(current):14} {latest}")
 
@@ -478,11 +544,12 @@ def cmd_pins(write: bool, strict: bool) -> int:
         # ordered by the vendor. Tag-list fallbacks and apt/engine entries need a
         # human decision, so they stay report-only.
         writable_methods = {"npm", "pip", "uvx", "release", "native-plugin"}
-        writable_sources = {"npm", "pypi", "release"}
+        writable_sources = {"npm", "pypi", "release", "github-release", "github-tags", "unity-package"}
         changed = 0
         for _, _, latest, status, entry, latest_norm, source in rows:
-            if status in ("DRIFT", "UNPINNED") and latest_norm \
-                    and source in writable_sources and entry.get("method") in writable_methods:
+            overridden = entry["id"] in registry
+            if status in ("DRIFT", "UNPINNED") and latest_norm and source in writable_sources \
+                    and (overridden or entry.get("method") in writable_methods):
                 if entry.get("observed_version") != latest_norm:
                     entry["observed_version"] = latest_norm
                     changed += 1

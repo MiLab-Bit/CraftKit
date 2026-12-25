@@ -1,0 +1,271 @@
+{
+  "note": "Per-entry version sources. Resolvers run in this order: this registry, then the heuristics in craftkit.py (npm, PyPI, GitHub release). `manual` means the version cannot be read from an endpoint by design, and the reason must say why. Keep this in sync with catalog.json: every entry that resolves to UNRESOLVED needs an entry here.",
+  "kinds": {
+    "github-release": "latest published release of a GitHub repository",
+    "github-tags": "highest tag matching pattern (version order, not tag order)",
+    "unity-package": "Unity package registry dist-tags.latest",
+    "npm": "registry.npmjs.org latest",
+    "pypi": "PyPI latest",
+    "manual": "declared unverifiable, with a reason"
+  },
+  "sources": {
+    "android-toolchain": {
+      "kind": "manual",
+      "reason": "platform toolchain or hosted feature without a version endpoint; resolved per project"
+    },
+    "apple-xcode": {
+      "kind": "manual",
+      "reason": "platform toolchain or hosted feature without a version endpoint; resolved per project"
+    },
+    "ayon": {
+      "kind": "manual",
+      "reason": "hosted product without a public version endpoint"
+    },
+    "blender": {
+      "kind": "manual",
+      "reason": "download page blocks automated clients; verify in the installer"
+    },
+    "blender-game-skills": {
+      "kind": "manual",
+      "reason": "repository without versioned releases; pinned by commit in skills/manifest.json"
+    },
+    "blender-skills": {
+      "kind": "manual",
+      "reason": "repository without versioned releases; pinned by commit in skills/manifest.json"
+    },
+    "clangd": {
+      "kind": "github-tags",
+      "repo": "llvm/llvm-project",
+      "pattern": "llvmorg-(\\d+\\.\\d+\\.\\d+)$"
+    },
+    "codex-gamedev-harness": {
+      "kind": "manual",
+      "reason": "repository without versioned releases; pinned by commit in skills/manifest.json"
+    },
+    "console-access": {
+      "kind": "manual",
+      "reason": "platform toolchain or hosted feature without a version endpoint; resolved per project"
+    },
+    "dreamuv": {
+      "kind": "manual",
+      "reason": "repository without versioned releases; pinned by commit in skills/manifest.json"
+    },
+    "editorconfig": {
+      "kind": "manual",
+      "reason": "specification rather than a package; nothing to pin"
+    },
+    "effekseer": {
+      "kind": "manual",
+      "reason": "release tags are build numbers (1808), not versions; verify in the installer"
+    },
+    "ffmpeg": {
+      "kind": "manual",
+      "reason": "GitHub tags are not version ordered (n0.6.1, n7.x mix) and the distro build is authoritative; verify in the package manager"
+    },
+    "frontend-design": {
+      "kind": "manual",
+      "reason": "repository without versioned releases; pinned by commit in skills/manifest.json"
+    },
+    "gameSkills": {
+      "kind": "manual",
+      "reason": "repository without versioned releases; pinned by commit in skills/manifest.json"
+    },
+    "gamedev-skills": {
+      "kind": "manual",
+      "reason": "skills repository; the release number does not describe the skill set, pin by commit instead"
+    },
+    "git-lfs": {
+      "kind": "github-release",
+      "repo": "git-lfs/git-lfs"
+    },
+    "git-log": {
+      "kind": "manual",
+      "reason": "git subcommand; version follows the installed git"
+    },
+    "github-actions": {
+      "kind": "manual",
+      "reason": "platform toolchain or hosted feature without a version endpoint; resolved per project"
+    },
+    "github-codeowners": {
+      "kind": "manual",
+      "reason": "platform toolchain or hosted feature without a version endpoint; resolved per project"
+    },
+    "github-projects": {
+      "kind": "manual",
+      "reason": "platform toolchain or hosted feature without a version endpoint; resolved per project"
+    },
+    "github-rulesets": {
+      "kind": "manual",
+      "reason": "platform toolchain or hosted feature without a version endpoint; resolved per project"
+    },
+    "godogen": {
+      "kind": "manual",
+      "reason": "repository without versioned releases; pinned by commit in skills/manifest.json"
+    },
+    "inkscape": {
+      "kind": "manual",
+      "reason": "GitHub mirror carries no tags; the version is reported from the Inkscape README"
+    },
+    "kitsu": {
+      "kind": "manual",
+      "reason": "hosted product without a public version endpoint"
+    },
+    "krita": {
+      "kind": "manual",
+      "reason": "tag list is not version ordered and lags the released installer; verify on krita.org"
+    },
+    "msvc-toolchain": {
+      "kind": "manual",
+      "reason": "platform toolchain or hosted feature without a version endpoint; resolved per project"
+    },
+    "perforce-p4": {
+      "kind": "manual",
+      "reason": "platform toolchain or hosted feature without a version endpoint; resolved per project"
+    },
+    "polyhaven-api": {
+      "kind": "manual",
+      "reason": "API endpoint, not a versioned client"
+    },
+    "renpy": {
+      "kind": "github-release",
+      "repo": "renpy/renpy",
+      "pattern": "^(\\d+\\.\\d+\\.\\d+)"
+    },
+    "sqlite-fts5": {
+      "kind": "manual",
+      "reason": "SQLite feature; version follows the SQLite build"
+    },
+    "unity-build-automation": {
+      "kind": "manual",
+      "reason": "Unity editor, CLI or service; version follows the installed editor and there is no public version endpoint"
+    },
+    "unity-buildplayer": {
+      "kind": "manual",
+      "reason": "Unity editor, CLI or service; version follows the installed editor and there is no public version endpoint"
+    },
+    "unity-cli": {
+      "kind": "manual",
+      "reason": "Unity editor, CLI or service; version follows the installed editor and there is no public version endpoint"
+    },
+    "unity-editor": {
+      "kind": "manual",
+      "reason": "Unity editor, CLI or service; version follows the installed editor and there is no public version endpoint"
+    },
+    "unity-mcp": {
+      "kind": "manual",
+      "reason": "Unity editor, CLI or service; version follows the installed editor and there is no public version endpoint"
+    },
+    "unity-pipeline": {
+      "kind": "manual",
+      "reason": "Unity editor, CLI or service; version follows the installed editor and there is no public version endpoint"
+    },
+    "unity-platform-modules": {
+      "kind": "manual",
+      "reason": "platform toolchain or hosted feature without a version endpoint; resolved per project"
+    },
+    "unity-project-auditor": {
+      "kind": "unity-package",
+      "package": "com.unity.project-auditor"
+    },
+    "unity-test-framework": {
+      "kind": "unity-package",
+      "package": "com.unity.test-framework"
+    },
+    "unity-version-control": {
+      "kind": "manual",
+      "reason": "Unity editor, CLI or service; version follows the installed editor and there is no public version endpoint"
+    },
+    "unreal-asset-manager": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-asset-naming": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-asset-registry": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-automation": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-buildgraph": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-coding-standard": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-data-validation": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-ddc": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-engine": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-functional-testing": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-game-sync": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-gauntlet": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-horde": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-insights": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-linux-toolchain": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-mcp": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-ofpa": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-reference-viewer": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-turnkey": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-uat": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-uba": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "unreal-ubt": {
+      "kind": "manual",
+      "reason": "Unreal Engine capability ships with the editor; the version follows the project's engine install and Epic publishes no version endpoint"
+    },
+    "windows-sdk": {
+      "kind": "manual",
+      "reason": "platform toolchain or hosted feature without a version endpoint; resolved per project"
+    }
+  }
+}

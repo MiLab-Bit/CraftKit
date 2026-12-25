@@ -126,6 +126,7 @@ Unity 项目示例：
 | Installation / 安装 | [Guide](docs/installation.md) |
 | Selection / 选型策略 | [Policy](docs/selection-policy.md) |
 | Advanced 3D graphics / 高级三维图形 | [Research profile](docs/advanced-3d-graphics-profile.md) — candidates, not installed inventory / 研究候选，非安装清单 |
+| Version sources / 版本来源 | [scripts/pin-sources.json](scripts/pin-sources.json) — resolvers per entry, and the reason each manual pin cannot be read from an endpoint / 逐条解析器，以及无法自动取版的条目为何如此 |
 
 ### Maintenance / 维护
 
@@ -135,7 +136,8 @@ Unity 项目示例：
 | `python3 scripts/craftkit.py links` | Probe every upstream URL; hosts in `scripts/link-allowlist.json` are reported as ALLOW, never as OK / 探测全部上游链接，白名单站点只记 ALLOW，不算通过 |
 | `python3 scripts/craftkit.py pins` | Compare pins with upstream versions; `--write` rewrites only npm, PyPI and release-tag values, apt and engine entries stay for human review / 对比上游版本，`--write` 只写回 npm、PyPI 与发布标签可判定的条目 |
 | `python3 scripts/craftkit.py build` | Regenerate the inventory table below and `skills/inventory.md` from the JSON files / 从 JSON 重新生成清单表与技能清单 |
-| `python3 -m unittest discover -s tests` | Self-tests: the checker must reject duplicate IDs, unknown status, stale tables, dead anchors and EN/ZH row mismatches / 自测：校验器必须能拦下重复 ID、未知状态、过期表、失效锚点和中英行数不一致 |
+| `python3 -m unittest discover -s tests` | 27 self-tests: the checker must reject duplicate IDs, unknown status, stale tables, dead anchors, EN/ZH mismatches, real 404s and writes to manual pins / 27 个自测：必须拦下重复 ID、未知状态、过期表、失效锚点、中英不一致、真实 404 以及对人工条目的写回 |
+| `python3 -m coverage run --source=scripts -m unittest discover -s tests && python3 -m coverage report` | Coverage gate, currently 78% with a 75% floor in CI / 覆盖率门禁，当前 78%，CI 要求不低于 75% |
 
 标准库实现，无第三方依赖。`check` 在每次推送与 PR 时运行；`links` 每周、`pins` 每月运行，结果写入 workflow summary。
 
@@ -146,143 +148,143 @@ Unity 项目示例：
 
 ### agent
 
-| Tool | Observed version / 记录版本 | Selection / 选型 |
-|---|---|---|
-| [codex](https://github.com/openai/codex) | 0.180.0 | optional |
+| Tool | 中文 | Observed version / 记录版本 | Selection / 选型 |
+|---|---|---|---|
+| [codex](https://github.com/openai/codex) | 编码智能体 | 0.180.0 | optional |
 
 ### context
 
-| Tool | Observed version / 记录版本 | Selection / 选型 |
-|---|---|---|
-| [context-mode](https://github.com/mksglu/context-mode) | 2.2.24 | recommended |
-| [rtk](https://github.com/rtk-ai/rtk) | 1.4.0 | standby |
-| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 0.13.0 | recommended |
-| [ccusage](https://github.com/ryoppippi/ccusage) | 20.1.4 | standby |
-| [clangd](https://clangd.llvm.org/installation) | Unpinned | optional |
-| [sqlite-fts5](https://www.sqlite.org/fts5.html) | Unpinned | optional |
+| Tool | 中文 | Observed version / 记录版本 | Selection / 选型 |
+|---|---|---|---|
+| [context-mode](https://github.com/mksglu/context-mode) | 上下文压缩 | 2.2.24 | recommended |
+| [rtk](https://github.com/rtk-ai/rtk) | 输出压缩器 | 1.4.0 | standby |
+| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 代码库记忆 | 0.13.0 | recommended |
+| [ccusage](https://github.com/ryoppippi/ccusage) | 用量统计 | 20.1.4 | standby |
+| [clangd](https://clangd.llvm.org/installation) | C/C++ 语言服务 | 23.1.8 | optional |
+| [sqlite-fts5](https://www.sqlite.org/fts5.html) | 全文检索 | Unpinned | optional |
 
 ### engineering
 
-| Tool | Observed version / 记录版本 | Selection / 选型 |
-|---|---|---|
-| [ripgrep](https://github.com/BurntSushi/ripgrep) | 14.1.0 | recommended |
-| [fd](https://github.com/sharkdp/fd) | 9.0.0 | recommended |
-| [universal-ctags](https://github.com/universal-ctags/ctags) | 5.9.0 | recommended |
-| [aria2](https://github.com/aria2/aria2) | 1.37.0 | recommended |
-| [ast-grep](https://github.com/ast-grep/ast-grep) | 0.51.4 | recommended |
-| [difftastic](https://github.com/Wilfred/difftastic) | 0.72.0 | recommended |
-| [gitleaks](https://github.com/gitleaks/gitleaks) | 8.30.1 | recommended |
-| [uv](https://github.com/astral-sh/uv) | 0.14.0 | recommended |
-| [jq](https://github.com/jqlang/jq) | Unpinned | recommended |
-| [ruff](https://github.com/astral-sh/ruff) | 0.17.8 | recommended |
-| [shellcheck](https://github.com/koalaman/shellcheck) | 0.9.0 | recommended |
-| [shfmt](https://github.com/mvdan/sh) | 3.8.0 | recommended |
-| [just](https://github.com/casey/just) | 1.21.0 | recommended |
-| [lnav](https://github.com/tstack/lnav) | 0.11.2 | recommended |
-| [actionlint](https://github.com/rhysd/actionlint) | 1.7.12 | recommended |
-| [hadolint](https://github.com/hadolint/hadolint) | 2.17.0 | recommended |
-| [hurl](https://github.com/Orange-OpenSource/hurl) | 8.1.0 | recommended |
-| [oha](https://github.com/hatoo/oha) | 1.17.0 | recommended |
-| [osv-scanner](https://github.com/google/osv-scanner) | 2.8.1 | recommended |
-| [github-projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) | Unpinned | optional |
-| [editorconfig](https://editorconfig.org/) | Unpinned | optional |
-| [git-lfs](https://git-lfs.com/) | Unpinned | optional |
-| [github-rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) | Unpinned | optional |
-| [github-codeowners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) | Unpinned | optional |
-| [perforce-p4](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-perforce-as-source-control-for-unreal-engine) | Unpinned | optional |
-| [github-actions](https://docs.github.com/en/actions/get-started/understand-github-actions) | Unpinned | optional |
-| [msvc-toolchain](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine) | Unpinned | optional |
-| [windows-sdk](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/) | Unpinned | optional |
-| [android-toolchain](https://developer.android.com/studio) | Unpinned | optional |
-| [apple-xcode](https://developer.apple.com/xcode/system-requirements) | Unpinned | optional |
+| Tool | 中文 | Observed version / 记录版本 | Selection / 选型 |
+|---|---|---|---|
+| [ripgrep](https://github.com/BurntSushi/ripgrep) | 文本搜索 | 14.1.0 | recommended |
+| [fd](https://github.com/sharkdp/fd) | 文件查找 | 9.0.0 | recommended |
+| [universal-ctags](https://github.com/universal-ctags/ctags) | 标签索引 | 5.9.0 | recommended |
+| [aria2](https://github.com/aria2/aria2) | 多线程下载 | 1.37.0 | recommended |
+| [ast-grep](https://github.com/ast-grep/ast-grep) | 结构化搜索 | 0.51.4 | recommended |
+| [difftastic](https://github.com/Wilfred/difftastic) | 语法差异 | 0.72.0 | recommended |
+| [gitleaks](https://github.com/gitleaks/gitleaks) | 密钥扫描 | 8.30.1 | recommended |
+| [uv](https://github.com/astral-sh/uv) | Python 包管理 | 0.14.0 | recommended |
+| [jq](https://github.com/jqlang/jq) | JSON 处理 | Unpinned | recommended |
+| [ruff](https://github.com/astral-sh/ruff) | Python 检查 | 0.17.8 | recommended |
+| [shellcheck](https://github.com/koalaman/shellcheck) | Shell 检查 | 0.9.0 | recommended |
+| [shfmt](https://github.com/mvdan/sh) | Shell 格式化 | 3.8.0 | recommended |
+| [just](https://github.com/casey/just) | 任务运行 | 1.21.0 | recommended |
+| [lnav](https://github.com/tstack/lnav) | 日志查看 | 0.11.2 | recommended |
+| [actionlint](https://github.com/rhysd/actionlint) | Actions 检查 | 1.7.12 | recommended |
+| [hadolint](https://github.com/hadolint/hadolint) | 镜像检查 | 2.17.0 | recommended |
+| [hurl](https://github.com/Orange-OpenSource/hurl) | HTTP 测试 | 8.1.0 | recommended |
+| [oha](https://github.com/hatoo/oha) | 压力测试 | 1.17.0 | recommended |
+| [osv-scanner](https://github.com/google/osv-scanner) | 漏洞扫描 | 2.8.1 | recommended |
+| [github-projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) | 项目看板 | Unpinned | optional |
+| [editorconfig](https://editorconfig.org/) | 编辑器配置 | Unpinned | optional |
+| [git-lfs](https://git-lfs.com/) | 大文件存储 | 3.8.1 | optional |
+| [github-rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) | 分支规则集 | Unpinned | optional |
+| [github-codeowners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) | 代码归属 | Unpinned | optional |
+| [perforce-p4](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-perforce-as-source-control-for-unreal-engine) | Perforce 版本库 | Unpinned | optional |
+| [github-actions](https://docs.github.com/en/actions/get-started/understand-github-actions) | GitHub 流水线 | Unpinned | optional |
+| [msvc-toolchain](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine) | MSVC 工具链 | Unpinned | optional |
+| [windows-sdk](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/) | Windows SDK | Unpinned | optional |
+| [android-toolchain](https://developer.android.com/studio) | Android 工具链 | Unpinned | optional |
+| [apple-xcode](https://developer.apple.com/xcode/system-requirements) | Apple Xcode | Unpinned | optional |
 
 ### skills
 
-| Tool | Observed version / 记录版本 | Selection / 选型 |
-|---|---|---|
-| [mattpocock-skills](https://github.com/mattpocock/skills) | Unpinned | recommended |
-| [frontend-design](https://github.com/anthropics/skills) | Unpinned | recommended |
+| Tool | 中文 | Observed version / 记录版本 | Selection / 选型 |
+|---|---|---|---|
+| [mattpocock-skills](https://github.com/mattpocock/skills) | 工程技能集 | Unpinned | recommended |
+| [frontend-design](https://github.com/anthropics/skills) | 前端设计 | Unpinned | recommended |
 
 ### game
 
-| Tool | Observed version / 记录版本 | Selection / 选型 |
-|---|---|---|
-| [gamedev-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Unpinned | optional |
-| [godogen](https://github.com/htdt/godogen) | 07eaa1d | optional |
-| [gameSkills](https://github.com/lpf513/gameSkills) | Unpinned | optional |
-| [unreal-engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/install-unreal-engine) | Unpinned | optional |
-| [unreal-mcp](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor) | Unpinned | optional |
-| [unity-editor](https://unity.com/download) | Unpinned | optional |
-| [unity-cli](https://docs.unity.com/en-us/unity-cli/use-unity-cli) | Unpinned | optional |
-| [unity-pipeline](https://docs.unity.com/en-us/unity-cli/unity-pipeline/unity-pipeline-package) | Unpinned | optional |
-| [unity-mcp](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli) | Unpinned | optional |
-| [godot](https://github.com/godotengine/godot) | 4.8-stable | optional |
-| [three](https://github.com/mrdoob/three.js) | 0.188.0 | optional |
-| [rapier](https://github.com/dimforge/rapier.js) | 0.21.0 | optional |
-| [renpy](https://www.renpy.org/) | 8.6.2 | optional |
-| renpy-skill (`internal`) | Unpinned | optional |
-| [terrain3d](https://github.com/TokisanGames/Terrain3D) | Unpinned | optional |
-| [ozz-animation](https://github.com/guillaumeblanc/ozz-animation) | Unpinned | optional |
-| [three-quarks](https://github.com/Alchemist0823/three.quarks) | 0.18.0 | optional |
-| [unreal-ubt](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-build-tool-in-unreal-engine) | Unpinned | optional |
-| [unreal-automation](https://dev.epicgames.com/documentation/en-us/unreal-engine/run-automation-tests-in-unreal-engine) | Unpinned | optional |
-| [unreal-functional-testing](https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine) | Unpinned | optional |
-| [unreal-uat](https://dev.epicgames.com/documentation/en-us/unreal-engine/build-operations-cooking-packaging-deploying-and-running-projects-in-unreal-engine) | Unpinned | optional |
-| [unreal-gauntlet](https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine) | Unpinned | optional |
-| [unity-test-framework](https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/reference-command-line.html) | Unpinned | optional |
-| [unity-buildplayer](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/BuildPipeline.BuildPlayer.html) | Unpinned | optional |
-| [unreal-ofpa](https://dev.epicgames.com/documentation/en-us/unreal-engine/one-file-per-actor-in-unreal-engine) | Unpinned | optional |
-| [unreal-game-sync](https://dev.epicgames.com/documentation/unreal-engine/using-precompiled-binaries-in-unreal-game-sync-for-unreal-engine) | Unpinned | optional |
-| [unity-version-control](https://docs.unity.com/en-us/unity-version-control/use-smart-locks) | Unpinned | optional |
-| [unreal-data-validation](https://dev.epicgames.com/documentation/en-us/unreal-engine/data-validation-in-unreal-engine) | Unpinned | optional |
-| [unreal-asset-manager](https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-management-in-unreal-engine) | Unpinned | optional |
-| [unreal-reference-viewer](https://dev.epicgames.com/documentation/unreal-engine/reference-viewer-in-unreal-engine) | Unpinned | optional |
-| [unreal-insights](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine) | Unpinned | optional |
-| [unity-project-auditor](https://docs.unity3d.com/Packages/com.unity.project-auditor@1.0/manual/index.html) | Unpinned | optional |
-| [unreal-buildgraph](https://dev.epicgames.com/documentation/unreal-engine/buildgraph-for-unreal-engine) | Unpinned | optional |
-| [unreal-horde](https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-build-automation-tutorial-for-unreal-engine) | Unpinned | optional |
-| [unreal-ddc](https://dev.epicgames.com/documentation/unreal-engine/using-derived-data-cache-in-unreal-engine) | Unpinned | optional |
-| [unreal-uba](https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-unreal-build-accelerator-and-remote-compilation-tutorial-for-unreal-engine) | Unpinned | optional |
-| [unity-build-automation](https://docs.unity.com/en-us/build-automation) | Unpinned | optional |
-| [unreal-turnkey](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-turnkey-commandline-for-unreal-engine) | Unpinned | optional |
-| [unreal-linux-toolchain](https://dev.epicgames.com/documentation/unreal-engine/linux-development-requirements-for-unreal-engine) | Unpinned | optional |
-| [unity-platform-modules](https://docs.unity.com/en-us/hub/install-editors) | Unpinned | optional |
-| [unreal-asset-registry](https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-registry-in-unreal-engine) | Unpinned | optional |
+| Tool | 中文 | Observed version / 记录版本 | Selection / 选型 |
+|---|---|---|---|
+| [gamedev-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 游戏开发技能 | Unpinned | optional |
+| [godogen](https://github.com/htdt/godogen) | 关卡生成 | 07eaa1d | optional |
+| [gameSkills](https://github.com/lpf513/gameSkills) | 游戏技能集 | Unpinned | optional |
+| [unreal-engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/install-unreal-engine) | 虚幻引擎 | Unpinned | optional |
+| [unreal-mcp](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor) | 虚幻 MCP | Unpinned | optional |
+| [unity-editor](https://unity.com/download) | Unity 编辑器 | Unpinned | optional |
+| [unity-cli](https://docs.unity.com/en-us/unity-cli/use-unity-cli) | Unity 命令行 | Unpinned | optional |
+| [unity-pipeline](https://docs.unity.com/en-us/unity-cli/unity-pipeline/unity-pipeline-package) | Unity 管线包 | Unpinned | optional |
+| [unity-mcp](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli) | Unity MCP | Unpinned | optional |
+| [godot](https://github.com/godotengine/godot) | Godot 引擎 | 4.8-stable | optional |
+| [three](https://github.com/mrdoob/three.js) | three.js 渲染 | 0.188.0 | optional |
+| [rapier](https://github.com/dimforge/rapier.js) | Rapier 物理 | 0.21.0 | optional |
+| [renpy](https://www.renpy.org/) | Ren'Py 引擎 | 8.6.2 | optional |
+| renpy-skill (`internal`) | Ren'Py 技能 | Unpinned | optional |
+| [terrain3d](https://github.com/TokisanGames/Terrain3D) | 地形插件 | Unpinned | optional |
+| [ozz-animation](https://github.com/guillaumeblanc/ozz-animation) | 骨骼动画 | Unpinned | optional |
+| [three-quarks](https://github.com/Alchemist0823/three.quarks) | 粒子系统 | 0.18.0 | optional |
+| [unreal-ubt](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-build-tool-in-unreal-engine) | 虚幻构建工具 | Unpinned | optional |
+| [unreal-automation](https://dev.epicgames.com/documentation/en-us/unreal-engine/run-automation-tests-in-unreal-engine) | 虚幻自动化测试 | Unpinned | optional |
+| [unreal-functional-testing](https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine) | 虚幻功能测试 | Unpinned | optional |
+| [unreal-uat](https://dev.epicgames.com/documentation/en-us/unreal-engine/build-operations-cooking-packaging-deploying-and-running-projects-in-unreal-engine) | 虚幻打包部署 | Unpinned | optional |
+| [unreal-gauntlet](https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine) | 虚幻设备测试 | Unpinned | optional |
+| [unity-test-framework](https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/reference-command-line.html) | Unity 测试框架 | 1.4.6 | optional |
+| [unity-buildplayer](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/BuildPipeline.BuildPlayer.html) | Unity 构建 | Unpinned | optional |
+| [unreal-ofpa](https://dev.epicgames.com/documentation/en-us/unreal-engine/one-file-per-actor-in-unreal-engine) | 关卡分文件存储 | Unpinned | optional |
+| [unreal-game-sync](https://dev.epicgames.com/documentation/unreal-engine/using-precompiled-binaries-in-unreal-game-sync-for-unreal-engine) | 预编译同步 | Unpinned | optional |
+| [unity-version-control](https://docs.unity.com/en-us/unity-version-control/use-smart-locks) | Unity 版本控制 | Unpinned | optional |
+| [unreal-data-validation](https://dev.epicgames.com/documentation/en-us/unreal-engine/data-validation-in-unreal-engine) | 数据校验 | Unpinned | optional |
+| [unreal-asset-manager](https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-management-in-unreal-engine) | 资产管理 | Unpinned | optional |
+| [unreal-reference-viewer](https://dev.epicgames.com/documentation/unreal-engine/reference-viewer-in-unreal-engine) | 引用查看 | Unpinned | optional |
+| [unreal-insights](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine) | 性能剖析 | Unpinned | optional |
+| [unity-project-auditor](https://docs.unity3d.com/Packages/com.unity.project-auditor@1.0/manual/index.html) | 项目审计 | 3.2.0 | optional |
+| [unreal-buildgraph](https://dev.epicgames.com/documentation/unreal-engine/buildgraph-for-unreal-engine) | 构建图 | Unpinned | optional |
+| [unreal-horde](https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-build-automation-tutorial-for-unreal-engine) | 构建调度 | Unpinned | optional |
+| [unreal-ddc](https://dev.epicgames.com/documentation/unreal-engine/using-derived-data-cache-in-unreal-engine) | 派生数据缓存 | Unpinned | optional |
+| [unreal-uba](https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-unreal-build-accelerator-and-remote-compilation-tutorial-for-unreal-engine) | 远程编译加速 | Unpinned | optional |
+| [unity-build-automation](https://docs.unity.com/en-us/build-automation) | Unity 云构建 | Unpinned | optional |
+| [unreal-turnkey](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-turnkey-commandline-for-unreal-engine) | 一键打包 | Unpinned | optional |
+| [unreal-linux-toolchain](https://dev.epicgames.com/documentation/unreal-engine/linux-development-requirements-for-unreal-engine) | 虚幻 Linux 工具链 | Unpinned | optional |
+| [unity-platform-modules](https://docs.unity.com/en-us/hub/install-editors) | Unity 平台模块 | Unpinned | optional |
+| [unreal-asset-registry](https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-registry-in-unreal-engine) | 资产注册表 | Unpinned | optional |
 
 ### art
 
-| Tool | Observed version / 记录版本 | Selection / 选型 |
-|---|---|---|
-| [blender-skills](https://github.com/arjun988/blender-skills) | Unpinned | optional |
-| [blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills) | Unpinned | optional |
-| [blender](https://www.blender.org/download/) | 4.5.16 | optional |
-| [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 2.7.0 | optional |
-| [ffmpeg](https://github.com/FFmpeg/FFmpeg) | 6.1.1 | optional |
-| [imagemagick](https://github.com/ImageMagick/ImageMagick) | 6.9.12 | optional |
-| [sox](https://github.com/chirlu/sox) | 14.4.2 | optional |
-| [assimp](https://github.com/assimp/assimp) | 5.3.1 | optional |
-| [gltf-transform](https://github.com/donmccurdy/glTF-Transform) | 4.5.1 | optional |
-| [inkscape](https://github.com/inkscape/inkscape) | 1.2.2 | optional |
-| [effekseer](https://github.com/effekseer/Effekseer) | Unpinned | optional |
-| [material-maker](https://github.com/RodZill4/material-maker) | Unpinned | optional |
-| [krita](https://github.com/KDE/krita) | Unpinned | optional |
-| [libresprite](https://github.com/LibreSprite/LibreSprite) | 1.3 | optional |
-| [gltf-validator](https://github.com/KhronosGroup/glTF-Validator) | 2.0.0-dev.3.10 | optional |
-| [polyhaven-api](https://github.com/Poly-Haven/Public-API) | Unpinned | reference |
-| [kitsu](https://kitsu.cg-wire.com/) | Unpinned | optional |
-| [ayon](https://help.ayon.app/en/articles/2228078-working-with-unreal-in-ayon) | Unpinned | optional |
+| Tool | 中文 | Observed version / 记录版本 | Selection / 选型 |
+|---|---|---|---|
+| [blender-skills](https://github.com/arjun988/blender-skills) | Blender 技能集 | Unpinned | optional |
+| [blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills) | Blender 游戏技能 | Unpinned | optional |
+| [blender](https://www.blender.org/download/) | Blender 建模 | 4.5.16 | optional |
+| [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Blender MCP | 2.7.0 | optional |
+| [ffmpeg](https://github.com/FFmpeg/FFmpeg) | 音视频转码 | 6.1.1 | optional |
+| [imagemagick](https://github.com/ImageMagick/ImageMagick) | 图像处理 | 6.9.12 | optional |
+| [sox](https://github.com/chirlu/sox) | 音频处理 | 14.4.2 | optional |
+| [assimp](https://github.com/assimp/assimp) | 模型导入 | 5.3.1 | optional |
+| [gltf-transform](https://github.com/donmccurdy/glTF-Transform) | glTF 处理 | 4.5.1 | optional |
+| [inkscape](https://github.com/inkscape/inkscape) | 矢量绘图 | 1.2.2 | optional |
+| [effekseer](https://github.com/effekseer/Effekseer) | 粒子特效 | Unpinned | optional |
+| [material-maker](https://github.com/RodZill4/material-maker) | 材质生成 | Unpinned | optional |
+| [krita](https://github.com/KDE/krita) | 数字绘画 | Unpinned | optional |
+| [libresprite](https://github.com/LibreSprite/LibreSprite) | 像素画 | 1.3 | optional |
+| [gltf-validator](https://github.com/KhronosGroup/glTF-Validator) | glTF 校验 | 2.0.0-dev.3.10 | optional |
+| [polyhaven-api](https://github.com/Poly-Haven/Public-API) | 素材库接口 | Unpinned | reference |
+| [kitsu](https://kitsu.cg-wire.com/) | 美术审片 | Unpinned | optional |
+| [ayon](https://help.ayon.app/en/articles/2228078-working-with-unreal-in-ayon) | 生产管线 | Unpinned | optional |
 
 ### reference
 
-| Tool | Observed version / 记录版本 | Selection / 选型 |
-|---|---|---|
-| [dreamuv](https://github.com/leukbaars/DreamUV) | Unpinned | reference |
-| [codex-gamedev-harness](https://github.com/ddalkakgames/codex-gamedev-harness) | Unpinned | reference |
-| [madr](https://github.com/adr/madr) | Unpinned | reference |
-| [unreal-coding-standard](https://dev.epicgames.com/documentation/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine) | Unpinned | reference |
-| [unreal-asset-naming](https://dev.epicgames.com/documentation/en-us/unreal-engine/recommended-asset-naming-conventions-in-unreal-engine-projects) | Unpinned | reference |
-| [console-access](https://dev.epicgames.com/documentation/unreal-engine/xbox-development-in-unreal-engine) | Unpinned | reference |
-| [git-log](https://git-scm.com/docs/git-log) | Unpinned | reference |
+| Tool | 中文 | Observed version / 记录版本 | Selection / 选型 |
+|---|---|---|---|
+| [dreamuv](https://github.com/leukbaars/DreamUV) | UV 展开 | Unpinned | reference |
+| [codex-gamedev-harness](https://github.com/ddalkakgames/codex-gamedev-harness) | 游戏开发脚手架 | Unpinned | reference |
+| [madr](https://github.com/adr/madr) | 架构决策记录 | Unpinned | reference |
+| [unreal-coding-standard](https://dev.epicgames.com/documentation/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine) | 虚幻编码规范 | Unpinned | reference |
+| [unreal-asset-naming](https://dev.epicgames.com/documentation/en-us/unreal-engine/recommended-asset-naming-conventions-in-unreal-engine-projects) | 资产命名规范 | Unpinned | reference |
+| [console-access](https://dev.epicgames.com/documentation/unreal-engine/xbox-development-in-unreal-engine) | 主机开发权限 | Unpinned | reference |
+| [git-log](https://git-scm.com/docs/git-log) | Git 历史查询 | Unpinned | reference |
 
 <!-- catalog-table:end -->
 
