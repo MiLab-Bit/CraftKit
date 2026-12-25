@@ -118,6 +118,17 @@ Unity 项目示例：
 
 > 读取 profiles/game-production.json 和 docs/game-production.md，逐项标记已验证、待验证、缺失及不适用的能力。保留现有项目规范，先报告成本、前提和最小验证方法，再决定是否实施。
 
+## Capability query / 能力查询
+
+```bash
+python3 scripts/capabilities.py search context
+python3 scripts/capabilities.py resolve ripgrep ast-grep
+```
+
+Read-only JSON output with catalog SHA-256. Exact-ID selection deduplicates requests and rejects the known overlapping Context Mode/RTK hook pair. Local availability, dependency resolution and installation are not verified by this command.
+
+只读 JSON 输出包含目录哈希。精确 ID 选型支持去重，并拒绝已知的 Context Mode/RTK 重叠钩子组合。尚不验证本地可用性、完整依赖解析或安装状态。
+
 ## 06. Resources / 资源入口
 
 **Inventory maturity / 目录成熟度:** The generated catalog and skill manifest are maintained inventories, not universal installation guarantees. Product engineering, token efficiency and reliability research are separate candidate profiles; their entries are not added to the formal counts until deduplicated and reviewed.
