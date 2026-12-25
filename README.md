@@ -14,6 +14,8 @@ CraftKit equips coding agents with discoverable professional tools, domain skill
 
 The objective is to enable agents to select real production tools, operate within project constraints and deliver verifiable artifacts rather than rely on text generation alone. Prefer lightweight command-line and headless workflows; introduce desktop editors and platform dependencies only when the project requires them.
 
+**Runtime profiles:** Pi and DSH use [Product & Engineering](profiles/product-engineering.json); Codex uses [Game & 3D Production](profiles/game-production.json). Shared engineering tools are reused; cloud operations, product skills and language quality tools are selected on demand. The product profile is a research candidate inventory, not a verified installation list.
+
 ### 02. Pipeline Architecture
 
 ```mermaid
@@ -73,6 +75,8 @@ CraftKit 是 MiLab 面向编程智能体的专业工具目录、领域技能库�
 
 目标是让 Agent 调用真实生产工具，在项目约束下交付可验证的成果，而非仅依赖文本生成。优先使用轻量、命令行和无头工具；桌面编辑器及平台依赖按项目需要引入。
 
+**运行时配置：** Pi 与 DSH 使用[产品与工程](profiles/product-engineering.json)，Codex 使用[游戏与三维生产](profiles/game-production.json)。共享基础工程工具，按需选择云运维、产品技能与语言质量工具。产品配置为研究候选目录，非已验收安装清单。
+
 ### 02. 管线设计
 
 项目需求与验收标准 → Agent 与上下文发现 → 工具目录与配置方案选型 → 环境及依赖审计 → 经授权的安装与配置 → 工程、引擎及资产生产 → 测试、验证与构建 → 交付及证据 → 项目知识沉淀。验证失败则回到生产阶段修复并复验。
@@ -121,6 +125,7 @@ Unity 项目示例：
 | Machine-readable catalog / 机器可读目录 | [catalog.json](catalog.json) |
 | Skills / 技能清单 | [Inventory](skills/inventory.md) · [JSON](skills/manifest.json) · [CSV](skills/manifest.csv) |
 | Desktop editor MCP / 桌面编辑器接入 | [Guide](docs/editor-mcp.md) · [Profile](profiles/editor-mcp.json) |
+| Product & Engineering / 产品与工程 | [Guide](docs/product-engineering-profile.md) · [Profile](profiles/product-engineering.json) |
 | Game production / 大型游戏生产管理 | [Guide](docs/game-production.md) · [Profile](profiles/game-production.json) |
 | Pi & Codex compatibility / 兼容性 | [Guide](docs/pi-codex.md) |
 | Installation / 安装 | [Guide](docs/installation.md) |
