@@ -6,13 +6,66 @@ Universal Agent Toolchain Catalog by MiLab · AI 原生专业生产工具链
 
 [English](#english) · [简体中文](#简体中文) · [Full inventory / 完整清单](#07-tool-inventory--具体清单--v15-105-entries)
 
+## 简体中文
+
+### 01. 制作工具与资料
+
+CraftKit 是 MiLab 的专业制作工具目录。工程、游戏和数字艺术项目共用一部分工具，也各自保留独立的专业工作方式。
+
+**工程工具**覆盖代码检索、版本比较、日志分析和自动化检查。上下文工具另行记录代码索引与资料检索方式。
+
+**游戏与美术**按引擎、建模、音视频和资产格式整理。引擎负责项目运行，Blender 等工具负责内容制作，格式工具负责资产在不同软件之间的转换与检查。
+
+**专业技能与参考资料**记录具体工序、适用项目和上游来源。项目配置从总目录选取条目，实际安装状态另行核对。
+
+**运行时配置：** Pi 与 DSH 使用[产品与工程](profiles/product-engineering.json)，Codex 使用[游戏与三维生产](profiles/game-production.json)。共享基础工程工具，按需选择云运维、产品技能与语言质量工具。产品配置为研究候选目录，非已验收安装清单。
+
+### 02. 管线设计
+
+项目需求与验收标准 → Agent 与上下文发现 → 工具目录与配置方案选型 → 环境及依赖审计 → 经授权的安装与配置 → 工程、引擎及资产生产 → 测试、验证与构建 → 交付及证据 → 项目知识沉淀。验证失败则回到生产阶段修复并复验。
+
+该管线是供 Agent 执行的参考工作流，并非 CraftKit 内置的执行引擎。项目治理归属 [Craftbase](https://github.com/MiLab-Bit/Craftbase)；版本控制、资产命名与预算、自动化测试、持续集成（CI）、平台 SDK 及上下文索引在此仅作为能力选型事项。
+
+### 03. 工具模块
+
+| 模块 | 职责 | 代表工具 |
+|---|---|---|
+| Agent | 运行时入口与兼容性 | Codex、Pi 兼容性指南 |
+| Context | 上下文检索、索引与输出效率 | Context Mode、RTK、Codebase Memory MCP、clangd |
+| Engineering | 搜索、编辑、安全、自动化及诊断 | ripgrep、ast-grep、difftastic、gitleaks、just、Hurl |
+| Skills | 可复用的领域工作流程 | 通用工程、前端、游戏及 Blender 技能 |
+| Game | 引擎接入、玩法、测试与打包 | Unreal Engine、Unity、Godot、three.js、Ren'Py |
+| Art | 资产制作、转换与验证 | Blender、FFmpeg、ImageMagick、Assimp、glTF Transform |
+| Reference | 生产标准与架构参考 | MADR、引擎编码规范及资产命名规范 |
+
+通过模型上下文协议（MCP）连接兼容的 Agent 与编辑器能力。按项目选择 Unreal 或 Unity，需要资产制作时加入 Blender；能够满足需求时保留无头方案。
+
+### 04. 具体清单
+
+下方[完整工具清单](#07-tool-inventory--具体清单--v15-105-entries)保留 105 项目录条目的上游链接、记录版本和选型标签。技能目录包含来自九个固定版本仓库的 230 项可选技能。记录版本不代表通用依赖锁定文件。两张表均由 `scripts/craftkit.py build` 从 `catalog.json` 和 `skills/manifest.json` 生成，请修改 JSON，不要手改表格。
+
+### 05. 使用方式
+
+```bash
+git clone https://github.com/MiLab-Bit/CraftKit.git
+cd CraftKit
+```
+
+将仓库交给 Agent，读取机器可读目录和对应配置方案，审计现有环境，核查上游依赖，提出最小安装计划，经授权后执行并验证。不要无差别安装全部工具。
+
+Unity 项目示例：
+
+> 读取 catalog.json、profiles/editor-mcp.json 和 docs/editor-mcp.md，为当前 Unity 项目选择 Unity 与 Blender 接入方案。复用已有版本，检查缺失依赖和配置冲突，经授权安装后验证工具发现、场景读取和 FBX 导入，报告失败项与证据。
+
+大型游戏项目示例：
+
+> 读取 profiles/game-production.json 和 docs/game-production.md，逐项标记已验证、待验证、缺失及不适用的能力。保留现有项目规范，先报告成本、前提和最小验证方法，再决定是否实施。
+
 ## English
 
-### 01. Purpose
+### 01. Tools and references
 
-CraftKit equips agents with discoverable professional tools, domain skills and production references for product engineering, cloud operations, software engineering, game development and digital content creation. It is a runtime-independent catalog, not an orchestrator, package manager or background service.
-
-The objective is to enable agents to select real production tools, operate within project constraints and deliver verifiable artifacts rather than rely on text generation alone. Prefer lightweight command-line and headless workflows; introduce desktop editors and platform dependencies only when the project requires them.
+CraftKit is MiLab’s catalog of professional tools and production references. Engineering entries cover code navigation, diagnostics and verification. Game and art entries cover engines, content creation and asset conversion. Skills describe the procedures that connect these tools. Project profiles select relevant entries from the catalog. A profile lists candidates, not the contents of an installed environment.
 
 **Runtime profiles:** Pi and DSH use [Product & Engineering](profiles/product-engineering.json); Codex uses [Game & 3D Production](profiles/game-production.json). Shared engineering tools are reused; cloud operations, product skills and language quality tools are selected on demand. The product profile is a research candidate inventory, not a verified installation list.
 
@@ -66,57 +119,6 @@ Example agent prompt:
 > Read catalog.json, profiles/editor-mcp.json and docs/editor-mcp.md. For the current Unity project, select Unity and Blender integrations. Reuse existing versions, identify missing dependencies and configuration conflicts, and validate tool discovery, scene reading and FBX import after approved changes. Report failures and evidence.
 
 For a large game project, read profiles/game-production.json and docs/game-production.md. Classify each capability as verified, pending verification, missing or not applicable. Preserve existing project standards and report costs, prerequisites and minimal validation steps before changing anything.
-
-## 简体中文
-
-### 01. 项目目的
-
-CraftKit 是 MiLab 面向编程智能体的专业工具目录、领域技能库与生产规范索引，服务于产品工程、云平台运维、软件工程、游戏研发和数字内容生产。独立于 Agent Runtime（智能体运行时），不提供编排器、包管理器或常驻服务。
-
-目标是让 Agent 调用真实生产工具，在项目约束下交付可验证的成果，而非仅依赖文本生成。优先使用轻量、命令行和无头工具；桌面编辑器及平台依赖按项目需要引入。
-
-**运行时配置：** Pi 与 DSH 使用[产品与工程](profiles/product-engineering.json)，Codex 使用[游戏与三维生产](profiles/game-production.json)。共享基础工程工具，按需选择云运维、产品技能与语言质量工具。产品配置为研究候选目录，非已验收安装清单。
-
-### 02. 管线设计
-
-项目需求与验收标准 → Agent 与上下文发现 → 工具目录与配置方案选型 → 环境及依赖审计 → 经授权的安装与配置 → 工程、引擎及资产生产 → 测试、验证与构建 → 交付及证据 → 项目知识沉淀。验证失败则回到生产阶段修复并复验。
-
-该管线是供 Agent 执行的参考工作流，并非 CraftKit 内置的执行引擎。项目治理归属 [Craftbase](https://github.com/MiLab-Bit/Craftbase)；版本控制、资产命名与预算、自动化测试、持续集成（CI）、平台 SDK 及上下文索引在此仅作为能力选型事项。
-
-### 03. 工具模块
-
-| 模块 | 职责 | 代表工具 |
-|---|---|---|
-| Agent | 运行时入口与兼容性 | Codex、Pi 兼容性指南 |
-| Context | 上下文检索、索引与输出效率 | Context Mode、RTK、Codebase Memory MCP、clangd |
-| Engineering | 搜索、编辑、安全、自动化及诊断 | ripgrep、ast-grep、difftastic、gitleaks、just、Hurl |
-| Skills | 可复用的领域工作流程 | 通用工程、前端、游戏及 Blender 技能 |
-| Game | 引擎接入、玩法、测试与打包 | Unreal Engine、Unity、Godot、three.js、Ren'Py |
-| Art | 资产制作、转换与验证 | Blender、FFmpeg、ImageMagick、Assimp、glTF Transform |
-| Reference | 生产标准与架构参考 | MADR、引擎编码规范及资产命名规范 |
-
-通过模型上下文协议（MCP）连接兼容的 Agent 与编辑器能力。按项目选择 Unreal 或 Unity，需要资产制作时加入 Blender；能够满足需求时保留无头方案。
-
-### 04. 具体清单
-
-下方[完整工具清单](#07-tool-inventory--具体清单--v15-105-entries)保留 105 项目录条目的上游链接、记录版本和选型标签。技能目录包含来自九个固定版本仓库的 230 项可选技能。记录版本不代表通用依赖锁定文件。两张表均由 `scripts/craftkit.py build` 从 `catalog.json` 和 `skills/manifest.json` 生成，请修改 JSON，不要手改表格。
-
-### 05. 使用方式
-
-```bash
-git clone https://github.com/MiLab-Bit/CraftKit.git
-cd CraftKit
-```
-
-将仓库交给 Agent，读取机器可读目录和对应配置方案，审计现有环境，核查上游依赖，提出最小安装计划，经授权后执行并验证。不要无差别安装全部工具。
-
-Unity 项目示例：
-
-> 读取 catalog.json、profiles/editor-mcp.json 和 docs/editor-mcp.md，为当前 Unity 项目选择 Unity 与 Blender 接入方案。复用已有版本，检查缺失依赖和配置冲突，经授权安装后验证工具发现、场景读取和 FBX 导入，报告失败项与证据。
-
-大型游戏项目示例：
-
-> 读取 profiles/game-production.json 和 docs/game-production.md，逐项标记已验证、待验证、缺失及不适用的能力。保留现有项目规范，先报告成本、前提和最小验证方法，再决定是否实施。
 
 ## Capability query / 能力查询
 
